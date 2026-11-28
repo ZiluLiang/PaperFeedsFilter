@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Fri, 27 Nov 2026 16:25:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:19:09 +0000</lastBuildDate>
     <item>
       <title>The representation of object-concept primitives across the macaque brain</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</link>
@@ -98,6 +98,12 @@
       <pubDate>2026-11-24T00:00:00+00:00</pubDate>
     </item>
     <item>
+      <title>Audio long read: The world’s most precious brain samples — and what they teach us about being human</title>
+      <link>https://www.nature.com/articles/d41586-026-03900-8</link>
+      <guid>https://www.nature.com/articles/d41586-026-03900-8</guid>
+      <description>&lt;b&gt;Relevance: 23% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rachel Fieldhouse, Benjamin Thompson&lt;/i&gt;&lt;br/&gt;Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03900-8 Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.</description>
+    </item>
+    <item>
       <title>The science on AI consciousness must acknowledge uncertainty</title>
       <link>https://www.nature.com/articles/d41586-026-03822-5</link>
       <guid>https://www.nature.com/articles/d41586-026-03822-5</guid>
@@ -110,17 +116,17 @@
       <description>&lt;b&gt;Relevance: 22% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ewen Callaway&lt;/i&gt;&lt;br/&gt;Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03836-z Anthropic and OpenAI’s language models can design proteins and predict their sequences and structures — capabilities previously displayed only by specialized AI tools.</description>
     </item>
     <item>
-      <title>Daily briefing: Is AI ‘the end of mathematics as we know it’?</title>
-      <link>https://www.nature.com/articles/d41586-026-03841-2</link>
-      <guid>https://www.nature.com/articles/d41586-026-03841-2</guid>
-      <description>&lt;b&gt;Relevance: 21% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Flora Graham&lt;/i&gt;&lt;br/&gt;Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03841-2 Mathematicians are grappling with the future of their field in the age of AI. Plus, trauma leaves molecular scars in brain cells and whether scientists are responsible for their tooting their own horns.</description>
-    </item>
-    <item>
       <title>Male chickadees with better spatial cognition sire more extra-pair young</title>
       <link>https://elifesciences.org/articles/110905</link>
       <guid>https://dx.doi.org/10.7554/eLife.110905</guid>
       <description>&lt;b&gt;Relevance: 20% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Angela M Pitera, Benjamin R Sonnenberg, Bronwyn G Butcher, Carrie L Branch, Eli Bridge, Irby Lovette, Joseph F Welklin, Lauren Benedict, Michael S Webster, Virginia K Heinen, Vladimir Pravosudov&lt;/i&gt;&lt;br/&gt;Across animal taxa, females commonly mate with more than one male, even in monogamous mating systems. These extra-pair copulations and resulting young may increase the fitness of the female via a variety of mechanisms. The ‘good genes’ hypothesis suggests that socially monogamous females mate outside their pair bond to increase the fitness of their offspring via indirect genetic benefits, because extra-pair males do not provide parental care. We tested this hypothesis by quantifying extra-pair paternity in nonmigratory, food-caching mountain chickadees ( Poecile gambeli ). Chickadees rely on spatial cognition to recover scattered food caches, and variation in spatial cognition is associated with increased survival, longer lifespan, and is heritable. However, less is known about the role of sexual selection on spatial cognitive abilities. In the current study, we found that (1) males with better spatial cognitive abilities sired more extra-pair young and produced heavier offspring in their own nests compared to their poorer-performing counterparts, and (2) extra-pair males had significantly better spatial cognition than the social males they cuckolded. These results suggest that sexual selection shapes the evolution of spatial cognition in food-caching chickadees and are consistent with the good genes hypothesis, which posits that females gain indirect genetic benefits via extra-pair young.</description>
       <pubDate>2026-11-25T00:00:00+00:00</pubDate>
+    </item>
+    <item>
+      <title>Physics-embedded neural spectral wave model</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aei3813?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei3813?af=R</guid>
+      <description>&lt;b&gt;Relevance: 20% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Guangyu Gary Yang, Haoyu Jiang, Wenfang Lu, Dong Wang&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
       <title>Neural interface without a scalpel</title>
@@ -129,22 +135,28 @@
       <description>&lt;b&gt;Relevance: 19% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Michael Dimitriou&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02572-8 For people who are paralysed by spinal cord injury, regaining hand use is a top priority. Yet the most capable neural interfaces have relied on surgically implanted electrodes. Yang, Rawji, Gibbs and colleagues show that individual motor units, read non-invasively using surface electrodes, can deliver multidimensional control even amid involuntary background muscle activity.</description>
     </item>
     <item>
-      <title>Hardware-encoded modality separation for multimodal sensing and artificial perception</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aek1093?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aek1093?af=R</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Wooseok Kim, Bosung Kim, Dae Han Kim, Pei Liu, Doyoung Kim, Hee Kyu Lee, Sang Uk Park, Janghoon Joo, Byeong Woon Lee, Se Gi Lee, Bogeun Kim, Jaejun Lim, Changsoon Choi, Jong-Woong Kim, Geumbee Lee, Jae-Young Yoo, Sejin Kim, Joohoon Kang, Raudel Avila, Jong Uk Kim, Sang Min Won&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
+      <title>Spectral dynamics reservoir computing: High-performance neuromorphic computation from coarse spectra</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aei3204?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei3204?af=R</guid>
+      <description>&lt;b&gt;Relevance: 18% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jiaxuan Chen, Ryo Iguchi, Sota Hikasa, Takashi Tsuchiya&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
-      <title>AI is ‘the end of mathematics as we know it’ — where does the field go next?</title>
-      <link>https://www.nature.com/articles/d41586-026-03719-3</link>
-      <guid>https://www.nature.com/articles/d41586-026-03719-3</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Davide Castelvecchi&lt;/i&gt;&lt;br/&gt;Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03719-3 Mathematicians are bracing for a future when their profession could be mostly delegated to machines.</description>
+      <title>Whole-animal functional integration shaped the evolution of mammalian stance and gait</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeg4662?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeg4662?af=R</guid>
+      <description>&lt;b&gt;Relevance: 18% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Peter J. Bishop, Richard W. Blob, Stephanie E. Pierce&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
       <title>Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings</title>
       <link>https://www.nature.com/articles/s41562-026-02626-x</link>
       <guid>https://www.nature.com/articles/s41562-026-02626-x</guid>
       <description>&lt;b&gt;Relevance: 17% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xingchen Yang, Vishal Rawji, Ciara Gibbs, Tianyu Jia, Lara Gouveia Vila, Agnese Grison, Ajoy Nair, Dario Farina, Juan Alvaro Gallego&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02626-x Yang, Rawji, Gibbs and colleagues show that participants with spinal cord injury can modulate the activity of motor units from their paralysed hand to control a computer cursor in 3D, play video games and drive a virtual wheelchair.</description>
+    </item>
+    <item>
+      <title>From sketch to publication-ready flowchart: how AI tools can bridge the gap</title>
+      <link>https://www.nature.com/articles/d41586-026-03513-1</link>
+      <guid>https://www.nature.com/articles/d41586-026-03513-1</guid>
+      <description>&lt;b&gt;Relevance: 17% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ensar Aydemir&lt;/i&gt;&lt;br/&gt;Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03513-1 The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.</description>
     </item>
     <item>
       <title>A step towards modelling amyotrophic lateral sclerosis in primates</title>
@@ -154,23 +166,11 @@
       <pubDate>2026-11-23T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Misremembered social networks are predictions of the future in disguise</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aen5942?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aen5942?af=R</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Matthew E. Brashears and Gage Pierce&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
-    </item>
-    <item>
       <title>Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit</title>
       <link>https://elifesciences.org/articles/91258</link>
       <guid>https://dx.doi.org/10.7554/eLife.91258</guid>
       <description>&lt;b&gt;Relevance: 15% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emily Savage, Gáspár Jékely, Kei Jokura, Kyle CA Wedgwood, Luis A Yañez Guerra, Martin Gühmann, Nobuo Ueda, Piotr Slowinski&lt;/i&gt;&lt;br/&gt;Nitric oxide (NO) produced by nitric oxide synthase (NOS) is a key regulator of animal physiology. Here, we uncover a function for NO in the integration of UV exposure and the gating of a UV-avoidance circuit. We studied UV/violet avoidance mediated by brain ciliary photoreceptors (cPRCs) in larvae of the annelid Platynereis dumerilii . In the larva, NOS is expressed in interneurons (INNOS) postsynaptic to cPRCs. UV stimulation of cPRCs triggers INNOS activation and NO production. NO signals retrogradely to cPRCs to induce their sustained post-stimulus activation through an unconventional guanylate cyclase. This late activation drives ciliary beating through serotonergic ciliomotor neurons during UV avoidance. In NOS mutants, retrograde signalling, ciliary activation, and UV avoidance are defective. By mathematical modelling, we recapitulate phototransduction and circuit dynamics in wild-type and mutant larvae. Our results reveal how NO-mediated retrograde signalling gates a synaptic circuit and induces short-term memory of UV exposure to orchestrate light-avoidance behaviour.</description>
       <pubDate>2026-11-24T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>Spaceflight reshapes Alzheimer’s disease–associated molecular programs in human brain organoids</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aei3430?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei3430?af=R</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Natalia C. S. Moreira, Luisa B. V. Coelho, Luiz P. Petroski, Stephanie S. Almeida, Luiza P. M. Gaudio, Livia L. Nascimento, Jeong-Hee Lee, Stevens Rehen, Blake Tsu, Juliana de S. da G. Fischer, Paulo C. Carvalho, Aline M. A. Martins, Roberto H. Herai, Alysson R. Muotri&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
