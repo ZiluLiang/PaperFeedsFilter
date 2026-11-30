@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Sun, 29 Nov 2026 15:19:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:49:09 +0000</lastBuildDate>
     <item>
       <title>The representation of object-concept primitives across the macaque brain</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</link>
@@ -85,10 +85,17 @@
       <description>&lt;b&gt;Relevance: 27% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-x Wernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task.</description>
     </item>
     <item>
-      <title>Alerting acoustic stimuli enhance the internal representation of head direction</title>
-      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01331-X?rss=yes</link>
-      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01331-X?rss=yes</guid>
-      <description>&lt;b&gt;Relevance: 26% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Florian Hofmann, Eduardo Blanco-Hernández, Giuseppe Balsamo, Steffen R. Hage, Andrea Burgalossi, Patricia Preston-Ferrer&lt;/i&gt;&lt;br/&gt;Hofmann et al. show that alerting sounds recruit HD neurons in the thalamocortical HD circuit and enhance the fidelity of the HD representation. These findings reveal a link between sensory-induced arousal and the neural circuits underlying spatial navigation.</description>
+      <title>Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect</title>
+      <link>https://elifesciences.org/articles/107993</link>
+      <guid>https://dx.doi.org/10.7554/eLife.107993</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ichiro Miyai, Keiichi Kitajo, Megumi Hatakenaka, Noriaki Hattori, Teiji Kawano, Yuka O Okazaki&lt;/i&gt;&lt;br/&gt;Unilateral spatial neglect (USN) is a common consequence of right-hemisphere stroke, traditionally attributed to structural lesions and dysfunctional attention networks. However, the brain is fundamentally a rhythmic and dynamical system, and how disrupted neural synchronization underlies USN remains unknown. We recorded steady-state visual evoked potentials (3–30 Hz flicker) in human stroke patients with USN, without USN, and healthy controls. Only the USN group exhibited significant hemispheric asymmetry at 9 Hz, driven by exaggerated responses in the intact hemisphere rather than suppression in the lesioned hemisphere. This effect appeared only during stimulation, not at rest, indicating its specificity to sensory processing. The enhanced 9 Hz entrainment in the intact hemisphere was accompanied by increased phase-amplitude coupling between alpha phase and gamma amplitude, reflecting systematic coordination of high-frequency activity. Transfer entropy analysis further revealed increased feedforward information flow from the right visual to the left frontal cortex, highlighting large-scale asymmetry. To explore the mechanism underlying this frequency-specific bias, we implemented a coupled-oscillator model. The model showed that the hemispheric asymmetry arises from resonance between intrinsic alpha rhythms and external input, amplified by asymmetric right-to-left interhemispheric coupling. These findings suggest that USN arises from a selective impairment of alpha-band synchrony capacity. This study offers a novel framework conceptualizing USN as a disorder of disrupted oscillatory dynamics underlying spatial attention and points toward frequency-specific neuromodulatory intervention as a potential therapeutic approach.</description>
+      <pubDate>2026-11-30T00:00:00+00:00</pubDate>
+    </item>
+    <item>
+      <title>Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control</title>
+      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</link>
+      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Amogh Johri, Lisa Kluen, Rani Gera, Vincent Man, Omar Perez, Julia Pia Simon, Weilun Ding, Aniek Fransen, Scarlet Cho, Sarah Oh, Jeff Cockburn, Jamie D. Feusner, Reza Tadayonnejad, John P. O'Doherty&lt;/i&gt;&lt;br/&gt;Johri et al. show that left posterior putamen activity during instrumental learning predicts whether individuals later adopt habitual or goal-directed strategies. The signature precedes strategy expression and generalizes across healthy and psychiatric samples, marking the posterior putamen as a candidate marker of habit propensity.</description>
     </item>
     <item>
       <title>Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in Drosophila melanogaster</title>
@@ -102,18 +109,6 @@
       <link>https://www.nature.com/articles/d41586-026-03900-8</link>
       <guid>https://www.nature.com/articles/d41586-026-03900-8</guid>
       <description>&lt;b&gt;Relevance: 23% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rachel Fieldhouse, Benjamin Thompson&lt;/i&gt;&lt;br/&gt;Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03900-8 Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.</description>
-    </item>
-    <item>
-      <title>The science on AI consciousness must acknowledge uncertainty</title>
-      <link>https://www.nature.com/articles/d41586-026-03822-5</link>
-      <guid>https://www.nature.com/articles/d41586-026-03822-5</guid>
-      <description>&lt;b&gt;Relevance: 22% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Haewoon Kwak&lt;/i&gt;&lt;br/&gt;Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03822-5 The science on AI consciousness must acknowledge uncertainty</description>
-    </item>
-    <item>
-      <title>Watch out, AlphaFold: Claude and ChatGPT’s new biology skills wow scientists</title>
-      <link>https://www.nature.com/articles/d41586-026-03836-z</link>
-      <guid>https://www.nature.com/articles/d41586-026-03836-z</guid>
-      <description>&lt;b&gt;Relevance: 22% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ewen Callaway&lt;/i&gt;&lt;br/&gt;Nature, Published online: 24 November 2026; doi:10.1038/d41586-026-03836-z Anthropic and OpenAI’s language models can design proteins and predict their sequences and structures — capabilities previously displayed only by specialized AI tools.</description>
     </item>
     <item>
       <title>Male chickadees with better spatial cognition sire more extra-pair young</title>
@@ -159,11 +154,16 @@
       <description>&lt;b&gt;Relevance: 17% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ensar Aydemir&lt;/i&gt;&lt;br/&gt;Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03513-1 The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.</description>
     </item>
     <item>
-      <title>A step towards modelling amyotrophic lateral sclerosis in primates</title>
-      <link>https://elifesciences.org/articles/113568</link>
-      <guid>https://dx.doi.org/10.7554/eLife.113568</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Albert C Ludolph, Liubov Novikova&lt;/i&gt;&lt;br/&gt;A new primate model offers a promising first step towards reproducing the spread of ALS pathology across synapses, although important differences from the stereotyped patterns observed in human disease remain to be addressed.</description>
-      <pubDate>2026-11-23T00:00:00+00:00</pubDate>
+      <title>A gut–brain sensory-motor circuit regulates sugar ingestion in Drosophila</title>
+      <link>https://www.nature.com/articles/s41586-026-11315-8</link>
+      <guid>https://www.nature.com/articles/s41586-026-11315-8</guid>
+      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xinyue Cui, Matthew R. Meiselman, Staci N. Thornton, Sophia Gustin, Jennifer Jeter, Geoffrey W. Meissner, Nilay Yapici&lt;/i&gt;&lt;br/&gt;Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11315-8 In flies, sugar-sensing enteric neurons activate brain neurons that inhibit crop duct motor neurons, relaxing the foregut muscles to facilitate food transfer to the crop, which sustains ingestion and regulates food intake.</description>
+    </item>
+    <item>
+      <title>What 580,000 ChatGPT messages reveal about how scientists use AI</title>
+      <link>https://www.nature.com/articles/d41586-026-03898-z</link>
+      <guid>https://www.nature.com/articles/d41586-026-03898-z</guid>
+      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Sarah Wild&lt;/i&gt;&lt;br/&gt;Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03898-z Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.</description>
     </item>
     <item>
       <title>Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit</title>
