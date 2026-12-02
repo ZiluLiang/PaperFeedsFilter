@@ -4,12 +4,18 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Mon, 30 Nov 2026 18:49:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:46:07 +0000</lastBuildDate>
     <item>
       <title>The representation of object-concept primitives across the macaque brain</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</link>
       <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</guid>
       <description>&lt;b&gt;Relevance: 35% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Spencer R. Loggia, Helen E. Feibes, Stuart Duffield, Karthik Kasi, Bevil R. Conway&lt;/i&gt;&lt;br/&gt;Loggia et al. train macaques for years on color-shape associations, then use fMRI while the monkeys “hold in mind” features cued by their associates. The results suggest a whole-brain blueprint for object concepts: retinotopic cortex encodes perception, anterior IT uses color as a concept scaffold, and frontal cortex mediates decisions.</description>
+    </item>
+    <item>
+      <title>Learning of visual sequences by neurons in the human hippocampus</title>
+      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
+      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</guid>
+      <description>&lt;b&gt;Relevance: 35% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Tibin John, Yajun Zhou, Ayman Aljishi, Bastian Rieck, Nicholas B. Turk-Browne, Eyiyemisi C. Damisah&lt;/i&gt;&lt;br/&gt;John et al. show that repeated exposure to a looping sequence of scenes reshapes human hippocampal activity, altering both the tuning of single-neuron responses based on temporal distance and the geometry of population representations to encode the ring structure. These effects are absent in random sequences and in control regions.</description>
     </item>
     <item>
       <title>Probabilistic neural code for subjective value and metacognition in human cortex</title>
@@ -18,16 +24,11 @@
       <description>&lt;b&gt;Relevance: 34% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ling Huang, Hui-Kuan Chung, Hsin-Hung Li&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
-      <title>Preemptive solving of future problems: Multitask Preplay in humans and machines</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2521870123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2521870123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 32% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Wilka CarvalhoSam Hall-McMasterHonglak LeeSamuel J. Gershmanahttps://ror.org/03vek6s52Kempner Institute for the Study of Natural and Artificial Intelligence, Harvard University, Allston, MA 02134bhttps://ror.org/03vek6s52Department of Psychology and Center for Brain Science, Harvard University, Cambridge, MA 02138chttps://ror.org/00jmfr291Department of Computer Science and Engineering, University of Michigan, Ann Arbor, MI 48109dLG AI Research, Ann Arbor, MI 48105&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 47, November 2026. SignificanceHow do humans leverage past experience to continually solve new tasks in a complex world? Inspired by hippocampal preplay where “place cells” activate before an animal pursues a location, we propose Multitask Preplay. Multitask Preplay ...</description>
-    </item>
-    <item>
-      <title>Training of human spatial skills: Brain activity as a window to the mind’s eye</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2634315123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2634315123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 32% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mary Hegartyahttps://ror.org/02t274463Department of Psychological &amp; Brain Sciences, University of California, Santa Barbara, CA 93106&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 47, November 2026.</description>
+      <title>A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function</title>
+      <link>https://elifesciences.org/articles/110827</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110827</guid>
+      <description>&lt;b&gt;Relevance: 32% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Anna Vasilevskaya, Georg B Keller&lt;/i&gt;&lt;br/&gt;There are several plausible algorithms for cortical function that are specific enough to make testable predictions of the interactions between functionally identified cell types. Many of these algorithms are based on some variant of predictive processing. Here, we set out to experimentally distinguish between two such predictive processing variants. A central point of variability between them lies in the proposed vertical communication between layer 2/3 and layer 5, which stems from the diverging assumptions about the computational role of layer 5. One assumes a hierarchically organized architecture and proposes that, within a given node of the network, layer 5 conveys unexplained bottom-up input to prediction error neurons of layer 2/3. The other proposes a non-hierarchical architecture in which internal representation neurons of layer 5 provide predictions for the local prediction error neurons of layer 2/3. We show that the functional influence of layer 2/3 cell types on layer 5 is incompatible with the hierarchical variant, while the functional influence of layer 5 cell types on prediction error neurons of layer 2/3 is incompatible with the non-hierarchical variant. Given these data, we can constrain the space of plausible algorithms of cortical function. We propose a model for cortical function based on a combination of a joint embedding predictive architecture (JEPA) and predictive processing that makes experimentally testable predictions.</description>
+      <pubDate>2026-12-01T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Lateral orbitofrontal cortex enables new learning to overwrite previously acquired information</title>
@@ -42,10 +43,10 @@
       <description>&lt;b&gt;Relevance: 31% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Fei Wang, Andrej Bicanski&lt;/i&gt;&lt;br/&gt;Wang and Bicanski propose a theory of subicular coding. Discontinuities in the world drive geometric representations in the subiculum, including boundary vector cells and corner cells. The framework generalizes to other domains, natural environments, and population responses, explaining seemingly different neural correlates as manifestations of the same principle.</description>
     </item>
     <item>
-      <title>Short-term flexibility and long-term stability in models of mind perception</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2625583123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2625583123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 29% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ronja F. HeldRuud Hortensiusahttps://ror.org/04pp8hn57Department of Psychology, Utrecht University, Utrecht 3584CS, The Netherlands&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 47, November 2026. SignificanceWhen do people perceive someone or something to possess a mind? Although research has shown that agency, the ability to act, and experience, the ability to feel, are the two underlying dimensions of mind perception, it remains unclear which ...</description>
+      <title>Phase coding supports neuronal replication and enables combinatorial problem solving</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2617434123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2617434123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 30% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Hamza GiaffarMárton CsillagZoltan NadasdyDániel CzégelEörs Szathmáryahttps://ror.org/0168r3w48Halıcıoğlu Data Science Institute, University of California San Diego, San Diego, CA 92093bhttps://ror.org/03dewsa74Blue Marble Space, Seattle, WA 98104chttps://ror.org/04w6pnc49Institute of Evolution, Centre for Ecological Research, Hungarian Research Network, Budapest 1121, HungarydMathematics of behavior and intelligence group, Champalimaud Center for the Unknown, Lisbon 1400-038, Portugalehttps://ror.org/01crqqh49Center for the Conceptual Foundations of Science, Parmenides Foundation, Pöcking 82343, Germanyfhttps://ror.org/01jsq2704Institute of Psychology, Eötvös Loránd University, Budapest 1064, Hungaryghttps://ror.org/038g7dk46Faculty of Humanities and Social Sciences, University of Miskolc, Miskolc 3515, Hungaryhhttps://ror.org/00hj54h04Department of Neurology, Dell School of Medicine, The University of Texas at Austin, Austin, TX 78712iZeto Inc., Raleigh, NC 27606jY Mathematical Technologies, Denver, CO 80211khttps://ror.org/01jsq2704Department of Plant Systematics, Ecology and Theoretical Biology, Eötvös Loránd University, Budapest 1117, Hungary&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceBrains often face problems that are too complex for straightforward optimization, yet they routinely find flexible and creative solutions. Darwinian neurodynamics suggests that the brain may do this by letting neuronal activity patterns ...</description>
     </item>
     <item>
       <title>Rapid prey capture learning slowly resets activity set points in rat binocular visual cortex</title>
@@ -54,23 +55,11 @@
       <description>&lt;b&gt;Relevance: 29% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Daniel P. Leman, Brian A. Cary, Wei Wen, Brian J. Lane, Diane Bissen, Nicole F. Wong, M. Regis Shanley, Krish B. Bhut, Gina G. Turrigiano&lt;/i&gt;&lt;br/&gt;Leman et al. find that rapid, vision-dependent learning triggers a slow resetting of firing rate set points in visual cortex. This resetting is driven by a homeostatic increase in excitatory drive, and preventing resetting impairs consolidation. Thus, learning can co-opt homeostatic plasticity to reset firing rate setpoints and enhance consolidation.</description>
     </item>
     <item>
-      <title>Causal dynamic resonance reduces false positives in detecting causality</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2518099123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2518099123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 29% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Claudia LainscsekPariya SalamiSimon DrägerAdi R. BulsaraSydney S. CashTerrence J. Sejnowskiahttps://ror.org/03xez1567Computational Neurobiology Laboratory, The Salk Institute for Biological Studies, La Jolla, CA 92037bhttps://ror.org/0168r3w48Institute for Neural Computation, University of California San Diego, La Jolla, CA 92093chttps://ror.org/002pd6e78Department of Neurology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114dhttps://ror.org/002pd6e78Department of Neurology, Center for Neurotechnology and Neurorecovery, Massachusetts General Hospital, Boston, MA 02114eNaval Information Warfare Center (RET), San Diego, CA 92152fhttps://ror.org/0168r3w48Department of Neurobiology, University of California San Diego, La Jolla, CA 92093&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 47, November 2026. SignificanceA major challenge in neuroscience is distinguishing true causal interactions from spurious connections in complex neural networks. Here, we introduce a nonlinear dynamical analysis framework that accurately identifies causal relationships ...</description>
-    </item>
-    <item>
       <title>Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat</title>
       <link>https://elifesciences.org/articles/111762</link>
       <guid>https://dx.doi.org/10.7554/eLife.111762</guid>
       <description>&lt;b&gt;Relevance: 28% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;A David Redish, Chelsey C Damphousse, Olivia L Calvin&lt;/i&gt;&lt;br/&gt;Adaptive behavior under threat requires balancing reward pursuit against the risk of harm. During approach-avoidance conflict, animals often pause at decision points, but whether these pauses reflect a unified process or distinct decision states remains unclear. Here, we replicate and extend findings from Calvin et al., 2025, by analyzing hippocampal activity in rats performing a pseudo-predator foraging task across two cohorts. We compared mid-track aborts (MTAs), mid-track continues (MTCs), and retreats. Behaviorally, MTAs and MTCs emerged from a shared pause state but diverged in outcome, whereas retreats reflected rapid escape following attack. Despite similar endpoints, retreats and MTAs differed in movement dynamics and neural activity. During retreats, hippocampal representations remained biased toward the attack location. In contrast, representations during MTAs shifted toward safe locations. During pauses, representations differed according to subsequent behavior: pauses preceding MTAs showed greater decoded probability near the attack region, whereas pauses preceding MTCs showed greater decoded probability to goal locations. These differences were present during the outbound approach, suggesting decision-related processes emerged early on in the journey. Together, these findings dissociate hippocampal representations associated with reactive escape from those underlying anticipatory, anxiety-like decision-making, suggesting that the hippocampus dynamically tracks behaviorally relevant features to guide decisions under threat.</description>
       <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>The developmental semantic–temporal relation extends beyond discrete sense representations</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2634051123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2634051123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Qiyi TongChan HuangHao SunWei Zhouahttps://ror.org/0107c5v14Department of Informatics, Bioengineering, Robotics and Systems Engineering, University of Genoa, Genoa 16145, Italybhttps://ror.org/042t93s57Human-Robot Interfaces and Interaction Laboratory, Italian Institute of Technology, Genoa 16163, ItalycDepartment of Nephrology and Immunology, Children’s Hospital of Soochow University, Suzhou 215000, Jiangsu, Chinadhttps://ror.org/02jx3x895Wolfson Institute for Biomedical Research, Division of Medicine, University College London, London WC1E 6BT, United Kingdomehttps://ror.org/00a2xv884Department of Nephrology, Children’s Hospital, Zhejiang University School of Medicine, National Clinical Research Center for Children and Adolescents’ Health and Diseases Hangzhou 310052, Zhejiang, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 47, November 2026.</description>
     </item>
     <item>
       <title>Visual learning through auditory reactivation during wakefulness and sleep</title>
@@ -92,30 +81,34 @@
       <pubDate>2026-11-30T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control</title>
-      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</link>
-      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</guid>
-      <description>&lt;b&gt;Relevance: 27% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Amogh Johri, Lisa Kluen, Rani Gera, Vincent Man, Omar Perez, Julia Pia Simon, Weilun Ding, Aniek Fransen, Scarlet Cho, Sarah Oh, Jeff Cockburn, Jamie D. Feusner, Reza Tadayonnejad, John P. O'Doherty&lt;/i&gt;&lt;br/&gt;Johri et al. show that left posterior putamen activity during instrumental learning predicts whether individuals later adopt habitual or goal-directed strategies. The signature precedes strategy expression and generalizes across healthy and psychiatric samples, marking the posterior putamen as a candidate marker of habit propensity.</description>
+      <title>Anterior cingulate cortex neurons parse speakers in a natural cocktail party</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2601809123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2601809123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 26% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Arthur LefevreVikram Pal SinghTimothy J. TyreeJingwen LiPia GiraudetJean-René DuhamelCory T. Millerahttps://ror.org/0168r3w48Cortical Systems and Behavior Laboratory, Department of Psychology, University of California San Diego, La Jolla, CA 92093bInstitute of Cognitive Sciences Marc Jeannerod, CNRS, University Lyon 1, Bron 69500, Francechttps://ror.org/0168r3w48Neuroscience Graduate Program, University of California San Diego, La Jolla, CA 92093&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceIn noisy social settings, such as human gatherings or animal colonies, identifying and responding to relevant voices amid competing sounds—the “cocktail party problem”—is a fundamental challenge. This study reveals that neurons in the anterior ...</description>
     </item>
     <item>
-      <title>Applying functional MRI analysis techniques to whole-brain calcium-imaging data to investigate structural and functional relationships in Drosophila melanogaster</title>
-      <link>https://elifesciences.org/articles/107990</link>
-      <guid>https://dx.doi.org/10.7554/eLife.107990</guid>
-      <description>&lt;b&gt;Relevance: 24% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexander Woodward, Hideyuki Okano, Junichi Hata, Takuto Okuno&lt;/i&gt;&lt;br/&gt;Clarifying the relationship between structure and function is important for understanding the brain. In Drosophila melanogaster , FlyEM and FlyWire electron microscopy-based connectome data, and whole-brain calcium-imaging data are available. We applied pre-processing methods from functional magnetic resonance imaging to whole-brain calcium-imaging data and comprehensively investigated the optimal parameters. Then, we found that the FC–SC (functional and structural connectivity) correlation decreased linearly with region of interest count, and this trend was the same in flies and humans. We also developed a new, more robust method to quantify the degree of pre- and post-synaptic segregation, and investigated this in the fly whole-brain. This revealed that many neurons have unsegregated synapses. We extracted highly unsegregated synapses and compared them with random-extracted null SC matrices. Their FC–SC correlation was significantly higher, indicating that these synapses contribute to FC well. Conversely, highly segregated synapses showed significantly lower FC–SC correlation and contribute less to FC. Neurons with unsegregated synapses, like non-spiking neurons, are spread throughout the whole-brain, and they are thought to have a significant influence on FC.</description>
-      <pubDate>2026-11-24T00:00:00+00:00</pubDate>
+      <title>Reply to Kochiyama et al.: Extensive inferred overlap in cognitive abilities complicates evolutionary models of Neanderthal replacement</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2634306123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2634306123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;P. Thomas SchoenemannJia-Hong GaoGuoyuan YangaCognitive Science Program, Indiana University, Bloomington, IN 47405bDepartment of Anthropology, Indiana University, Bloomington, IN 47405chttps://ror.org/01z4pqw17Stone Age Institute, Bloomington, IN 47407dhttps://ror.org/02v51f717Center for Magnetic Resonance Imaging Research, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, Chinaehttps://ror.org/01skt4w74School of Interdisciplinary Science, Beijing Institute of Technology, Beijing 100081, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026.</description>
+    </item>
+    <item>
+      <title>Small reconstructed brain differences may still have evolutionary relevance</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2632704123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2632704123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Takanori KochiyamaNaomichi OgiharaHiroki C. TanabeNorihiro SadatoTakeru Akazawaahttps://ror.org/01pe1d703Department of Cognitive Neuroscience, Advanced Telecommunications Research Institute International, Kyoto 619-0288, Japanbhttps://ror.org/057zh3y96Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo 113-0033, Japanchttps://ror.org/04chrp450Department of Cognitive and Psychological Sciences, Graduate School of Informatics, Nagoya University, Nagoya 464-8601, Japandhttps://ror.org/0197nmd03Research Organization of Science and Technology, Ritsumeikan University, Kusatsu 525-8577, Japanehttps://ror.org/048v13307Section of Brain Function Information, National Institute for Physiological Sciences, Okazaki 444-8585, Japanfhttps://ror.org/00rghrr56Research Institute, Kochi University of Technology, Kochi 782-8502, Japan&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026.</description>
+    </item>
+    <item>
+      <title>Cognitive diversity and majority rule</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2608826123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2608826123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 24% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lu HongP. J. LambersonScott E. PageVille A. Satopääahttps://ror.org/04b6x2g63Department of Finance, Quinlan School of Business, Loyola University Chicago, Chicago, IL 60611bDepartment of Communication, University of California Los Angeles, Los Angeles, CA 90095chttps://ror.org/00jmfr291Department of Management, University of Michigan, Ann Arbor, MI 48109dhttps://ror.org/01arysc35Santa Fe Institute, Santa Fe, NM 87501eDepartment of Technology and Operations Management, Institut Européen d’Administration des Affaires, Boulevard de Constance, Fontainebleau Cedex 77305, France&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceThis study compares two models of majority rule decision-making across eight empirical datasets and one simulated dataset. The first assumes independent generated signals and makes a point prediction as a function of individual accuracy. The ...</description>
     </item>
     <item>
       <title>Audio long read: The world’s most precious brain samples — and what they teach us about being human</title>
       <link>https://www.nature.com/articles/d41586-026-03900-8</link>
       <guid>https://www.nature.com/articles/d41586-026-03900-8</guid>
       <description>&lt;b&gt;Relevance: 23% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rachel Fieldhouse, Benjamin Thompson&lt;/i&gt;&lt;br/&gt;Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03900-8 Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.</description>
-    </item>
-    <item>
-      <title>Male chickadees with better spatial cognition sire more extra-pair young</title>
-      <link>https://elifesciences.org/articles/110905</link>
-      <guid>https://dx.doi.org/10.7554/eLife.110905</guid>
-      <description>&lt;b&gt;Relevance: 20% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Angela M Pitera, Benjamin R Sonnenberg, Bronwyn G Butcher, Carrie L Branch, Eli Bridge, Irby Lovette, Joseph F Welklin, Lauren Benedict, Michael S Webster, Virginia K Heinen, Vladimir Pravosudov&lt;/i&gt;&lt;br/&gt;Across animal taxa, females commonly mate with more than one male, even in monogamous mating systems. These extra-pair copulations and resulting young may increase the fitness of the female via a variety of mechanisms. The ‘good genes’ hypothesis suggests that socially monogamous females mate outside their pair bond to increase the fitness of their offspring via indirect genetic benefits, because extra-pair males do not provide parental care. We tested this hypothesis by quantifying extra-pair paternity in nonmigratory, food-caching mountain chickadees ( Poecile gambeli ). Chickadees rely on spatial cognition to recover scattered food caches, and variation in spatial cognition is associated with increased survival, longer lifespan, and is heritable. However, less is known about the role of sexual selection on spatial cognitive abilities. In the current study, we found that (1) males with better spatial cognitive abilities sired more extra-pair young and produced heavier offspring in their own nests compared to their poorer-performing counterparts, and (2) extra-pair males had significantly better spatial cognition than the social males they cuckolded. These results suggest that sexual selection shapes the evolution of spatial cognition in food-caching chickadees and are consistent with the good genes hypothesis, which posits that females gain indirect genetic benefits via extra-pair young.</description>
-      <pubDate>2026-11-25T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Physics-embedded neural spectral wave model</title>
@@ -136,6 +129,12 @@
       <description>&lt;b&gt;Relevance: 18% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jiaxuan Chen, Ryo Iguchi, Sota Hikasa, Takashi Tsuchiya&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
+      <title>Brain cells for hire: scientists are using computers that run on human neurons</title>
+      <link>https://www.nature.com/articles/d41586-026-03514-0</link>
+      <guid>https://www.nature.com/articles/d41586-026-03514-0</guid>
+      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu&lt;/i&gt;&lt;br/&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.</description>
+    </item>
+    <item>
       <title>Whole-animal functional integration shaped the evolution of mammalian stance and gait</title>
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aeg4662?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeg4662?af=R</guid>
@@ -154,29 +153,30 @@
       <description>&lt;b&gt;Relevance: 17% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ensar Aydemir&lt;/i&gt;&lt;br/&gt;Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03513-1 The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.</description>
     </item>
     <item>
-      <title>A gut–brain sensory-motor circuit regulates sugar ingestion in Drosophila</title>
-      <link>https://www.nature.com/articles/s41586-026-11315-8</link>
-      <guid>https://www.nature.com/articles/s41586-026-11315-8</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xinyue Cui, Matthew R. Meiselman, Staci N. Thornton, Sophia Gustin, Jennifer Jeter, Geoffrey W. Meissner, Nilay Yapici&lt;/i&gt;&lt;br/&gt;Nature, Published online: 25 November 2026; doi:10.1038/s41586-026-11315-8 In flies, sugar-sensing enteric neurons activate brain neurons that inhibit crop duct motor neurons, relaxing the foregut muscles to facilitate food transfer to the crop, which sustains ingestion and regulates food intake.</description>
+      <title>AI-designed molecules look impressive. How often do they work?</title>
+      <link>https://www.nature.com/articles/d41586-026-03887-2</link>
+      <guid>https://www.nature.com/articles/d41586-026-03887-2</guid>
+      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Amalio Telenti, Jure Leskovec&lt;/i&gt;&lt;br/&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03887-2 The gap between computational prediction and how a molecule functions in a living system needs better measurement and reporting.</description>
     </item>
     <item>
-      <title>What 580,000 ChatGPT messages reveal about how scientists use AI</title>
-      <link>https://www.nature.com/articles/d41586-026-03898-z</link>
-      <guid>https://www.nature.com/articles/d41586-026-03898-z</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Sarah Wild&lt;/i&gt;&lt;br/&gt;Nature, Published online: 30 November 2026; doi:10.1038/d41586-026-03898-z Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.</description>
-    </item>
-    <item>
-      <title>Nitric oxide feedback to ciliary photoreceptor cells gates a UV avoidance circuit</title>
-      <link>https://elifesciences.org/articles/91258</link>
-      <guid>https://dx.doi.org/10.7554/eLife.91258</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emily Savage, Gáspár Jékely, Kei Jokura, Kyle CA Wedgwood, Luis A Yañez Guerra, Martin Gühmann, Nobuo Ueda, Piotr Slowinski&lt;/i&gt;&lt;br/&gt;Nitric oxide (NO) produced by nitric oxide synthase (NOS) is a key regulator of animal physiology. Here, we uncover a function for NO in the integration of UV exposure and the gating of a UV-avoidance circuit. We studied UV/violet avoidance mediated by brain ciliary photoreceptors (cPRCs) in larvae of the annelid Platynereis dumerilii . In the larva, NOS is expressed in interneurons (INNOS) postsynaptic to cPRCs. UV stimulation of cPRCs triggers INNOS activation and NO production. NO signals retrogradely to cPRCs to induce their sustained post-stimulus activation through an unconventional guanylate cyclase. This late activation drives ciliary beating through serotonergic ciliomotor neurons during UV avoidance. In NOS mutants, retrograde signalling, ciliary activation, and UV avoidance are defective. By mathematical modelling, we recapitulate phototransduction and circuit dynamics in wild-type and mutant larvae. Our results reveal how NO-mediated retrograde signalling gates a synaptic circuit and induces short-term memory of UV exposure to orchestrate light-avoidance behaviour.</description>
-      <pubDate>2026-11-24T00:00:00+00:00</pubDate>
+      <title>Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits</title>
+      <link>https://elifesciences.org/articles/111303</link>
+      <guid>https://dx.doi.org/10.7554/eLife.111303</guid>
+      <description>&lt;b&gt;Relevance: 15% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Carie R Boychuk, Grace E Bostic, Jamie L Maguire, Jeffery A Boychuk, Kaylie E Dow, Sandy E Saunders&lt;/i&gt;&lt;br/&gt;Sudden unexpected death in epilepsy (SUDEP) is the leading cause of death in epilepsy. Although SUDEP results from cardiorespiratory arrest, its underlying mechanisms are poorly understood. Considering the association between stress-related disorders and epilepsy, we hypothesized that stress exaggerates autonomic reflexes critical in cardiorespiratory function to increase SUDEP susceptibility. Experiments were performed using a novel mouse model of SUDEP where hyperreactivity of central corticotropin-releasing hormone (CRH) neurons, produced by conditional deletion of Kcc2 in CRH neurons ( Kcc2 conditional knockout [cKO]), predisposes mice to SUDEP following seizure induction using the ventral intrahippocampal kainate (vIHKA) model of chronic epilepsy. In our study, both wild-type (WT) and Kcc2 cKO mice underwent vIHKA while monitored with EEG and ECG using in vivo telemetry and subsequently underwent terminal autonomic reflex testing. A resting tachycardia developed following vIHKA but subsided within a month in both WT and Kcc2 cKO mice. During spontaneous seizures, Kcc2 cKO mice had more pronounced reflex-like ictal bradycardias compared to WTs that notably occurred prior to seizure termination. vIHKA injection promoted time-dependent exaggeration of autonomic reflexes, with Kcc2 cKO mice exhibiting a pronounced serotonin-mediated Bezold–Jarisch reflex. Taken together, our findings indicate that increased autonomic disturbance burden parallels SUDEP susceptibility in mice with hyperreactive stress circuits.</description>
+      <pubDate>2026-11-30T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
       <link>https://www.nature.com/articles/s41562-026-02646-7</link>
       <guid>https://www.nature.com/articles/s41562-026-02646-7</guid>
       <description>&lt;b&gt;Relevance: 14% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Cuihua Shen&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02646-7 Deepfakes pollute digital space and need upstream safeguards</description>
+    </item>
+    <item>
+      <title>SPEx enables compartment-resolved proteomics via expansion microscopy–guided microdissection</title>
+      <link>https://elifesciences.org/articles/111393</link>
+      <guid>https://dx.doi.org/10.7554/eLife.111393</guid>
+      <description>&lt;b&gt;Relevance: 13% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexander Schmidt, Alexia Ferrand, Anne Spang, Curdin A Franziscus, Oliver Biehlmaier&lt;/i&gt;&lt;br/&gt;Cells contain different organelles and compartments that are essential for cellular function and life. These organelles and compartments need to communicate to assess cellular state in a changing environment, adapt to the new situation, and to ensure functionality and homeostasis. Moreover, organization and communication differ between cell types. However, our knowledge about these changes is still rather scarce. Subcellular spatial proteomics aims to fill this knowledge gap. While proximity labeling techniques represent a great advance, they do not provide precise spatial resolution. To overcome this limitation, we developed SPEx ( S ubcellular spatial P roteomics coupled to Ex pansion), in which we first expand cells about tenfold, laser micro-dissect regions of interest, and then perform mass spectrometry-based proteomics on these samples. We demonstrate the effectiveness of SPEx by determining the proteome of the Golgi, the nucleus, and the nucleoli. Importantly, we also identify novel components of these organelles. Combining inexpensive, already existing technologies makes SPEx readily usable by the wider scientific community.</description>
+      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Behavioural interventions shift carbon-pricing support only slightly</title>
