@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Wed, 02 Dec 2026 01:46:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:42:59 +0000</lastBuildDate>
     <item>
       <title>The representation of object-concept primitives across the macaque brain</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</link>
@@ -16,12 +16,6 @@
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
       <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</guid>
       <description>&lt;b&gt;Relevance: 35% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Tibin John, Yajun Zhou, Ayman Aljishi, Bastian Rieck, Nicholas B. Turk-Browne, Eyiyemisi C. Damisah&lt;/i&gt;&lt;br/&gt;John et al. show that repeated exposure to a looping sequence of scenes reshapes human hippocampal activity, altering both the tuning of single-neuron responses based on temporal distance and the geometry of population representations to encode the ring structure. These effects are absent in random sequences and in control regions.</description>
-    </item>
-    <item>
-      <title>Probabilistic neural code for subjective value and metacognition in human cortex</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aej2870?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aej2870?af=R</guid>
-      <description>&lt;b&gt;Relevance: 34% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ling Huang, Hui-Kuan Chung, Hsin-Hung Li&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
       <title>A functional influence based circuit motif that constrains the set of plausible algorithms of cortical function</title>
@@ -43,6 +37,13 @@
       <description>&lt;b&gt;Relevance: 31% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Fei Wang, Andrej Bicanski&lt;/i&gt;&lt;br/&gt;Wang and Bicanski propose a theory of subicular coding. Discontinuities in the world drive geometric representations in the subiculum, including boundary vector cells and corner cells. The framework generalizes to other domains, natural environments, and population responses, explaining seemingly different neural correlates as manifestations of the same principle.</description>
     </item>
     <item>
+      <title>Neural representation of associative threat learning in pulvinar divisions, lateral geniculate nucleus, and mediodorsal thalamus in humans</title>
+      <link>https://elifesciences.org/articles/108043</link>
+      <guid>https://dx.doi.org/10.7554/eLife.108043</guid>
+      <description>&lt;b&gt;Relevance: 30% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;B Isabel Moallem, Mohammed R Milad, Muhammad Badarnee, Stephen Maren, Zhenfu Wen&lt;/i&gt;&lt;br/&gt;Understanding the neural mechanisms underlying associative threat learning is essential for advancing behavioral models of threat and adaptation. We investigated distinct activation patterns across thalamic pulvinar divisions, the lateral geniculate nucleus (LGN), and the mediodorsal thalamus (MD) during associative threat learning using fMRI. The anterior pulvinar and MD exhibited parallel activation patterns that may reflect distinct contributions to automatic and more deliberative learning processes. Additionally, our findings suggest a hierarchical functional organization of pulvinar activation during fear conditioning, in which coordinated activation among inferior, lateral, medial, and anterior divisions may support the integration of threat-related information. Pulvinar divisions and the MD showed activation during extinction learning and exhibited activation patterns consistent with salience processing during extinction recall and threat renewal. LGN activation patterns were consistent with feedforward visual processing. These findings extend current models of threat learning and memory by suggesting distinct patterns of thalamic involvement across associative threat learning and memory and providing a functional framework for investigating thalamic contributions to these processes.</description>
+      <pubDate>2026-12-02T00:00:00+00:00</pubDate>
+    </item>
+    <item>
       <title>Phase coding supports neuronal replication and enables combinatorial problem solving</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2617434123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2617434123?af=R</guid>
@@ -55,23 +56,24 @@
       <description>&lt;b&gt;Relevance: 29% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Daniel P. Leman, Brian A. Cary, Wei Wen, Brian J. Lane, Diane Bissen, Nicole F. Wong, M. Regis Shanley, Krish B. Bhut, Gina G. Turrigiano&lt;/i&gt;&lt;br/&gt;Leman et al. find that rapid, vision-dependent learning triggers a slow resetting of firing rate set points in visual cortex. This resetting is driven by a homeostatic increase in excitatory drive, and preventing resetting impairs consolidation. Thus, learning can co-opt homeostatic plasticity to reset firing rate setpoints and enhance consolidation.</description>
     </item>
     <item>
-      <title>Hippocampal representations differentiate reactive and anticipatory responses during foraging under threat</title>
-      <link>https://elifesciences.org/articles/111762</link>
-      <guid>https://dx.doi.org/10.7554/eLife.111762</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;A David Redish, Chelsey C Damphousse, Olivia L Calvin&lt;/i&gt;&lt;br/&gt;Adaptive behavior under threat requires balancing reward pursuit against the risk of harm. During approach-avoidance conflict, animals often pause at decision points, but whether these pauses reflect a unified process or distinct decision states remains unclear. Here, we replicate and extend findings from Calvin et al., 2025, by analyzing hippocampal activity in rats performing a pseudo-predator foraging task across two cohorts. We compared mid-track aborts (MTAs), mid-track continues (MTCs), and retreats. Behaviorally, MTAs and MTCs emerged from a shared pause state but diverged in outcome, whereas retreats reflected rapid escape following attack. Despite similar endpoints, retreats and MTAs differed in movement dynamics and neural activity. During retreats, hippocampal representations remained biased toward the attack location. In contrast, representations during MTAs shifted toward safe locations. During pauses, representations differed according to subsequent behavior: pauses preceding MTAs showed greater decoded probability near the attack region, whereas pauses preceding MTCs showed greater decoded probability to goal locations. These differences were present during the outbound approach, suggesting decision-related processes emerged early on in the journey. Together, these findings dissociate hippocampal representations associated with reactive escape from those underlying anticipatory, anxiety-like decision-making, suggesting that the hippocampus dynamically tracks behaviorally relevant features to guide decisions under threat.</description>
-      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>Visual learning through auditory reactivation during wakefulness and sleep</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh7643?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh7643?af=R</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Musi Xie, Zhuoqun Li, Yuxin Fan, Yifan Li, Xingbei Wan, Sirui Yang, Shiman Huang, Chengsi Zhao, Ning Ma, Fang Fang, Xilin Zhang&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
+      <title>Individual taste preferences predict cortical taste dynamics but are modified by experience</title>
+      <link>https://elifesciences.org/articles/110155</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110155</guid>
+      <description>&lt;b&gt;Relevance: 29% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ainsley E Craddock, Bradly Stone, Donald B Katz, Ethan Crouse, Jian-You Lin, Kathleen C Maigler&lt;/i&gt;&lt;br/&gt;As is true in humans, no two rodents prefer precisely the same tastes. Furthermore, no one rodent keeps precisely the same taste preferences forever. Here, we have made use of this between- and within-animal variability to generate and test novel hypotheses about the stability and malleability of neural perceptual coding. We used a brief-access task (BAT) to reveal both individual differences in taste preferences and shifting preferences within individual rats (quantified in terms of lick bout lengths). We moved on to show that these phenomena are not simply random variation: first, by demonstrating that gustatory cortical (GC) taste response dynamics, the late part of which reflect palatability, match that individual rat’s BAT preferences (evaluated almost 2 weeks prior) better than canonical preference patterns; that is, individual differences in preferences reflect differences in neural taste processing. This match, however, links neural taste processing only to the most recent BAT session—GC palatability processing does not reflect performance in earlier BAT sessions. We hypothesized that any tasting experience might impact taste processing (i.e., not just BAT licking), and tested this hypothesis by adding a second session of GC taste-response recordings; palatability-epoch taste responses in this later session no longer matched the most recent pre-recording BAT session, demonstrating that responses following the first electrophysiology session had changed. Together, these data demonstrate that every tasting experience (regardless of the method of taste delivery) changes the rat’s processing of those tastes.</description>
+      <pubDate>2026-12-02T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Brain area’s mysterious role in speech decoded at last</title>
       <link>https://www.nature.com/articles/d41586-026-03800-x</link>
       <guid>https://www.nature.com/articles/d41586-026-03800-x</guid>
       <description>&lt;b&gt;Relevance: 27% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-x Wernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task.</description>
+    </item>
+    <item>
+      <title>The time course of neural activity predictive of self-initiated movement</title>
+      <link>https://elifesciences.org/articles/109913</link>
+      <guid>https://dx.doi.org/10.7554/eLife.109913</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Aaron Schurger, Lucas Jeay-Bizot, Mehmet Basbug, Robert Schapire, Uri Maoz&lt;/i&gt;&lt;br/&gt;Decades of research have shown that early ramping activity is a very reliable antecedent of self-initiated movement. However, the dominant paradigm has been to only analyze data epochs culminating in movement, which discounts how often slow ramping might occur when no movement follows. To address this, we introduced a matched control condition that did not culminate in movement. We recorded electroencephalography data and compared these two conditions using a variety of powerful machine learning classifiers. Although early ramping activity was present, it was not useful in predicting movement. Instead, classification accuracy rose abruptly about 100 ms before movement. By contrast, the traditional approach reproduced the spurious impression of early predictability. Our results substantially constrain the interpretation that early electroencephalography (EEG) antecedents, including the readiness potential (RP), reflect a commitment to act, instead indicating that EEG-detectable evidence consistent with such a commitment emerges closer to movement onset, in line with the timing of conscious intention and the capacity for late movement inhibition. More broadly, our results show that a reliable antecedent is not necessarily a good predictor, underscoring the need for proper control conditions in time series analyses.</description>
+      <pubDate>2026-12-02T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect</title>
@@ -93,10 +95,28 @@
       <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;P. Thomas SchoenemannJia-Hong GaoGuoyuan YangaCognitive Science Program, Indiana University, Bloomington, IN 47405bDepartment of Anthropology, Indiana University, Bloomington, IN 47405chttps://ror.org/01z4pqw17Stone Age Institute, Bloomington, IN 47407dhttps://ror.org/02v51f717Center for Magnetic Resonance Imaging Research, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, Chinaehttps://ror.org/01skt4w74School of Interdisciplinary Science, Beijing Institute of Technology, Beijing 100081, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026.</description>
     </item>
     <item>
+      <title>Dopamine reward transients calibrate movement timing via next-trial updates</title>
+      <link>https://www.nature.com/articles/s41586-026-11286-w</link>
+      <guid>https://www.nature.com/articles/s41586-026-11286-w</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Allison E. Hamilos, Isabella C. Wijsman, Qinxin Ding, Pichamon Assawaphadungsit, Zeynep Ozcan, Elias Norri, Kimberly Reinhold, Bernardo L. Sabatini, John A. Assad&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11286-w The functions of dopamine in reward, motivation and movement in mice are causally linked by a process in which phasic striatal dopamine rapidly and persistently recalibrates the propensity to move.</description>
+    </item>
+    <item>
       <title>Small reconstructed brain differences may still have evolutionary relevance</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2632704123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2632704123?af=R</guid>
       <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Takanori KochiyamaNaomichi OgiharaHiroki C. TanabeNorihiro SadatoTakeru Akazawaahttps://ror.org/01pe1d703Department of Cognitive Neuroscience, Advanced Telecommunications Research Institute International, Kyoto 619-0288, Japanbhttps://ror.org/057zh3y96Department of Biological Sciences, Graduate School of Science, The University of Tokyo, Tokyo 113-0033, Japanchttps://ror.org/04chrp450Department of Cognitive and Psychological Sciences, Graduate School of Informatics, Nagoya University, Nagoya 464-8601, Japandhttps://ror.org/0197nmd03Research Organization of Science and Technology, Ritsumeikan University, Kusatsu 525-8577, Japanehttps://ror.org/048v13307Section of Brain Function Information, National Institute for Physiological Sciences, Okazaki 444-8585, Japanfhttps://ror.org/00rghrr56Research Institute, Kochi University of Technology, Kochi 782-8502, Japan&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026.</description>
+    </item>
+    <item>
+      <title>Ad hoc conceptual pacts generalize to undiscussed objects</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aed4949?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aed4949?af=R</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Anya Ji, Claire Augusta Bergey, Ron Eliav, Yoav Artzi, Robert D. Hawkins&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
+    </item>
+    <item>
+      <title>Resting-state neural archetypes link specific cognitive strategies to chronic pain</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aec7369?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aec7369?af=R</guid>
+      <description>&lt;b&gt;Relevance: 24% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Francesco Scarlatti, Ludovic Dormegny-Jeanjean, Roman Schefzik, Tobias Banaschewski, Arun L. W. Bokde, Rüdiger Brühl, Sylvane Desrivières, Hugh Garavan, Penny Gowland, Antoine Grigis, Andreas Heinz, Jean-Luc Martinot, Marie-Laure Paillère Martinot, Eric Artiges, Dimitri Papadopoulos Orfanos, Luise Poustka, Michael N. Smolka, Sarah Hohmann, Nathalie Holz, Nilakshi Vaidya, Henrik Walter, Robert Whelan, Gunter Schumann, Frauke Nees, Emanuel Schwarz, Martin Löffler, Jack R. Foucher, Herta Flor, IMAGEN Consortium&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
     </item>
     <item>
       <title>Cognitive diversity and majority rule</title>
@@ -105,16 +125,16 @@
       <description>&lt;b&gt;Relevance: 24% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lu HongP. J. LambersonScott E. PageVille A. Satopääahttps://ror.org/04b6x2g63Department of Finance, Quinlan School of Business, Loyola University Chicago, Chicago, IL 60611bDepartment of Communication, University of California Los Angeles, Los Angeles, CA 90095chttps://ror.org/00jmfr291Department of Management, University of Michigan, Ann Arbor, MI 48109dhttps://ror.org/01arysc35Santa Fe Institute, Santa Fe, NM 87501eDepartment of Technology and Operations Management, Institut Européen d’Administration des Affaires, Boulevard de Constance, Fontainebleau Cedex 77305, France&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceThis study compares two models of majority rule decision-making across eight empirical datasets and one simulated dataset. The first assumes independent generated signals and makes a point prediction as a function of individual accuracy. The ...</description>
     </item>
     <item>
-      <title>Audio long read: The world’s most precious brain samples — and what they teach us about being human</title>
-      <link>https://www.nature.com/articles/d41586-026-03900-8</link>
-      <guid>https://www.nature.com/articles/d41586-026-03900-8</guid>
-      <description>&lt;b&gt;Relevance: 23% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rachel Fieldhouse, Benjamin Thompson&lt;/i&gt;&lt;br/&gt;Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03900-8 Rare neurons taken from living humans are helping researchers test how brain cells behave in their natural environment.</description>
+      <title>A cortical basis for perception of internal gut sensations</title>
+      <link>https://www.nature.com/articles/s41586-026-11340-7</link>
+      <guid>https://www.nature.com/articles/s41586-026-11340-7</guid>
+      <description>&lt;b&gt;Relevance: 24% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Omer Rafael, Stav Shtiglitz, Juliet Miller, Yael Prilutski, Itay Talpir, Ayal Lavi, Yoav Livneh&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11340-7 A quantitative framework for studying internal perception establishes a neural basis for perception of internal sensation.</description>
     </item>
     <item>
-      <title>Physics-embedded neural spectral wave model</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aei3813?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei3813?af=R</guid>
-      <description>&lt;b&gt;Relevance: 20% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Guangyu Gary Yang, Haoyu Jiang, Wenfang Lu, Dong Wang&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
+      <title>How the brain makes sense of nerve signals from the gut</title>
+      <link>https://www.nature.com/articles/d41586-026-03615-w</link>
+      <guid>https://www.nature.com/articles/d41586-026-03615-w</guid>
+      <description>&lt;b&gt;Relevance: 23% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Sung-Yon Kim&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03615-w Training mice to report nerve stimulation shows that a brain region both represents the inputs and shapes judgements about whether they occurred.</description>
     </item>
     <item>
       <title>Neural interface without a scalpel</title>
@@ -123,22 +143,10 @@
       <description>&lt;b&gt;Relevance: 19% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Michael Dimitriou&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02572-8 For people who are paralysed by spinal cord injury, regaining hand use is a top priority. Yet the most capable neural interfaces have relied on surgically implanted electrodes. Yang, Rawji, Gibbs and colleagues show that individual motor units, read non-invasively using surface electrodes, can deliver multidimensional control even amid involuntary background muscle activity.</description>
     </item>
     <item>
-      <title>Spectral dynamics reservoir computing: High-performance neuromorphic computation from coarse spectra</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aei3204?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei3204?af=R</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jiaxuan Chen, Ryo Iguchi, Sota Hikasa, Takashi Tsuchiya&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
-    </item>
-    <item>
       <title>Brain cells for hire: scientists are using computers that run on human neurons</title>
       <link>https://www.nature.com/articles/d41586-026-03514-0</link>
       <guid>https://www.nature.com/articles/d41586-026-03514-0</guid>
       <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu&lt;/i&gt;&lt;br/&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.</description>
-    </item>
-    <item>
-      <title>Whole-animal functional integration shaped the evolution of mammalian stance and gait</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeg4662?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeg4662?af=R</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Peter J. Bishop, Richard W. Blob, Stephanie E. Pierce&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 48, November 2026.</description>
     </item>
     <item>
       <title>Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings</title>
@@ -147,23 +155,16 @@
       <description>&lt;b&gt;Relevance: 17% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xingchen Yang, Vishal Rawji, Ciara Gibbs, Tianyu Jia, Lara Gouveia Vila, Agnese Grison, Ajoy Nair, Dario Farina, Juan Alvaro Gallego&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02626-x Yang, Rawji, Gibbs and colleagues show that participants with spinal cord injury can modulate the activity of motor units from their paralysed hand to control a computer cursor in 3D, play video games and drive a virtual wheelchair.</description>
     </item>
     <item>
-      <title>From sketch to publication-ready flowchart: how AI tools can bridge the gap</title>
-      <link>https://www.nature.com/articles/d41586-026-03513-1</link>
-      <guid>https://www.nature.com/articles/d41586-026-03513-1</guid>
-      <description>&lt;b&gt;Relevance: 17% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ensar Aydemir&lt;/i&gt;&lt;br/&gt;Nature, Published online: 25 November 2026; doi:10.1038/d41586-026-03513-1 The use of generative AI is a practical way to translate hand-drawn scientific diagrams into digital formats without handing over total control, explains Ensar Aydemir.</description>
+      <title>Dopamine D2 autoreceptors gate cocaine abuse vulnerability with discriminative marker of risk</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh8250?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh8250?af=R</guid>
+      <description>&lt;b&gt;Relevance: 15% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Erin M. Murray, Daniel Diaz-Urbina, Roland Bock, Emilya Ventriglia, Anna E. Tischer, Jung Hoon Shin, SeulAh Lee, Lucy G. Anderson, Sydney Cerveny, Isabel Bleimeister, Miriam E. Bocarsly, Michael Michaelides, Veronica A. Alvarez&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
     </item>
     <item>
-      <title>AI-designed molecules look impressive. How often do they work?</title>
-      <link>https://www.nature.com/articles/d41586-026-03887-2</link>
-      <guid>https://www.nature.com/articles/d41586-026-03887-2</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Amalio Telenti, Jure Leskovec&lt;/i&gt;&lt;br/&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03887-2 The gap between computational prediction and how a molecule functions in a living system needs better measurement and reporting.</description>
-    </item>
-    <item>
-      <title>Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits</title>
-      <link>https://elifesciences.org/articles/111303</link>
-      <guid>https://dx.doi.org/10.7554/eLife.111303</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Carie R Boychuk, Grace E Bostic, Jamie L Maguire, Jeffery A Boychuk, Kaylie E Dow, Sandy E Saunders&lt;/i&gt;&lt;br/&gt;Sudden unexpected death in epilepsy (SUDEP) is the leading cause of death in epilepsy. Although SUDEP results from cardiorespiratory arrest, its underlying mechanisms are poorly understood. Considering the association between stress-related disorders and epilepsy, we hypothesized that stress exaggerates autonomic reflexes critical in cardiorespiratory function to increase SUDEP susceptibility. Experiments were performed using a novel mouse model of SUDEP where hyperreactivity of central corticotropin-releasing hormone (CRH) neurons, produced by conditional deletion of Kcc2 in CRH neurons ( Kcc2 conditional knockout [cKO]), predisposes mice to SUDEP following seizure induction using the ventral intrahippocampal kainate (vIHKA) model of chronic epilepsy. In our study, both wild-type (WT) and Kcc2 cKO mice underwent vIHKA while monitored with EEG and ECG using in vivo telemetry and subsequently underwent terminal autonomic reflex testing. A resting tachycardia developed following vIHKA but subsided within a month in both WT and Kcc2 cKO mice. During spontaneous seizures, Kcc2 cKO mice had more pronounced reflex-like ictal bradycardias compared to WTs that notably occurred prior to seizure termination. vIHKA injection promoted time-dependent exaggeration of autonomic reflexes, with Kcc2 cKO mice exhibiting a pronounced serotonin-mediated Bezold–Jarisch reflex. Taken together, our findings indicate that increased autonomic disturbance burden parallels SUDEP susceptibility in mice with hyperreactive stress circuits.</description>
-      <pubDate>2026-11-30T00:00:00+00:00</pubDate>
+      <title>SIX6OS1 couples synapsis extension and crossover designation in mice</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aek3272?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aek3272?af=R</guid>
+      <description>&lt;b&gt;Relevance: 14% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Suixing Fan, Yuying Jiao, Hailong Liu, Liangliang Xu, Bo Yang, Jingwei Ye, Zhiheng Wang, Huan Zhang, Gang Yang, Muhammad Zubair, Yuewen Wang, Qumar Zaman, Khalid Khan, Ansar Hussain, Muhammad Shoaib, Ghulam Mustafa, Yousaf Raza, Bo Xu, Qiaomei Hao, Chengdong Huang, Hanwei Jiang, Qinghua Shi&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
     </item>
     <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
@@ -172,17 +173,16 @@
       <description>&lt;b&gt;Relevance: 14% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Cuihua Shen&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02646-7 Deepfakes pollute digital space and need upstream safeguards</description>
     </item>
     <item>
-      <title>SPEx enables compartment-resolved proteomics via expansion microscopy–guided microdissection</title>
-      <link>https://elifesciences.org/articles/111393</link>
-      <guid>https://dx.doi.org/10.7554/eLife.111393</guid>
-      <description>&lt;b&gt;Relevance: 13% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexander Schmidt, Alexia Ferrand, Anne Spang, Curdin A Franziscus, Oliver Biehlmaier&lt;/i&gt;&lt;br/&gt;Cells contain different organelles and compartments that are essential for cellular function and life. These organelles and compartments need to communicate to assess cellular state in a changing environment, adapt to the new situation, and to ensure functionality and homeostasis. Moreover, organization and communication differ between cell types. However, our knowledge about these changes is still rather scarce. Subcellular spatial proteomics aims to fill this knowledge gap. While proximity labeling techniques represent a great advance, they do not provide precise spatial resolution. To overcome this limitation, we developed SPEx ( S ubcellular spatial P roteomics coupled to Ex pansion), in which we first expand cells about tenfold, laser micro-dissect regions of interest, and then perform mass spectrometry-based proteomics on these samples. We demonstrate the effectiveness of SPEx by determining the proteome of the Golgi, the nucleus, and the nucleoli. Importantly, we also identify novel components of these organelles. Combining inexpensive, already existing technologies makes SPEx readily usable by the wider scientific community.</description>
-      <pubDate>2026-11-26T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>Behavioural interventions shift carbon-pricing support only slightly</title>
       <link>https://www.nature.com/articles/s41562-026-02628-9</link>
       <guid>https://www.nature.com/articles/s41562-026-02628-9</guid>
       <description>&lt;b&gt;Relevance: 13% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02628-9 Across 55 independently designed experiments with 19,558 participants from the USA, behavioural interventions produced a small increase in support for carbon pricing. Participating researchers substantially overestimated these effects.</description>
+    </item>
+    <item>
+      <title>Talk with me when the dictionary ends</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aen5949?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aen5949?af=R</guid>
+      <description>&lt;b&gt;Relevance: 11% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Qian Wang and Fang Fang&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
     </item>
     <item>
       <title>Research that will survive a fast-paced world</title>
