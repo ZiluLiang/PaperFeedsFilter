@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Thu, 03 Dec 2026 06:42:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:35:43 +0000</lastBuildDate>
     <item>
       <title>The representation of object-concept primitives across the macaque brain</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</link>
@@ -61,12 +61,6 @@
       <guid>https://dx.doi.org/10.7554/eLife.110155</guid>
       <description>&lt;b&gt;Relevance: 29% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ainsley E Craddock, Bradly Stone, Donald B Katz, Ethan Crouse, Jian-You Lin, Kathleen C Maigler&lt;/i&gt;&lt;br/&gt;As is true in humans, no two rodents prefer precisely the same tastes. Furthermore, no one rodent keeps precisely the same taste preferences forever. Here, we have made use of this between- and within-animal variability to generate and test novel hypotheses about the stability and malleability of neural perceptual coding. We used a brief-access task (BAT) to reveal both individual differences in taste preferences and shifting preferences within individual rats (quantified in terms of lick bout lengths). We moved on to show that these phenomena are not simply random variation: first, by demonstrating that gustatory cortical (GC) taste response dynamics, the late part of which reflect palatability, match that individual rat’s BAT preferences (evaluated almost 2 weeks prior) better than canonical preference patterns; that is, individual differences in preferences reflect differences in neural taste processing. This match, however, links neural taste processing only to the most recent BAT session—GC palatability processing does not reflect performance in earlier BAT sessions. We hypothesized that any tasting experience might impact taste processing (i.e., not just BAT licking), and tested this hypothesis by adding a second session of GC taste-response recordings; palatability-epoch taste responses in this later session no longer matched the most recent pre-recording BAT session, demonstrating that responses following the first electrophysiology session had changed. Together, these data demonstrate that every tasting experience (regardless of the method of taste delivery) changes the rat’s processing of those tastes.</description>
       <pubDate>2026-12-02T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>Brain area’s mysterious role in speech decoded at last</title>
-      <link>https://www.nature.com/articles/d41586-026-03800-x</link>
-      <guid>https://www.nature.com/articles/d41586-026-03800-x</guid>
-      <description>&lt;b&gt;Relevance: 27% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 27 November 2026; doi:10.1038/d41586-026-03800-x Wernicke’s area is known for processing spoken words, but brain recordings reveal that it also makes a crucial contribution to a related cognitive task.</description>
     </item>
     <item>
       <title>The time course of neural activity predictive of self-initiated movement</title>
@@ -146,7 +140,13 @@
       <title>Brain cells for hire: scientists are using computers that run on human neurons</title>
       <link>https://www.nature.com/articles/d41586-026-03514-0</link>
       <guid>https://www.nature.com/articles/d41586-026-03514-0</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu&lt;/i&gt;&lt;br/&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware are making it easier for scientists to work on biocomputers.</description>
+      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu&lt;/i&gt;&lt;br/&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware is making it easier for scientists to work on biocomputers.</description>
+    </item>
+    <item>
+      <title>Expanding the lexicon of composite elements in the gene regulatory code</title>
+      <link>https://www.nature.com/articles/s41586-026-11356-z</link>
+      <guid>https://www.nature.com/articles/s41586-026-11356-z</guid>
+      <description>&lt;b&gt;Relevance: 17% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jingyu Fan, Virendra K. Chaudhri, Deepa Bisht, Nicholas A. Pease, Swapnil Keshari, Peter Gerges, David Reed Hall, Vivian Fang Yi, Susan Kales, Ching-Huang Ho, Jishnu Das, John P. Ray, Ryan Tewhey, Clifford A. Meyer, Nidhi Sahni, Harinder Singh&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11356-z Genome-wide identification and functional validation of composite transcription factor elements, combined with deep learning, reveal a cell-type-specific higher-order regulatory lexicon that improves interpretation of gene regulatory grammar and disease-associated non-coding variants.</description>
     </item>
     <item>
       <title>Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings</title>
@@ -191,25 +191,32 @@
       <description>&lt;b&gt;Relevance: 11% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Edmond Awad, Katarzyna Doniec, Gerd Gigerenzer&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02643-w Crises and technological waves pull science towards fast, trend-driven work. But a drift towards timely research might negatively affect quality and limit the methods, infrastructure and datasets that accumulate value slowly. We discuss how researchers, funders and journals can draw lasting value from urgency-driven research.</description>
     </item>
     <item>
-      <title>AI-based digital pathology defines spatial border ecosystems in triple-negative breast cancer | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aei6252</link>
-      <guid>https://www.science.org/doi/10.1126/science.aei6252</guid>
-      <description>&lt;b&gt;Relevance: 10% | Source: Science&lt;/b&gt;&lt;br/&gt;The invasive tumor border in triple-negative breast cancer (TNBC) is currently poorly understood. We integrated digital pathology and spatial multi-omics to define border ecosystems in TNBC. AI-based digital pathology identified five border ecosystems, ...</description>
-      <pubDate>2026-11-26T09:01:00-05:00</pubDate>
+      <title>Engineered protein circuits for cancer therapy | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.ady7257</link>
+      <guid>https://www.science.org/doi/10.1126/science.ady7257</guid>
+      <description>&lt;b&gt;Relevance: 5% | Source: Science&lt;/b&gt;&lt;br/&gt;A central challenge in cancer therapy is selectively killing cancer cells while minimizing resistance. Here, we engineered modular protease-based protein circuits that can sense mutant RAS and conditionally activate cell death. The circuits were ...</description>
+      <pubDate>2026-12-03T09:01:00-05:00</pubDate>
     </item>
     <item>
-      <title>Mechanisms of nucleosome disruption shape epigenetic inheritance pathway choice | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aek0813</link>
-      <guid>https://www.science.org/doi/10.1126/science.aek0813</guid>
-      <description>&lt;b&gt;Relevance: 4% | Source: Science&lt;/b&gt;&lt;br/&gt;Maintaining cell identity requires duplicating the genome and epigenome during S phase. As DNA is copied, histones extracted from parental nucleosomes are transferred to nascent strands, which preserves the position of epigenetic marks. How the replisome ...</description>
-      <pubDate>2026-11-26T09:01:00-05:00</pubDate>
+      <title>About time: Observation of time reflection at optical frequencies | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.aek6411</link>
+      <guid>https://www.science.org/doi/10.1126/science.aek6411</guid>
+      <description>&lt;b&gt;Relevance: 5% | Source: Science&lt;/b&gt;&lt;br/&gt;Time-reflection occurs when a wave is propagating in a medium undergoing a large abrupt change in its properties: the wave splits into a time-refracted wave and a time-reflected wave. The time-refracted wave continues along its original course whereas ...</description>
+      <pubDate>2026-12-03T09:01:00-05:00</pubDate>
     </item>
     <item>
-      <title>Binding kinetics enable tumor-selective MAPK and growth suppression by a Type 1 RAF inhibitor | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aed6493</link>
-      <guid>https://www.science.org/doi/10.1126/science.aed6493</guid>
-      <description>&lt;b&gt;Relevance: 0% | Source: Science&lt;/b&gt;&lt;br/&gt;Targeting the RAS/MAPK pathway has long been constrained by dose-limiting toxicity in normal tissues at doses required for durable tumor control. Although Type 1.5 RAF inhibitors improved selectivity in BRAF(V600X)-monomer tumors, a comparable strategy ...</description>
-      <pubDate>2026-11-26T09:01:00-05:00</pubDate>
+      <title>Petroseismic evidence for eruptible magma underneath Toba | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.aeg9760</link>
+      <guid>https://www.science.org/doi/10.1126/science.aeg9760</guid>
+      <description>&lt;b&gt;Relevance: 3% | Source: Science&lt;/b&gt;&lt;br/&gt;The magma plumbing system under the Toba caldera has the potential to produce globally disruptive volcanic eruptions. Typically, geophysical images of such plumbing systems are qualitatively interpreted with petrological constraints. In this work, we ...</description>
+      <pubDate>2026-12-03T09:01:00-05:00</pubDate>
+    </item>
+    <item>
+      <title>Cooperative nickel catalysis as a unifying strategy for C(sp2)-C(sp3) cross-electrophile coupling | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.aei5400</link>
+      <guid>https://www.science.org/doi/10.1126/science.aei5400</guid>
+      <description>&lt;b&gt;Relevance: 0% | Source: Science&lt;/b&gt;&lt;br/&gt;Generality in nickel-catalyzed cross-electrophile coupling (XEC) reactions across the major classes of electrophiles is impeded by either mismatched rates of electrophile activation or by unproductive reduction of alkyl partners over catalysts. Here, we ...</description>
+      <pubDate>2026-12-03T09:01:00-05:00</pubDate>
     </item>
   </channel>
 </rss>
