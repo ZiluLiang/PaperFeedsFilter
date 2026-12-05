@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Fri, 04 Dec 2026 14:35:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:25:16 +0000</lastBuildDate>
     <item>
       <title>The representation of object-concept primitives across the macaque brain</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</link>
@@ -77,6 +77,18 @@
       <pubDate>2026-11-30T00:00:00+00:00</pubDate>
     </item>
     <item>
+      <title>A structure-trace framework for identifying neuromorphic computing advantages</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aej6790?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aej6790?af=R</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;James B. Aimone&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
+    </item>
+    <item>
+      <title>Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.ady5506?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.ady5506?af=R</guid>
+      <description>&lt;b&gt;Relevance: 26% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ashlea A. Morgan, Nuno D. Alves, Saige Power, Emily Boltcreed, Gregory Stevens, Edgar Garcia, Stefano Cataldi, Eduardo Ortiz, Jasper Filardo, Alessia Manganaro, Tamanna T. Yeasmin, Alexandra Mackay, Liz Rajesh, Derya Sargin, Carla Hanna, Arwa L. Adib, Annette Ziolkowski-Blake, Evelyn K. Lambe, Mark S. Ansorge&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
+    </item>
+    <item>
       <title>Anterior cingulate cortex neurons parse speakers in a natural cocktail party</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2601809123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2601809123?af=R</guid>
@@ -105,6 +117,12 @@
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aed4949?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aed4949?af=R</guid>
       <description>&lt;b&gt;Relevance: 25% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Anya Ji, Claire Augusta Bergey, Ron Eliav, Yoav Artzi, Robert D. Hawkins&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
+    </item>
+    <item>
+      <title>Nicotinic signaling drives silent synapse maturation in the developing prefrontal cortex</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aed4947?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aed4947?af=R</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Luis E. Gomez Wulschner, Victoria M. Hoelscher, Won Chan Oh&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
     </item>
     <item>
       <title>Resting-state neural archetypes link specific cognitive strategies to chronic pain</title>
@@ -137,12 +155,6 @@
       <description>&lt;b&gt;Relevance: 19% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Michael Dimitriou&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02572-8 For people who are paralysed by spinal cord injury, regaining hand use is a top priority. Yet the most capable neural interfaces have relied on surgically implanted electrodes. Yang, Rawji, Gibbs and colleagues show that individual motor units, read non-invasively using surface electrodes, can deliver multidimensional control even amid involuntary background muscle activity.</description>
     </item>
     <item>
-      <title>Brain cells for hire: scientists are using computers that run on human neurons</title>
-      <link>https://www.nature.com/articles/d41586-026-03514-0</link>
-      <guid>https://www.nature.com/articles/d41586-026-03514-0</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu&lt;/i&gt;&lt;br/&gt;Nature, Published online: 01 December 2026; doi:10.1038/d41586-026-03514-0 Commercial hardware is making it easier for scientists to work on biocomputers.</description>
-    </item>
-    <item>
       <title>Expanding the lexicon of composite elements in the gene regulatory code</title>
       <link>https://www.nature.com/articles/s41586-026-11356-z</link>
       <guid>https://www.nature.com/articles/s41586-026-11356-z</guid>
@@ -155,16 +167,10 @@
       <description>&lt;b&gt;Relevance: 17% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xingchen Yang, Vishal Rawji, Ciara Gibbs, Tianyu Jia, Lara Gouveia Vila, Agnese Grison, Ajoy Nair, Dario Farina, Juan Alvaro Gallego&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02626-x Yang, Rawji, Gibbs and colleagues show that participants with spinal cord injury can modulate the activity of motor units from their paralysed hand to control a computer cursor in 3D, play video games and drive a virtual wheelchair.</description>
     </item>
     <item>
-      <title>Dopamine D2 autoreceptors gate cocaine abuse vulnerability with discriminative marker of risk</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh8250?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh8250?af=R</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Erin M. Murray, Daniel Diaz-Urbina, Roland Bock, Emilya Ventriglia, Anna E. Tischer, Jung Hoon Shin, SeulAh Lee, Lucy G. Anderson, Sydney Cerveny, Isabel Bleimeister, Miriam E. Bocarsly, Michael Michaelides, Veronica A. Alvarez&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
-    </item>
-    <item>
-      <title>SIX6OS1 couples synapsis extension and crossover designation in mice</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aek3272?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aek3272?af=R</guid>
-      <description>&lt;b&gt;Relevance: 14% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Suixing Fan, Yuying Jiao, Hailong Liu, Liangliang Xu, Bo Yang, Jingwei Ye, Zhiheng Wang, Huan Zhang, Gang Yang, Muhammad Zubair, Yuewen Wang, Qumar Zaman, Khalid Khan, Ansar Hussain, Muhammad Shoaib, Ghulam Mustafa, Yousaf Raza, Bo Xu, Qiaomei Hao, Chengdong Huang, Hanwei Jiang, Qinghua Shi&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
+      <title>Activation of sleep’s ultradian oscillator by melatonin</title>
+      <link>https://www.nature.com/articles/s41586-026-11363-0</link>
+      <guid>https://www.nature.com/articles/s41586-026-11363-0</guid>
+      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emma L. Morris, Juan Luis Riquelme, Takehito Tomita, Lorenz A. Fenk, Michaela Klinkmann, Julian D. Langer, Gilles Laurent&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11363-0 Experiments in bearded dragons demonstrate that melatonin activates neural circuits responsible for the sleep-related ultradian brain rhythm, independently of behavioural sleep, showing a distinction between electrophysiological and behavioural sleep regulation.</description>
     </item>
     <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
@@ -177,12 +183,6 @@
       <link>https://www.nature.com/articles/s41562-026-02628-9</link>
       <guid>https://www.nature.com/articles/s41562-026-02628-9</guid>
       <description>&lt;b&gt;Relevance: 13% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02628-9 Across 55 independently designed experiments with 19,558 participants from the USA, behavioural interventions produced a small increase in support for carbon pricing. Participating researchers substantially overestimated these effects.</description>
-    </item>
-    <item>
-      <title>Talk with me when the dictionary ends</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aen5949?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aen5949?af=R</guid>
-      <description>&lt;b&gt;Relevance: 11% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Qian Wang and Fang Fang&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
     </item>
     <item>
       <title>Research that will survive a fast-paced world</title>
