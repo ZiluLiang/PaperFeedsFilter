@@ -4,13 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Sun, 06 Dec 2026 15:27:57 +0000</lastBuildDate>
-    <item>
-      <title>The representation of object-concept primitives across the macaque brain</title>
-      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</link>
-      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01412-0?rss=yes</guid>
-      <description>&lt;b&gt;Relevance: 35% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Spencer R. Loggia, Helen E. Feibes, Stuart Duffield, Karthik Kasi, Bevil R. Conway&lt;/i&gt;&lt;br/&gt;Loggia et al. train macaques for years on color-shape associations, then use fMRI while the monkeys “hold in mind” features cued by their associates. The results suggest a whole-brain blueprint for object concepts: retinotopic cortex encodes perception, anterior IT uses color as a concept scaffold, and frontal cortex mediates decisions.</description>
-    </item>
+    <lastBuildDate>Mon, 07 Dec 2026 18:52:17 +0000</lastBuildDate>
     <item>
       <title>Learning of visual sequences by neurons in the human hippocampus</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
@@ -23,6 +17,13 @@
       <guid>https://dx.doi.org/10.7554/eLife.110827</guid>
       <description>&lt;b&gt;Relevance: 32% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Anna Vasilevskaya, Georg B Keller&lt;/i&gt;&lt;br/&gt;There are several plausible algorithms for cortical function that are specific enough to make testable predictions of the interactions between functionally identified cell types. Many of these algorithms are based on some variant of predictive processing. Here, we set out to experimentally distinguish between two such predictive processing variants. A central point of variability between them lies in the proposed vertical communication between layer 2/3 and layer 5, which stems from the diverging assumptions about the computational role of layer 5. One assumes a hierarchically organized architecture and proposes that, within a given node of the network, layer 5 conveys unexplained bottom-up input to prediction error neurons of layer 2/3. The other proposes a non-hierarchical architecture in which internal representation neurons of layer 5 provide predictions for the local prediction error neurons of layer 2/3. We show that the functional influence of layer 2/3 cell types on layer 5 is incompatible with the hierarchical variant, while the functional influence of layer 5 cell types on prediction error neurons of layer 2/3 is incompatible with the non-hierarchical variant. Given these data, we can constrain the space of plausible algorithms of cortical function. We propose a model for cortical function based on a combination of a joint embedding predictive architecture (JEPA) and predictive processing that makes experimentally testable predictions.</description>
       <pubDate>2026-12-01T00:00:00+00:00</pubDate>
+    </item>
+    <item>
+      <title>Neural mechanisms of willed attention control</title>
+      <link>https://elifesciences.org/articles/110199</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110199</guid>
+      <description>&lt;b&gt;Relevance: 31% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Changhao Xiong, George R Mangun, Jesse Bengson, Mingzhou Ding, Qiang Yang, Sreenivasan Meyyappan, Sungkean Kim, Yujun Chen&lt;/i&gt;&lt;br/&gt;Cueing paradigms are commonly used to study the neural mechanisms of visual spatial attention control. In these paradigms, each trial starts with an external cue, which instructs the subject to pay covert attention to a spatial location in anticipation of an impending stimulus (instructed attention). Recent work has introduced a new type of cue, which prompts the subject to spontaneously decide which spatial location to attend (willed attention). We studied the neural mechanisms of willed attention control by analyzing fMRI and EEG data recorded at two institutions (UF and UC Davis) using the same willed attention paradigm. The findings include (1) both instructional cues and the choice cue activated the dorsal attention network; (2) the choice cue additionally activated a frontoparietal decision network consisting of dorsal anterior cingulate cortex, anterior insula, anterior prefrontal cortex, dorsal lateral prefrontal cortex, and inferior parietal lobule; (3) the decision about where to attend can be decoded in the frontoparietal decision network in choice trials but not in instructional trials; and (4) EEG alpha oscillation patterns immediately preceding the choice cue, but not the instructional cues, predicted the postcue direction of attention and the frontoparietal decision network activity. Based on these findings, we propose a model of willed attention control for how the focus of visual spatial attention is decided upon in the absence of external instructions.</description>
+      <pubDate>2026-12-07T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Lateral orbitofrontal cortex enables new learning to overwrite previously acquired information</title>
@@ -70,17 +71,16 @@
       <pubDate>2026-12-02T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Asymmetric neural entrainment at resonance frequencies underlies unilateral spatial neglect</title>
-      <link>https://elifesciences.org/articles/107993</link>
-      <guid>https://dx.doi.org/10.7554/eLife.107993</guid>
-      <description>&lt;b&gt;Relevance: 27% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ichiro Miyai, Keiichi Kitajo, Megumi Hatakenaka, Noriaki Hattori, Teiji Kawano, Yuka O Okazaki&lt;/i&gt;&lt;br/&gt;Unilateral spatial neglect (USN) is a common consequence of right-hemisphere stroke, traditionally attributed to structural lesions and dysfunctional attention networks. However, the brain is fundamentally a rhythmic and dynamical system, and how disrupted neural synchronization underlies USN remains unknown. We recorded steady-state visual evoked potentials (3–30 Hz flicker) in human stroke patients with USN, without USN, and healthy controls. Only the USN group exhibited significant hemispheric asymmetry at 9 Hz, driven by exaggerated responses in the intact hemisphere rather than suppression in the lesioned hemisphere. This effect appeared only during stimulation, not at rest, indicating its specificity to sensory processing. The enhanced 9 Hz entrainment in the intact hemisphere was accompanied by increased phase-amplitude coupling between alpha phase and gamma amplitude, reflecting systematic coordination of high-frequency activity. Transfer entropy analysis further revealed increased feedforward information flow from the right visual to the left frontal cortex, highlighting large-scale asymmetry. To explore the mechanism underlying this frequency-specific bias, we implemented a coupled-oscillator model. The model showed that the hemispheric asymmetry arises from resonance between intrinsic alpha rhythms and external input, amplified by asymmetric right-to-left interhemispheric coupling. These findings suggest that USN arises from a selective impairment of alpha-band synchrony capacity. This study offers a novel framework conceptualizing USN as a disorder of disrupted oscillatory dynamics underlying spatial attention and points toward frequency-specific neuromodulatory intervention as a potential therapeutic approach.</description>
-      <pubDate>2026-11-30T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>A structure-trace framework for identifying neuromorphic computing advantages</title>
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aej6790?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aej6790?af=R</guid>
       <description>&lt;b&gt;Relevance: 27% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;James B. Aimone&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 49, December 2026.</description>
+    </item>
+    <item>
+      <title>Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control</title>
+      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</link>
+      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Amogh Johri, Lisa Kluen, Rani Gera, Vincent Man, Omar Perez, Julia Pia Simon, Weilun Ding, Aniek Fransen, Scarlet Cho, Sarah Oh, Jeff Cockburn, Jamie D. Feusner, Reza Tadayonnejad, John P. O'Doherty&lt;/i&gt;&lt;br/&gt;Johri et al. show that left posterior putamen activity during instrumental learning predicts whether individuals later adopt habitual or goal-directed strategies. The signature precedes strategy expression and generalizes across healthy and psychiatric samples, marking the posterior putamen as a candidate marker of habit propensity.</description>
     </item>
     <item>
       <title>Medial prefrontal cortex serotonin input regulates cognitive flexibility in mice</title>
@@ -99,12 +99,6 @@
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2634306123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2634306123?af=R</guid>
       <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;P. Thomas SchoenemannJia-Hong GaoGuoyuan YangaCognitive Science Program, Indiana University, Bloomington, IN 47405bDepartment of Anthropology, Indiana University, Bloomington, IN 47405chttps://ror.org/01z4pqw17Stone Age Institute, Bloomington, IN 47407dhttps://ror.org/02v51f717Center for Magnetic Resonance Imaging Research, Academy for Advanced Interdisciplinary Studies, Peking University, Beijing 100871, Chinaehttps://ror.org/01skt4w74School of Interdisciplinary Science, Beijing Institute of Technology, Beijing 100081, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026.</description>
-    </item>
-    <item>
-      <title>Dopamine reward transients calibrate movement timing via next-trial updates</title>
-      <link>https://www.nature.com/articles/s41586-026-11286-w</link>
-      <guid>https://www.nature.com/articles/s41586-026-11286-w</guid>
-      <description>&lt;b&gt;Relevance: 25% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Allison E. Hamilos, Isabella C. Wijsman, Qinxin Ding, Pichamon Assawaphadungsit, Zeynep Ozcan, Elias Norri, Kimberly Reinhold, Bernardo L. Sabatini, John A. Assad&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11286-w The functions of dopamine in reward, motivation and movement in mice are causally linked by a process in which phasic striatal dopamine rapidly and persistently recalibrates the propensity to move.</description>
     </item>
     <item>
       <title>Small reconstructed brain differences may still have evolutionary relevance</title>
@@ -137,12 +131,6 @@
       <description>&lt;b&gt;Relevance: 24% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lu HongP. J. LambersonScott E. PageVille A. Satopääahttps://ror.org/04b6x2g63Department of Finance, Quinlan School of Business, Loyola University Chicago, Chicago, IL 60611bDepartment of Communication, University of California Los Angeles, Los Angeles, CA 90095chttps://ror.org/00jmfr291Department of Management, University of Michigan, Ann Arbor, MI 48109dhttps://ror.org/01arysc35Santa Fe Institute, Santa Fe, NM 87501eDepartment of Technology and Operations Management, Institut Européen d’Administration des Affaires, Boulevard de Constance, Fontainebleau Cedex 77305, France&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceThis study compares two models of majority rule decision-making across eight empirical datasets and one simulated dataset. The first assumes independent generated signals and makes a point prediction as a function of individual accuracy. The ...</description>
     </item>
     <item>
-      <title>A cortical basis for perception of internal gut sensations</title>
-      <link>https://www.nature.com/articles/s41586-026-11340-7</link>
-      <guid>https://www.nature.com/articles/s41586-026-11340-7</guid>
-      <description>&lt;b&gt;Relevance: 24% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Omer Rafael, Stav Shtiglitz, Juliet Miller, Yael Prilutski, Itay Talpir, Ayal Lavi, Yoav Livneh&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11340-7 A quantitative framework for studying internal perception establishes a neural basis for perception of internal sensation.</description>
-    </item>
-    <item>
       <title>How the brain makes sense of nerve signals from the gut</title>
       <link>https://www.nature.com/articles/d41586-026-03615-w</link>
       <guid>https://www.nature.com/articles/d41586-026-03615-w</guid>
@@ -155,22 +143,22 @@
       <description>&lt;b&gt;Relevance: 19% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Michael Dimitriou&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02572-8 For people who are paralysed by spinal cord injury, regaining hand use is a top priority. Yet the most capable neural interfaces have relied on surgically implanted electrodes. Yang, Rawji, Gibbs and colleagues show that individual motor units, read non-invasively using surface electrodes, can deliver multidimensional control even amid involuntary background muscle activity.</description>
     </item>
     <item>
-      <title>Expanding the lexicon of composite elements in the gene regulatory code</title>
-      <link>https://www.nature.com/articles/s41586-026-11356-z</link>
-      <guid>https://www.nature.com/articles/s41586-026-11356-z</guid>
-      <description>&lt;b&gt;Relevance: 17% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jingyu Fan, Virendra K. Chaudhri, Deepa Bisht, Nicholas A. Pease, Swapnil Keshari, Peter Gerges, David Reed Hall, Vivian Fang Yi, Susan Kales, Ching-Huang Ho, Jishnu Das, John P. Ray, Ryan Tewhey, Clifford A. Meyer, Nidhi Sahni, Harinder Singh&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11356-z Genome-wide identification and functional validation of composite transcription factor elements, combined with deep learning, reveal a cell-type-specific higher-order regulatory lexicon that improves interpretation of gene regulatory grammar and disease-associated non-coding variants.</description>
-    </item>
-    <item>
       <title>Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings</title>
       <link>https://www.nature.com/articles/s41562-026-02626-x</link>
       <guid>https://www.nature.com/articles/s41562-026-02626-x</guid>
       <description>&lt;b&gt;Relevance: 17% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xingchen Yang, Vishal Rawji, Ciara Gibbs, Tianyu Jia, Lara Gouveia Vila, Agnese Grison, Ajoy Nair, Dario Farina, Juan Alvaro Gallego&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02626-x Yang, Rawji, Gibbs and colleagues show that participants with spinal cord injury can modulate the activity of motor units from their paralysed hand to control a computer cursor in 3D, play video games and drive a virtual wheelchair.</description>
     </item>
     <item>
-      <title>Activation of sleep’s ultradian oscillator by melatonin</title>
-      <link>https://www.nature.com/articles/s41586-026-11363-0</link>
-      <guid>https://www.nature.com/articles/s41586-026-11363-0</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emma L. Morris, Juan Luis Riquelme, Takehito Tomita, Lorenz A. Fenk, Michaela Klinkmann, Julian D. Langer, Gilles Laurent&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/s41586-026-11363-0 Experiments in bearded dragons demonstrate that melatonin activates neural circuits responsible for the sleep-related ultradian brain rhythm, independently of behavioural sleep, showing a distinction between electrophysiological and behavioural sleep regulation.</description>
+      <title>What 580,000 ChatGPT messages reveal about how scientists use AI</title>
+      <link>https://www.nature.com/articles/d41586-026-03898-z</link>
+      <guid>https://www.nature.com/articles/d41586-026-03898-z</guid>
+      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Sarah Wild&lt;/i&gt;&lt;br/&gt;Nature, Published online: 02 December 2026; doi:10.1038/d41586-026-03898-z Study from OpenAI finds that scientists are using AI models to aid understanding, write papers, analyse results and develop software.</description>
+    </item>
+    <item>
+      <title>The queen’s secret: this neuroscientist unlocked a major mystery of naked mole rat society</title>
+      <link>https://www.nature.com/articles/d41586-026-03737-1</link>
+      <guid>https://www.nature.com/articles/d41586-026-03737-1</guid>
+      <description>&lt;b&gt;Relevance: 14% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jacob Smith&lt;/i&gt;&lt;br/&gt;Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03737-1 Mohammed Khallaf is part of Nature’s 10, a list of people who shaped science in 2026.</description>
     </item>
     <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
@@ -179,10 +167,22 @@
       <description>&lt;b&gt;Relevance: 14% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Cuihua Shen&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02646-7 Deepfakes pollute digital space and need upstream safeguards</description>
     </item>
     <item>
+      <title>What the world’s biggest AI research conference reveals about the future of the field</title>
+      <link>https://www.nature.com/articles/d41586-026-02726-8</link>
+      <guid>https://www.nature.com/articles/d41586-026-02726-8</guid>
+      <description>&lt;b&gt;Relevance: 13% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 04 December 2026; doi:10.1038/d41586-026-02726-8 As NeurIPS grows, giants such as OpenAI and Anthropic are changing the way cutting-edge work is shared.</description>
+    </item>
+    <item>
       <title>Behavioural interventions shift carbon-pricing support only slightly</title>
       <link>https://www.nature.com/articles/s41562-026-02628-9</link>
       <guid>https://www.nature.com/articles/s41562-026-02628-9</guid>
       <description>&lt;b&gt;Relevance: 13% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02628-9 Across 55 independently designed experiments with 19,558 participants from the USA, behavioural interventions produced a small increase in support for carbon pricing. Participating researchers substantially overestimated these effects.</description>
+    </item>
+    <item>
+      <title>Will vibe-coded software help your research?</title>
+      <link>https://www.nature.com/articles/d41586-026-03814-5</link>
+      <guid>https://www.nature.com/articles/d41586-026-03814-5</guid>
+      <description>&lt;b&gt;Relevance: 12% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Dhruv Shenai&lt;/i&gt;&lt;br/&gt;Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03814-5 Scientists are using large language models to create open-source software programs, including free versions of existing commercial tools.</description>
     </item>
     <item>
       <title>Research that will survive a fast-paced world</title>
