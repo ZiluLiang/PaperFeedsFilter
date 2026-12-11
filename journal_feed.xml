@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Thu, 10 Dec 2026 22:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:06:41 +0000</lastBuildDate>
     <item>
       <title>Learning of visual sequences by neurons in the human hippocampus</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
@@ -16,6 +16,12 @@
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2624860123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2624860123?af=R</guid>
       <description>&lt;b&gt;Relevance: 34% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Julia GrübAndreas Niederahttps://ror.org/03a1kwz48Animal Physiology Unit, Institute of Neurobiology, Department of Biology, University of Tübingen, Tübingen 72076, Germany&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceHumans and other animals rapidly and accurately recognize small numbers of objects through subitizing, but larger quantities are estimated more slowly and approximately. Why the brain separates these two modes of numerical judgment has ...</description>
+    </item>
+    <item>
+      <title>Spiking activity in the human subthalamic nucleus increases during memory-dependent decisions</title>
+      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01606-4?rss=yes</link>
+      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01606-4?rss=yes</guid>
+      <description>&lt;b&gt;Relevance: 32% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kelsey K. Sundby, Vishnu Sreekumar, Silvia Lopez-Guzman, Debra Ehrlich, Oceane Fruchet, Kareem A. Zaghloul&lt;/i&gt;&lt;br/&gt;Sundby et al. show increased subthalamic nucleus (STN) neural spiking during context-dependent decisions requiring memory, with greater spiking associated with slower evidence accumulation during the decision. These findings extend the STN’s established role in motor and perceptual decision-making to more complex, memory-dependent decisions.</description>
     </item>
     <item>
       <title>A microcircuit model for initiation and reward-dependent termination of hippocampal replay</title>
@@ -75,6 +81,12 @@
       <description>&lt;b&gt;Relevance: 29% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Daniel P. Leman, Brian A. Cary, Wei Wen, Brian J. Lane, Diane Bissen, Nicole F. Wong, M. Regis Shanley, Krish B. Bhut, Gina G. Turrigiano&lt;/i&gt;&lt;br/&gt;Leman et al. find that rapid, vision-dependent learning triggers a slow resetting of firing rate set points in visual cortex. This resetting is driven by a homeostatic increase in excitatory drive, and preventing resetting impairs consolidation. Thus, learning can co-opt homeostatic plasticity to reset firing rate setpoints and enhance consolidation.</description>
     </item>
     <item>
+      <title>Parallel basal ganglia and frontal cortical outputs dissociate scene-defined ordinal rank and categorical commitment during choice</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aek1102?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aek1102?af=R</guid>
+      <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Atsushi Yoshida, Richard J. Krauzlis, Okihide Hikosaka&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+    </item>
+    <item>
       <title>Faces and bodies are increasingly integrated along the visual hierarchy in humans and deep neural networks</title>
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aej4230?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aej4230?af=R</guid>
@@ -87,16 +99,10 @@
       <description>&lt;b&gt;Relevance: 27% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rémi GiroEli AmsonAnthony HerrelGabriel S. FerreiraChristina KyriakouliRémi AllioFrançois BonhommeSebastien J. PuechmailleCécile MolinierQuentin Martinezahttps://ror.org/05k35b119Staatliches Museum für Naturkunde Stuttgart, Stuttgart DE-70191, Germanybhttps://ror.org/03wkt5x30Mécanismes Adaptatifs et Evolution, Unité Mixte de Recherche 7179, Muséum national d’Histoire naturelle, CNRS, Paris 75005, Francechttps://ror.org/00cv9y106Department of Biology, Evolutionary Morphology of Vertebrates, Ghent University, Ghent 9000, Belgiumdhttps://ror.org/008x57b05Functional Morphology Laboratory, Department of Biology, University of Antwerp, Antwerp 2000, Belgiumehttps://ror.org/0066mva78Naturhistorisches Museum Bern, Bern 3005, Switzerlandfhttps://ror.org/036rp1748Department of Biology, Faculty of Philosophy, Sciences and Letters at Ribeirão Preto, University of São Paulo, Ribeirão Preto 14040-901, Brazilghttps://ror.org/03a1kwz48Senckenberg Centre for Human Evolution and Palaeoenvironment at the Eberhard, Karls University of Tübingen, Tübingen 727074, Germanyhhttps://ror.org/03a1kwz48Department of Geosciences, Faculty of Sciences, Eberhard Karls University of Tübingen, Tübingen 727074, Germanyihttps://ror.org/05h7ddb14Centre de Biologie et Gestion des Populations, Montferrier sur Lez 34988, Francejhttps://ror.org/051escj72Institut des Sciences de l’Évolution (Unité Mixte de Recherche 5554 CNRS-IRD-UM), Université de Montpellier, Montpellier CC 064, Francekhttps://ror.org/055khg266Institut Universitaire de France, Paris 75005, Francelhttps://ror.org/0243gzr89Department of Algal Development and Evolution, Max Planck Institute for Biology Tübingen, Tübingen 72076, Germanymhttps://ror.org/00b1c9541Institute of Biology (190), University of Hohenheim, Stuttgart 70599, GermanynCenter of Excellence for Biodiversity and integrative Taxonomy (KomBioTa), Stuttgart 70599, Germany&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceCaptivity can profoundly alter animal biology, yet its effects on brain morphology remain poorly understood. Using a unique dataset of wild-derived mice maintained in captivity for nearly 50 y, we show that long-term captivity leads to ...</description>
     </item>
     <item>
-      <title>Distributed activity in the human posterior putamen distinguishes goal-directed from habitual control</title>
-      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</link>
-      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01528-9?rss=yes</guid>
-      <description>&lt;b&gt;Relevance: 27% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Amogh Johri, Lisa Kluen, Rani Gera, Vincent Man, Omar Perez, Julia Pia Simon, Weilun Ding, Aniek Fransen, Scarlet Cho, Sarah Oh, Jeff Cockburn, Jamie D. Feusner, Reza Tadayonnejad, John P. O'Doherty&lt;/i&gt;&lt;br/&gt;Johri et al. show that left posterior putamen activity during instrumental learning predicts whether individuals later adopt habitual or goal-directed strategies. The signature precedes strategy expression and generalizes across healthy and psychiatric samples, marking the posterior putamen as a candidate marker of habit propensity.</description>
-    </item>
-    <item>
-      <title>Beyond distance: Mobility neural embeddings reveal visible and invisible barriers in urban space</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh6518?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh6518?af=R</guid>
-      <description>&lt;b&gt;Relevance: 24% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Guangyuan Weng, Minsuk Kim, Yong-Yeol Ahn, Esteban Moro&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+      <title>Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexandros G. Kokkosis, Kun Xiong, Yu Bai, Dominic Vergata, Stephen Porter, Tea Shavlakadze, David J. Glass, Brian Zambrowicz, Elias Pavlopoulos&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
     </item>
     <item>
       <title>Measuring developmental information encoded by a dynamical landscape</title>
@@ -118,17 +124,11 @@
       <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Russell E. B. Johnson-LairdPhilip N. Johnson-LairdaIndependent Researcher, New York, NY 10022bhttps://ror.org/00hx57361Department of Psychology, Princeton University, Princeton, NJ 08544chttps://ror.org/0190ak572Department of Psychology, New York University, New York, NY 10003&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceReasoning solves problems, and for AIs to align with humans and to achieve artificial general intelligence (AGI), they need to grasp how human reasoning differs from contemporary logics. Humans envisage possibilities, perhaps representing them ...</description>
     </item>
     <item>
-      <title>Multi-nodal regulation of olfactory dishabituation in Drosophila</title>
-      <link>https://elifesciences.org/articles/106322</link>
-      <guid>https://dx.doi.org/10.7554/eLife.106322</guid>
-      <description>&lt;b&gt;Relevance: 21% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexandros G Charonitakis, Efthimios MC Skoulakis, Eirini-Maria Georganta, Kyriaki Foka, Ourania Semelidou, Sofia Pasadaki&lt;/i&gt;&lt;br/&gt;Habituation adaptively filters repeated, inconsequential sensory input, while the response to such stimuli re-emerges upon the appearance of novel or salient cues (dishabituation). However, the neural circuits underlying dishabituation remain poorly defined, particularly in the central nervous system. Using Drosophila olfactory habituation to the odorant 3-octanol (OCT), we dissect the circuit basis of intramodal (odor-odor) and cross-modal (footshock-odor) dishabituation. A brief yeast odor puff dishabituates intramodally, whereas footshock dishabituates cross-modally, and neither operates through sensitization. Genetic silencing and optogenetics demonstrate that mushroom body (MB) output drives both forms of dishabituation, with αβ and γ Kenyon cells (KCs) mediating dishabituation, while α′β′ KCs mediate habituation. Dopaminergic neurons encode valence, with PAM neurons mediating appetitive, and PPL1 neurons aversive dishabituation, including that triggered by OCT itself. GABAergic neurotransmission from anterior paired lateral (APL) neurons and specific MB output neurons (MBONs) tune the balance between habituation and dishabituation, relaying signals via MBONs to the lateral horn, a proposed decision node. Connectomic analysis reveals inhibitory interactions supporting this balance. Collectively, we reveal a multi-node circuit that dynamically overrides, rather than erases habituation, offering insights into habituation deficits in intellectual disability, autism, and schizophrenia.</description>
-      <pubDate>2026-12-04T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>A universal log for medical AI</title>
-      <link>https://www.nature.com/articles/s41586-026-11510-7</link>
-      <guid>https://www.nature.com/articles/s41586-026-11510-7</guid>
-      <description>&lt;b&gt;Relevance: 20% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ayush Noori, Aaron E. Boussina, Hai Ho Bich, James Anibal, Julia Maslinski, Manuel Burger, Martin Faltys, Adam Rodman, Alan Karthikesalingam, Alessandro Blasimme, Annelia Itwaru, Ben Kaplan, Bilal A. Mateen, Christopher A. Longhurst, Daniel Yang, Dave deBronkart, Effy Vayena, Fedor Sergeev, Gauden Galea, Ha Thi Hai Duong, Harold F. Wolf III, Jacob Waxman, Joerg C. Schefold, Joshua C. Mandel, Juliana Rotich, Kenneth D. Mandl, Lily Poursoltan, Maryam Mustafa, Melissa Miles, Nigam H. Shah, Noa Dagan, Pavan Bodanki, Peter Lee, Philipp Koralus, Prathamesh Parchure, Prem Timsina, Ran D. Balicer, Robert Korom, Scott Mahoney, Seth Hain, Tien Yin Wong, Trevor Mundel, Vivek Natarajan, Ankit Sakhuja, Benjamin S. Glicksberg, C. Louise Thwaites, Gunnar Rätsch, Karandeep Singh, David A. Clifton, Isaac S. Kohane, Marinka Zitnik&lt;/i&gt;&lt;br/&gt;Nature, Published online: 08 December 2026; doi:10.1038/s41586-026-11510-7 A universal log for medical AI</description>
+      <title>A quantitative framework dissects collective heat avoidance in Drosophila melanogaster</title>
+      <link>https://elifesciences.org/articles/108515</link>
+      <guid>https://dx.doi.org/10.7554/eLife.108515</guid>
+      <description>&lt;b&gt;Relevance: 23% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ali Sadighi, Ehsan Hosseinian, Sara Jahedazad, Tayebeh Minaei, Zeinab Moradi&lt;/i&gt;&lt;br/&gt;Understanding how animals rely on sensory cues to navigate their world is essential to both neuroscience and the design of bio-inspired robots. Here, we investigate heat avoidance in Drosophila by combining a two-choice, temperature-controlled arena with deep-learning-based multi-fly tracking and statistical, machine-learning, and computational modeling tools. By decomposing avoidance behavior into overall outcome, boundary decision-making, and region-specific kinematics, we build a framework for pinpointing where and how sensory information guides collective avoidance. We show that antennal input is dispensable for the ultimate decision to avoid heat, but is required for anticipating and steering away from a thermal boundary. Group context appears to further shape avoidance in a temperature-dependent manner, correlating with the extent of social contact between flies. The sensitivity of centrophobism to antennal status suggests antennal input also supports broader defensive responses to thermal stress. Machine-learning classifiers decoded temperature and antennal status from locomotor features with 76.7% and 83.0% accuracy, respectively. A minimal Braitenberg-style model reproduced the thermotaxis behavior using simple, region-tuned excitatory and inhibitory couplings. However, its failure to match the robustness of antenna-ablated flies points to a contribution from other thermosensory pathways. Together, these findings lay the groundwork for future studies of sensory-guided navigation and collective behavior.</description>
+      <pubDate>2026-12-11T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Neural interface without a scalpel</title>
@@ -149,10 +149,10 @@
       <description>&lt;b&gt;Relevance: 17% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xingchen Yang, Vishal Rawji, Ciara Gibbs, Tianyu Jia, Lara Gouveia Vila, Agnese Grison, Ajoy Nair, Dario Farina, Juan Alvaro Gallego&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02626-x Yang, Rawji, Gibbs and colleagues show that participants with spinal cord injury can modulate the activity of motor units from their paralysed hand to control a computer cursor in 3D, play video games and drive a virtual wheelchair.</description>
     </item>
     <item>
-      <title>Conditioned pain modulation recruits the descending pain modulatory system to inhibit spinal activity</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh0608?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh0608?af=R</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexandra Tinnermann, Karita Ojala, Björn Horing, Ying Chu, Jürgen Finsterbusch, Christian Büchel&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+      <title>Briefing Chat: Live from the world’s biggest AI conference</title>
+      <link>https://www.nature.com/articles/d41586-026-04071-2</link>
+      <guid>https://www.nature.com/articles/d41586-026-04071-2</guid>
+      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Benjamin Thompson, Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.</description>
     </item>
     <item>
       <title>AI researchers’ big fear: being responsible for a technology they do not control</title>
