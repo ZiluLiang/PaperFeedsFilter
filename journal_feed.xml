@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Sun, 13 Dec 2026 21:08:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:04:59 +0000</lastBuildDate>
     <item>
       <title>Learning of visual sequences by neurons in the human hippocampus</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
@@ -16,6 +16,12 @@
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2624860123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2624860123?af=R</guid>
       <description>&lt;b&gt;Relevance: 34% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Julia GrübAndreas Niederahttps://ror.org/03a1kwz48Animal Physiology Unit, Institute of Neurobiology, Department of Biology, University of Tübingen, Tübingen 72076, Germany&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceHumans and other animals rapidly and accurately recognize small numbers of objects through subitizing, but larger quantities are estimated more slowly and approximately. Why the brain separates these two modes of numerical judgment has ...</description>
+    </item>
+    <item>
+      <title>Closed-loop hypothesis generation and testing for characterizing representations in visually responsive brain regions</title>
+      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01610-6?rss=yes</link>
+      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01610-6?rss=yes</guid>
+      <description>&lt;b&gt;Relevance: 33% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Oliver Contier, Shu Fujimori, N. Apurva Ratan Murty, Martin N. Hebart&lt;/i&gt;&lt;br/&gt;Contier et al. present a framework combining in silico hypothesis generation with in vivo experiments to characterize visual cortex. Applied to the fusiform face area, it captures multi-dimensional selectivity for faces and non-face objects. These findings show how linking discovery and validation can accelerate progress in visual neuroscience.</description>
     </item>
     <item>
       <title>Spiking activity in the human subthalamic nucleus increases during memory-dependent decisions</title>
@@ -37,20 +43,6 @@
       <pubDate>2026-12-09T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Working memory guides perceptual decisions through fast capture and slow drift</title>
-      <link>https://elifesciences.org/articles/110055</link>
-      <guid>https://dx.doi.org/10.7554/eLife.110055</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Hyung-Bum Park, Weiwei Zhang&lt;/i&gt;&lt;br/&gt;Working memory (WM) can capture attention and induce small systematic biases in perceptual judgment (the ‘tinted lens’ effect). Yet, it remains unclear whether these influences arise from a single mechanism or reflect functionally distinct processes operating over different timescales. Across two experiments with human participants, we embedded a perceptual estimation task during the delay interval of a WM task and recorded time-resolved mouse trajectories during both perceptual matching and subsequent WM tests. Hierarchical Bayesian mixture modeling revealed robust bidirectional attraction between memory and perception. Time-resolved analyses of mouse trajectories further revealed two distinct components: an early, endpoint-inconsistent deviation that varied with movement onset latency, and a slower, endpoint-consistent drift that closely tracked biases in the final report. This pattern is consistent with a fast, capture-like influence of the WM template, and a sustained bias in the evolving decision, respectively. Notably, the prospective influence of WM on perception expressed both early deviation and sustained drift, whereas the retrospective influence of perception on WM primarily involved the sustained component. These findings indicate that WM shapes perceptual decisions through at least two temporally distinct contributions, and illustrate how time-resolved trajectories can reveal the dynamic structure of top-down influences within single trials.</description>
-      <pubDate>2026-12-08T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>Neural mechanisms of willed attention control</title>
-      <link>https://elifesciences.org/articles/110199</link>
-      <guid>https://dx.doi.org/10.7554/eLife.110199</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Changhao Xiong, George R Mangun, Jesse Bengson, Mingzhou Ding, Qiang Yang, Sreenivasan Meyyappan, Sungkean Kim, Yujun Chen&lt;/i&gt;&lt;br/&gt;Cueing paradigms are commonly used to study the neural mechanisms of visual spatial attention control. In these paradigms, each trial starts with an external cue, which instructs the subject to pay covert attention to a spatial location in anticipation of an impending stimulus (instructed attention). Recent work has introduced a new type of cue, which prompts the subject to spontaneously decide which spatial location to attend (willed attention). We studied the neural mechanisms of willed attention control by analyzing fMRI and EEG data recorded at two institutions (UF and UC Davis) using the same willed attention paradigm. The findings include (1) both instructional cues and the choice cue activated the dorsal attention network; (2) the choice cue additionally activated a frontoparietal decision network consisting of dorsal anterior cingulate cortex, anterior insula, anterior prefrontal cortex, dorsal lateral prefrontal cortex, and inferior parietal lobule; (3) the decision about where to attend can be decoded in the frontoparietal decision network in choice trials but not in instructional trials; and (4) EEG alpha oscillation patterns immediately preceding the choice cue, but not the instructional cues, predicted the postcue direction of attention and the frontoparietal decision network activity. Based on these findings, we propose a model of willed attention control for how the focus of visual spatial attention is decided upon in the absence of external instructions.</description>
-      <pubDate>2026-12-07T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>Lateral orbitofrontal cortex enables new learning to overwrite previously acquired information</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01427-2?rss=yes</link>
       <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01427-2?rss=yes</guid>
@@ -69,16 +61,16 @@
       <description>&lt;b&gt;Relevance: 30% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Nan Zhang and Yong Gu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
     </item>
     <item>
+      <title>Behavioral and neural mechanisms for stochastic choices in mixed-strategy games</title>
+      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01609-X?rss=yes</link>
+      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01609-X?rss=yes</guid>
+      <description>&lt;b&gt;Relevance: 30% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Joanna Aloor, Timothy P.H. Sit, Oliver M. Gauld, Joseph Warren, Matthew Mower, Daeyeol Lee, Chunyu A. Duan&lt;/i&gt;&lt;br/&gt;Aloor and Sit et al. show that mice playing a competitive game against computer opponents learn a near-optimal stochastic strategy, similar to monkeys. Compared to predictable choices, stochastic choices correlate with weaker reward-history representation in dorsal cortex, while current reward signals remain robust but no longer predict the upcoming choice.</description>
+    </item>
+    <item>
       <title>Unique neurochemical and electrophysiological correlates of visual working memory</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2622485123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2622485123?af=R</guid>
       <description>&lt;b&gt;Relevance: 29% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alvin P. H. WongShane E. EhrhardtReuben RideauxMałgorzata MarjańskaDinesh K. DeelchandAmaya J. FoxNatasha MatthewsHannah L. FilmerPaul E. Duxahttps://ror.org/00rqy9422School of Psychology, The University of Queensland, St. Lucia, QLD 4072, AustraliabExplore Science, Brisbane, QLD 4000, Australiachttps://ror.org/0384j8v12School of Psychology, The University of Sydney, Camperdown, NSW 2050, Australiadhttps://ror.org/017zqws13Center for Magnetic Resonance Research, Department of Radiology, University of Minnesota, Minneapolis, MN 55455&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceIndividuals vary considerably in working memory capacity—the ability to retain and manipulate fleeting perceptual information. Working memory is associated with a wide range of important cognitive functions such as the control of attention and ...</description>
-    </item>
-    <item>
-      <title>Rapid prey capture learning slowly resets activity set points in rat binocular visual cortex</title>
-      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01447-8?rss=yes</link>
-      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01447-8?rss=yes</guid>
-      <description>&lt;b&gt;Relevance: 29% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Daniel P. Leman, Brian A. Cary, Wei Wen, Brian J. Lane, Diane Bissen, Nicole F. Wong, M. Regis Shanley, Krish B. Bhut, Gina G. Turrigiano&lt;/i&gt;&lt;br/&gt;Leman et al. find that rapid, vision-dependent learning triggers a slow resetting of firing rate set points in visual cortex. This resetting is driven by a homeostatic increase in excitatory drive, and preventing resetting impairs consolidation. Thus, learning can co-opt homeostatic plasticity to reset firing rate setpoints and enhance consolidation.</description>
     </item>
     <item>
       <title>Parallel basal ganglia and frontal cortical outputs dissociate scene-defined ordinal rank and categorical commitment during choice</title>
@@ -111,13 +103,6 @@
       <description>&lt;b&gt;Relevance: 24% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Meritxell SáezGiorgos MinasElena Camacho-AguilarDavid A. Randahttps://ror.org/04p9k2z50Department of Mathematics and Data Analysis, Institut Químic de Sarrià, Universitat Ramon Llull, Barcelona 08017, Spainbhttps://ror.org/02wn5qz54School of Mathematics and Statistics, University of St Andrews, St Andrews KY16 9SS, United Kingdomchttps://ror.org/03yxnpp24Departamento de Matemática Aplicada I, Escuela Técnica Superior de Ingeniería Informática, Universidad de Sevilla, Seville 41012, Spaindhttps://ror.org/02z749649Department of Multicellular Dynamics, Centro Andaluz de Biología del Desarrollo, Consejo Superior de Investigaciones Científicas, Universidad Pablo de Olavide, and Junta de Andalucía, Seville 41013, Spainehttps://ror.org/01a77tt86Mathematics Institute, University of Warwick, Coventry CV4 7AL, United Kingdomfhttps://ror.org/01a77tt86Zeeman Institute for Systems Biology and Infectious Epidemiology Research, University of Warwick, Coventry CV4 7AL, United Kingdom&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceThe idea that our DNA contains the information needed to build and run our bodies is a basic concept in biology and it is generally believed that genetic information guides the development, structure, and function of every part of us. However, ...</description>
     </item>
     <item>
-      <title>Automated behavioral profiling reveals baseline phenotypes in marmosets</title>
-      <link>https://elifesciences.org/articles/103586</link>
-      <guid>https://dx.doi.org/10.7554/eLife.103586</guid>
-      <description>&lt;b&gt;Relevance: 24% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Erin Corbett, Guoping Feng, Haoran Xu, Kimberly Beliard, Robert Desimone, Shivangi Parmar, William Menegas&lt;/i&gt;&lt;br/&gt;Recent advances in genetic engineering have accelerated the production of nonhuman primate models for brain disorders. To use these models for preclinical drug testing, behavioral screening methods will be necessary to determine how the model animals for each disorder deviate from controls, and whether treatments can restore typical patterns of behavior. In this study, we collected a multimodal dataset from a large cohort of marmoset monkeys and described typical patterns in their behavior and responses to stimuli. We found that these behavioral measurements varied substantially across days, and that behavioral state usage was consistently correlated to the behavior of cagemates and to the total vocalization rate in the housing room. To elicit acute behavioral responses, we presented animals with a panel of stimuli, including novel, appetitive, neutral, aversive, and social stimuli. Some stimuli elicited strong and consistent responses, while others failed to elicit large responses. By splitting each animal’s recordings into two halves, we found that stable individual traits could be used to divide animals into groups with test–retest consistency. We found that these groups tend to be shared within families. Finally, we found that some stimulus responses were correlated with baseline behavior in the absence of stimuli, while others were not. This data will help guide the use of marmosets for the preclinical testing of therapies for brain disorders.</description>
-      <pubDate>2026-12-07T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>Errors in AI and human reasoning</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2631358123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2631358123?af=R</guid>
@@ -137,10 +122,11 @@
       <description>&lt;b&gt;Relevance: 19% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Michael Dimitriou&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02572-8 For people who are paralysed by spinal cord injury, regaining hand use is a top priority. Yet the most capable neural interfaces have relied on surgically implanted electrodes. Yang, Rawji, Gibbs and colleagues show that individual motor units, read non-invasively using surface electrodes, can deliver multidimensional control even amid involuntary background muscle activity.</description>
     </item>
     <item>
-      <title>We should plan for the possibility of AI suffering</title>
-      <link>https://www.nature.com/articles/d41586-026-04006-x</link>
-      <guid>https://www.nature.com/articles/d41586-026-04006-x</guid>
-      <description>&lt;b&gt;Relevance: 17% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Morten Overgaard&lt;/i&gt;&lt;br/&gt;Nature, Published online: 08 December 2026; doi:10.1038/d41586-026-04006-x We should plan for the possibility of AI suffering</description>
+      <title>Neurotrophin-3 produced by motor neurons non-cell autonomously regulates the development of pre-motor interneurons in the mouse developing spinal cord</title>
+      <link>https://elifesciences.org/articles/110788</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110788</guid>
+      <description>&lt;b&gt;Relevance: 17% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ana Dominguez-Bajo, Andrea Angla Navarro, Cedric Francius, Françoise Gofflot, Frederic Clotman, Jingwen Zhang, Manon Martin, Maria Hidalgo-Figueroa, Mathilde Toch, Mélina Finet, Olivier Schakman, René Rezsohazy, Xiuqian Mu&lt;/i&gt;&lt;br/&gt;The development of multicellular organisms requires proper interplays between cell-autonomous genetic programs controlled by combinations of transcription factors that regulate the differentiation of distinct cell populations and non-cell autonomous processes that coordinate the proliferation, the fate, the survival, the respective location, and the proper interactions of these populations. During the development of the nervous system, non-cell autonomous mechanisms determine neuronal fate, survival, distribution, axon guidance, and connectivity. Although similar processes are suggested to be at work in the formation of spinal motor circuits, the molecular mechanisms involved remain mostly elusive. Here, we provide evidence that the Onecut transcription factors regulate a non-cell autonomous mechanism that modulates pre-motor interneuron (IN) development. We show that conditional inactivation of the Onecut factors in spinal motor neurons (MNs) affects the differentiation and the positioning of pre-motor IN populations. We identify that Neurotrophin-3 produced by MNs under the control of the Onecut factors non-cell autonomously regulate the production and the distribution of pre-motor IN populations. Thus, we elucidated one of the non-cell autonomous mechanisms that coordinate the formation of the spinal motor circuits.</description>
+      <pubDate>2026-12-09T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Multidimensional motor unit control after paralysing spinal cord injury using non-invasive recordings</title>
@@ -149,10 +135,23 @@
       <description>&lt;b&gt;Relevance: 17% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xingchen Yang, Vishal Rawji, Ciara Gibbs, Tianyu Jia, Lara Gouveia Vila, Agnese Grison, Ajoy Nair, Dario Farina, Juan Alvaro Gallego&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02626-x Yang, Rawji, Gibbs and colleagues show that participants with spinal cord injury can modulate the activity of motor units from their paralysed hand to control a computer cursor in 3D, play video games and drive a virtual wheelchair.</description>
     </item>
     <item>
+      <title>Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch</title>
+      <link>https://elifesciences.org/articles/108826</link>
+      <guid>https://dx.doi.org/10.7554/eLife.108826</guid>
+      <description>&lt;b&gt;Relevance: 16% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Coen PH Elemans, Jakob Christensen-Dalsgaard, Tommi Anttonen&lt;/i&gt;&lt;br/&gt;Acoustic communication relies critically on the receiver’s ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in early hatchlings, implying even lower sensitivity in embryos. Recent research suggests that zebra finch embryos, despite being altricial, have functional hearing already in the egg to engage in parent-embryo acoustic communication and anthropogenic noise detection. However, their auditory sensitivity during early development remains unknown. Here, we measure auditory brainstem responses (ABRs) throughout early postnatal development. Zebra finch hatchlings are &amp;gt;54 dB less sensitive than adults to loud, broadband clicks. Click-evoked thresholds emerge 4–8 days after hatching and reach adult thresholds by day 10, whereas other click-response characteristics and responses to tone bursts mature by days 20–25. Auditory sensitivity thus develops progressively. Additionally, sound-induced egg vibrations remain far below detection thresholds of vibrotactile senses. Together, these data contradict the notion of acoustic perception in embryos and early parent-to-embryo communication in zebra finches. The striking timing coincidence between maturation of the peripheral auditory system and onset of song learning suggests that hearing functionality may gate the onset of vocal learning in zebra finches.</description>
+      <pubDate>2026-12-14T00:00:00+00:00</pubDate>
+    </item>
+    <item>
       <title>Briefing Chat: Live from the world’s biggest AI conference</title>
       <link>https://www.nature.com/articles/d41586-026-04071-2</link>
       <guid>https://www.nature.com/articles/d41586-026-04071-2</guid>
       <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Benjamin Thompson, Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.</description>
+    </item>
+    <item>
+      <title>Is mathematics solved? How AI took over a field in four years</title>
+      <link>https://www.nature.com/articles/d41586-026-04090-z</link>
+      <guid>https://www.nature.com/articles/d41586-026-04090-z</guid>
+      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04090-z And why it might be coming for your discipline next.</description>
     </item>
     <item>
       <title>AI researchers’ big fear: being responsible for a technology they do not control</title>
@@ -189,6 +188,13 @@
       <link>https://www.nature.com/articles/s41562-026-02643-w</link>
       <guid>https://www.nature.com/articles/s41562-026-02643-w</guid>
       <description>&lt;b&gt;Relevance: 11% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Edmond Awad, Katarzyna Doniec, Gerd Gigerenzer&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02643-w Crises and technological waves pull science towards fast, trend-driven work. But a drift towards timely research might negatively affect quality and limit the methods, infrastructure and datasets that accumulate value slowly. We discuss how researchers, funders and journals can draw lasting value from urgency-driven research.</description>
+    </item>
+    <item>
+      <title>An itch receptor drives melanoma</title>
+      <link>https://elifesciences.org/articles/112036</link>
+      <guid>https://dx.doi.org/10.7554/eLife.112036</guid>
+      <description>&lt;b&gt;Relevance: 10% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Aishwarya Atakkatan, Aishwarya Magesh, Ashani Weeraratna, Hwan Mee Yong, Hyunkeun Joo, Junmin Peng, Mathieu Laplante, Moloud Akbarzadeh, Naina Gour, Stephane Lajoie, Xinzhong Dong, Yash Chhabra, Zhiping Wu&lt;/i&gt;&lt;br/&gt;Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated with dedifferentiation and therapy resistance. Ectopic MRGPRX4 expression in mouse melanocytes drives 100% penetrant, highly metastatic melanoma, demonstrating oncogenic behavior. MRGPRX4 promotes melanoma cell proliferation and invasion through basal, ligand-independent, PI3K-AKT-MAPK activation. Multi-omics links MRGPRX4 expression to a mesenchymal/neural-crest-like program that defines a distinct invasive MRGPRX4 + niche. Comparing transcriptomics of MRGPRX4-driven tumors shows a broad overlap with BRAF/NRAS-driven tumors; however, the MRGPRX4 model also enriches an ECM-rich, invasive neural-crest-like melanoma state. MRGPRX4 further remodels the tumor microenvironment toward an immunosuppressive, checkpoint-high state enriched in suppressive myeloid cells. Pharmacologic MRGPRX4 inhibition suppresses basal signaling and limits melanoma growth and invasion. In sum, melanoma exploits MRGPRX4 to acquire an invasive and immunosuppressive phenotype, nominating this somatosensory GPCR as a promising therapeutic target.</description>
+      <pubDate>2026-12-14T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes | Science</title>
