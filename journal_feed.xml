@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 02:07:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:56:16 +0000</lastBuildDate>
     <item>
       <title>Learning of visual sequences by neurons in the human hippocampus</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
@@ -12,10 +12,10 @@
       <description>&lt;b&gt;Relevance: 35% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Tibin John, Yajun Zhou, Ayman Aljishi, Bastian Rieck, Nicholas B. Turk-Browne, Eyiyemisi C. Damisah&lt;/i&gt;&lt;br/&gt;John et al. show that repeated exposure to a looping sequence of scenes reshapes human hippocampal activity, altering both the tuning of single-neuron responses based on temporal distance and the geometry of population representations to encode the ring structure. These effects are absent in random sequences and in control regions.</description>
     </item>
     <item>
-      <title>Attention uncovers distinct neuronal codes of subitizing and large number estimation in the primate prefrontal cortex</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2624860123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2624860123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 34% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Julia GrübAndreas Niederahttps://ror.org/03a1kwz48Animal Physiology Unit, Institute of Neurobiology, Department of Biology, University of Tübingen, Tübingen 72076, Germany&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceHumans and other animals rapidly and accurately recognize small numbers of objects through subitizing, but larger quantities are estimated more slowly and approximately. Why the brain separates these two modes of numerical judgment has ...</description>
+      <title>Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 34% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Manasi MalikMinjae KimTianmin ShuShari LiuLeyla Isikahttps://ror.org/00za53h95Department of Cognitive Science, Johns Hopkins University, Baltimore, MD 21218bhttps://ror.org/00hx57361Department of Computer Science, Princeton University, Princeton, NJ 08540chttps://ror.org/00za53h95Department of Psychological and Brain Sciences, Johns Hopkins University, Baltimore, MD 21218dhttps://ror.org/00za53h95Department of Computer Science, Johns Hopkins University, Baltimore, MD 21218&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe ability to recognize social interactions is central to humans’ daily lives and engages brain regions supporting social perception and mental-state-inference. The neural computations underlying this ability, however, are poorly understood. ...</description>
     </item>
     <item>
       <title>Closed-loop hypothesis generation and testing for characterizing representations in visually responsive brain regions</title>
@@ -34,6 +34,13 @@
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aef4346?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aef4346?af=R</guid>
       <description>&lt;b&gt;Relevance: 31% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Hugo Musset and Tomoki Fukai&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+    </item>
+    <item>
+      <title>A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks</title>
+      <link>https://elifesciences.org/articles/111725</link>
+      <guid>https://dx.doi.org/10.7554/eLife.111725</guid>
+      <description>&lt;b&gt;Relevance: 31% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Gouki Okazawa, Han Zhang, Jiaqi Hu, Mengya Xu, Qiao Wang, Zhaojiayi Zhou, Zhihao Zheng, Zixuan Li&lt;/i&gt;&lt;br/&gt;Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such classification without language or human-specific knowledge. This raises a natural question: to what extent can non-human primates, without language, perform such categorization? Although basic object-recognition behavior in monkeys, such as similarity judgment, has been extensively studied, their ability to classify objects across diverse rules remains poorly characterized. Here, we developed a task paradigm that enabled us to train monkeys on a large battery of binary classification tasks using natural object images, spanning more than 10 rules, such as animate versus inanimate, natural versus man-made objects, and mammalian versus non-mammalian animals. We then evaluated their performance on novel, generalization stimuli. Monkeys acquired each rule in a few days, generalized it well, and exhibited error patterns consistent with human judgments. At the same time, their classification performance correlated more strongly with that of visual DNNs trained without language input, whereas human performance was better explained by language-informed DNNs. These results provide an important benchmark for the capacity of biological neural networks to perform image classification without language and human-specific knowledge.</description>
+      <pubDate>2026-12-16T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Lateral orbitofrontal cortex enables new learning to overwrite previously acquired information</title>
@@ -67,12 +74,6 @@
       <description>&lt;b&gt;Relevance: 30% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Joanna Aloor, Timothy P.H. Sit, Oliver M. Gauld, Joseph Warren, Matthew Mower, Daeyeol Lee, Chunyu A. Duan&lt;/i&gt;&lt;br/&gt;Aloor and Sit et al. show that mice playing a competitive game against computer opponents learn a near-optimal stochastic strategy, similar to monkeys. Compared to predictable choices, stochastic choices correlate with weaker reward-history representation in dorsal cortex, while current reward signals remain robust but no longer predict the upcoming choice.</description>
     </item>
     <item>
-      <title>Unique neurochemical and electrophysiological correlates of visual working memory</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2622485123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2622485123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 29% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alvin P. H. WongShane E. EhrhardtReuben RideauxMałgorzata MarjańskaDinesh K. DeelchandAmaya J. FoxNatasha MatthewsHannah L. FilmerPaul E. Duxahttps://ror.org/00rqy9422School of Psychology, The University of Queensland, St. Lucia, QLD 4072, AustraliabExplore Science, Brisbane, QLD 4000, Australiachttps://ror.org/0384j8v12School of Psychology, The University of Sydney, Camperdown, NSW 2050, Australiadhttps://ror.org/017zqws13Center for Magnetic Resonance Research, Department of Radiology, University of Minnesota, Minneapolis, MN 55455&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceIndividuals vary considerably in working memory capacity—the ability to retain and manipulate fleeting perceptual information. Working memory is associated with a wide range of important cognitive functions such as the control of attention and ...</description>
-    </item>
-    <item>
       <title>Parallel basal ganglia and frontal cortical outputs dissociate scene-defined ordinal rank and categorical commitment during choice</title>
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aek1102?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aek1102?af=R</guid>
@@ -85,10 +86,10 @@
       <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Leonard E. van Dyck and Katharina Dobs&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
     </item>
     <item>
-      <title>Captivity drives major brain expansion in mice</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2626023123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2626023123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 27% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rémi GiroEli AmsonAnthony HerrelGabriel S. FerreiraChristina KyriakouliRémi AllioFrançois BonhommeSebastien J. PuechmailleCécile MolinierQuentin Martinezahttps://ror.org/05k35b119Staatliches Museum für Naturkunde Stuttgart, Stuttgart DE-70191, Germanybhttps://ror.org/03wkt5x30Mécanismes Adaptatifs et Evolution, Unité Mixte de Recherche 7179, Muséum national d’Histoire naturelle, CNRS, Paris 75005, Francechttps://ror.org/00cv9y106Department of Biology, Evolutionary Morphology of Vertebrates, Ghent University, Ghent 9000, Belgiumdhttps://ror.org/008x57b05Functional Morphology Laboratory, Department of Biology, University of Antwerp, Antwerp 2000, Belgiumehttps://ror.org/0066mva78Naturhistorisches Museum Bern, Bern 3005, Switzerlandfhttps://ror.org/036rp1748Department of Biology, Faculty of Philosophy, Sciences and Letters at Ribeirão Preto, University of São Paulo, Ribeirão Preto 14040-901, Brazilghttps://ror.org/03a1kwz48Senckenberg Centre for Human Evolution and Palaeoenvironment at the Eberhard, Karls University of Tübingen, Tübingen 727074, Germanyhhttps://ror.org/03a1kwz48Department of Geosciences, Faculty of Sciences, Eberhard Karls University of Tübingen, Tübingen 727074, Germanyihttps://ror.org/05h7ddb14Centre de Biologie et Gestion des Populations, Montferrier sur Lez 34988, Francejhttps://ror.org/051escj72Institut des Sciences de l’Évolution (Unité Mixte de Recherche 5554 CNRS-IRD-UM), Université de Montpellier, Montpellier CC 064, Francekhttps://ror.org/055khg266Institut Universitaire de France, Paris 75005, Francelhttps://ror.org/0243gzr89Department of Algal Development and Evolution, Max Planck Institute for Biology Tübingen, Tübingen 72076, Germanymhttps://ror.org/00b1c9541Institute of Biology (190), University of Hohenheim, Stuttgart 70599, GermanynCenter of Excellence for Biodiversity and integrative Taxonomy (KomBioTa), Stuttgart 70599, Germany&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceCaptivity can profoundly alter animal biology, yet its effects on brain morphology remain poorly understood. Using a unique dataset of wild-derived mice maintained in captivity for nearly 50 y, we show that long-term captivity leads to ...</description>
+      <title>Computational approaches to perceiving and interpreting social motion</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2637741123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2637741123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 26% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emily S. FinnLeyla IsikNancy Kanwisherahttps://ror.org/049s0rh22Department of Psychological and Brain Sciences, Dartmouth College, Hanover, NH 03755bhttps://ror.org/00za53h95Department of Cognitive Science, Johns Hopkins University, Baltimore, MD 21218chttps://ror.org/042nb2s44Department of Brain and Cognitive Sciences, Massachusetts Institute of Technologydhttps://ror.org/042nb2s44McGovern Institute for Brain Research, Massachusetts Institute of Technology, Cambridge, MA 02139&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.</description>
     </item>
     <item>
       <title>Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution</title>
@@ -98,22 +99,28 @@
       <pubDate>2026-12-15T00:00:00+00:00</pubDate>
     </item>
     <item>
+      <title>Real-time embodied inference in social interaction supports early word learning</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yayun ZhangDota Tianai DongMelina L. KnabeCaroline F. RowlandChen Yuahttps://ror.org/00671me87Max Planck Institute for Psycholinguistics, Nijmegen 6525XD, The Netherlandsbhttps://ror.org/00hj54h04Department of Psychology and Center for Perceptual Systems, The University of Texas at Austin, Austin, TX 78712chttps://ror.org/016xsfp80Donders Institute for Brain Cognition and Behaviour, Radboud University, Nijmegen 6525XD, The Netherlands&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceHuman culture is transmitted with remarkable efficiency through everyday interaction, including the interactions through which children learn language. Yet how these interactions support learning moment-to-moment remains difficult to capture. ...</description>
+    </item>
+    <item>
       <title>Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline</title>
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R</guid>
       <description>&lt;b&gt;Relevance: 25% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexandros G. Kokkosis, Kun Xiong, Yu Bai, Dominic Vergata, Stephen Porter, Tea Shavlakadze, David J. Glass, Brian Zambrowicz, Elias Pavlopoulos&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
     </item>
     <item>
-      <title>Measuring developmental information encoded by a dynamical landscape</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2604964123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2604964123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 24% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Meritxell SáezGiorgos MinasElena Camacho-AguilarDavid A. Randahttps://ror.org/04p9k2z50Department of Mathematics and Data Analysis, Institut Químic de Sarrià, Universitat Ramon Llull, Barcelona 08017, Spainbhttps://ror.org/02wn5qz54School of Mathematics and Statistics, University of St Andrews, St Andrews KY16 9SS, United Kingdomchttps://ror.org/03yxnpp24Departamento de Matemática Aplicada I, Escuela Técnica Superior de Ingeniería Informática, Universidad de Sevilla, Seville 41012, Spaindhttps://ror.org/02z749649Department of Multicellular Dynamics, Centro Andaluz de Biología del Desarrollo, Consejo Superior de Investigaciones Científicas, Universidad Pablo de Olavide, and Junta de Andalucía, Seville 41013, Spainehttps://ror.org/01a77tt86Mathematics Institute, University of Warwick, Coventry CV4 7AL, United Kingdomfhttps://ror.org/01a77tt86Zeeman Institute for Systems Biology and Infectious Epidemiology Research, University of Warwick, Coventry CV4 7AL, United Kingdom&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceThe idea that our DNA contains the information needed to build and run our bodies is a basic concept in biology and it is generally believed that genetic information guides the development, structure, and function of every part of us. However, ...</description>
+      <title>Federated attention for collective intelligence in large language models</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2623763123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2623763123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 24% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xiumei DengZehui XiongH. Vincent PoorBinbin ChenDong In KimMerouane Debbahahttps://ror.org/05j6fvn87Pillar of Information Systems Technology and Design, Singapore University of Technology and Design, Singapore 487372, Singaporebhttps://ror.org/00hswnk62School of Electronics, Electrical Engineering and Computer Science, Queen’s University Belfast, Belfast BT7 1NN, United Kingdomchttps://ror.org/00hx57361Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ 08544dhttps://ror.org/04q78tk20Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon 16419, South Koreaehttps://ror.org/05hffr360Digital Future Institute, Khalifa University, Abu Dhabi 127788, United Arab Emirates&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceCollective intelligence is moving into machines. When self-driving cars merge or hospitals weigh a diagnosis, today’s systems force a choice between pooling private inputs into a central model and reasoning from incomplete local views. We show ...</description>
     </item>
     <item>
-      <title>Errors in AI and human reasoning</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2631358123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2631358123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Russell E. B. Johnson-LairdPhilip N. Johnson-LairdaIndependent Researcher, New York, NY 10022bhttps://ror.org/00hx57361Department of Psychology, Princeton University, Princeton, NJ 08544chttps://ror.org/0190ak572Department of Psychology, New York University, New York, NY 10003&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 49, December 2026. SignificanceReasoning solves problems, and for AIs to align with humans and to achieve artificial general intelligence (AGI), they need to grasp how human reasoning differs from contemporary logics. Humans envisage possibilities, perhaps representing them ...</description>
+      <title>Exact online learning of deep spatiotemporal neural networks via decoupled and scalable dependency traces</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2617464123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2617464123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yujie WuSiyuan DingLihao WangZitong YanHanle ZhengLing LiangLei Dengahttps://ror.org/03cve4549Center for Brain Inspired Computing Research, Department of Precision Instrument, Tsinghua University, Beijing 100084, Chinabhttps://ror.org/0030zas98Department of Computing, The Hong Kong Polytechnic University, Hong Kong Special Administrative Region, Chinachttps://ror.org/02v51f717School of Integrated Circuits, Peking University, Beijing 100871, Chinadhttps://ror.org/02tcm9e24Beijing National Research Center for Information Science and Technology (BNRist), Beijing 100084, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceReal-time online learning from streaming data is central to developing autonomous AI systems and understanding how biological neural circuits adapt continuously. Yet current online learning methods are often restricted to shallow or ...</description>
     </item>
     <item>
       <title>A quantitative framework dissects collective heat avoidance in Drosophila melanogaster</title>
@@ -129,11 +136,17 @@
       <description>&lt;b&gt;Relevance: 19% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Michael Dimitriou&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02572-8 For people who are paralysed by spinal cord injury, regaining hand use is a top priority. Yet the most capable neural interfaces have relied on surgically implanted electrodes. Yang, Rawji, Gibbs and colleagues show that individual motor units, read non-invasively using surface electrodes, can deliver multidimensional control even amid involuntary background muscle activity.</description>
     </item>
     <item>
-      <title>Progressive postnatal hearing development limits early parent-offspring vocal communication in the zebra finch</title>
-      <link>https://elifesciences.org/articles/108826</link>
-      <guid>https://dx.doi.org/10.7554/eLife.108826</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Coen PH Elemans, Jakob Christensen-Dalsgaard, Tommi Anttonen&lt;/i&gt;&lt;br/&gt;Acoustic communication relies critically on the receiver’s ability to hear. In precocial birds, hearing can already be functional during embryonic stages in the egg, whereas in altricial species, limited data indicate a gradual postnatal development with poor sensitivity in early hatchlings, implying even lower sensitivity in embryos. Recent research suggests that zebra finch embryos, despite being altricial, have functional hearing already in the egg to engage in parent-embryo acoustic communication and anthropogenic noise detection. However, their auditory sensitivity during early development remains unknown. Here, we measure auditory brainstem responses (ABRs) throughout early postnatal development. Zebra finch hatchlings are &amp;gt;54 dB less sensitive than adults to loud, broadband clicks. Click-evoked thresholds emerge 4–8 days after hatching and reach adult thresholds by day 10, whereas other click-response characteristics and responses to tone bursts mature by days 20–25. Auditory sensitivity thus develops progressively. Additionally, sound-induced egg vibrations remain far below detection thresholds of vibrotactile senses. Together, these data contradict the notion of acoustic perception in embryos and early parent-to-embryo communication in zebra finches. The striking timing coincidence between maturation of the peripheral auditory system and onset of song learning suggests that hearing functionality may gate the onset of vocal learning in zebra finches.</description>
-      <pubDate>2026-12-14T00:00:00+00:00</pubDate>
+      <title>The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function</title>
+      <link>https://elifesciences.org/articles/110988</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110988</guid>
+      <description>&lt;b&gt;Relevance: 16% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Fulvia Bono, Jonas Muehle, Li Jin, Zebin Hong&lt;/i&gt;&lt;br/&gt;Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor protein that binds localization signals in specific RNAs in Drosophila and recruits them to the dynein-dynactin complex for microtubule-based transport. We determined the crystal structure of Egalitarian in complex with the localization signal of the K10 mRNA. Three structural units of Egalitarian, a 3'–5' exonuclease domain, a linker, and a C-terminal domain form shape-specific, base-directed, and backbone interactions with the RNA. Based on the structure, we identified conserved residues recognizing RNA in vitro. Genome-edited flies with mutations in these residues have deficits in Egalitarian function that are congruent with changes in in vitro RNA-binding affinities. Our work demonstrates how a minimal RNA localization signal is recognized by an RNA localization factor.</description>
+      <pubDate>2026-12-16T00:00:00+00:00</pubDate>
+    </item>
+    <item>
+      <title>Why we need a science of selection</title>
+      <link>https://www.nature.com/articles/d41586-026-04043-6</link>
+      <guid>https://www.nature.com/articles/d41586-026-04043-6</guid>
+      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Omar M. Yaghi&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6 In a world in which almost anything seems possible, people need to learn how to make the most effective choices.</description>
     </item>
     <item>
       <title>Briefing Chat: Live from the world’s biggest AI conference</title>
@@ -160,12 +173,6 @@
       <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.</description>
     </item>
     <item>
-      <title>AI researchers’ big fear: being responsible for a technology they do not control</title>
-      <link>https://www.nature.com/articles/d41586-026-04063-2</link>
-      <guid>https://www.nature.com/articles/d41586-026-04063-2</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 10 December 2026; doi:10.1038/d41586-026-04063-2 At the NeurIPS AI conference, scientists are grappling with the feeling that they are losing grip on the most powerful forms of the technology they helped to create.</description>
-    </item>
-    <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
       <link>https://www.nature.com/articles/s41562-026-02646-7</link>
       <guid>https://www.nature.com/articles/s41562-026-02646-7</guid>
@@ -182,13 +189,6 @@
       <link>https://www.nature.com/articles/s41562-026-02642-x</link>
       <guid>https://www.nature.com/articles/s41562-026-02642-x</guid>
       <description>&lt;b&gt;Relevance: 11% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;A. Peter McGraw&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 15 December 2026; doi:10.1038/s41562-026-02642-x Behavioural economics began by challenging rational-choice orthodoxy, and then settled into one of its own. As its influence grew, its questions shrank. To live up to its name, the field must open three frontiers: how we live, how we live together and how interventions change us — not just our judgements and choices.</description>
-    </item>
-    <item>
-      <title>An itch receptor drives melanoma</title>
-      <link>https://elifesciences.org/articles/112036</link>
-      <guid>https://dx.doi.org/10.7554/eLife.112036</guid>
-      <description>&lt;b&gt;Relevance: 10% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Aishwarya Atakkatan, Aishwarya Magesh, Ashani Weeraratna, Hwan Mee Yong, Hyunkeun Joo, Junmin Peng, Mathieu Laplante, Moloud Akbarzadeh, Naina Gour, Stephane Lajoie, Xinzhong Dong, Yash Chhabra, Zhiping Wu&lt;/i&gt;&lt;br/&gt;Mas-related GPCR X4 (MRGPRX4) is a sensory neuron-restricted receptor for cholestatic itch. Here, we identify MRGPRX4 as an unexpected melanoma driver. MRGPRX4 is upregulated in melanoma and is confined to invasive, neural-crest-like, and pre-epithelial-mesenchymal transition (EMT) states associated with dedifferentiation and therapy resistance. Ectopic MRGPRX4 expression in mouse melanocytes drives 100% penetrant, highly metastatic melanoma, demonstrating oncogenic behavior. MRGPRX4 promotes melanoma cell proliferation and invasion through basal, ligand-independent, PI3K-AKT-MAPK activation. Multi-omics links MRGPRX4 expression to a mesenchymal/neural-crest-like program that defines a distinct invasive MRGPRX4 + niche. Comparing transcriptomics of MRGPRX4-driven tumors shows a broad overlap with BRAF/NRAS-driven tumors; however, the MRGPRX4 model also enriches an ECM-rich, invasive neural-crest-like melanoma state. MRGPRX4 further remodels the tumor microenvironment toward an immunosuppressive, checkpoint-high state enriched in suppressive myeloid cells. Pharmacologic MRGPRX4 inhibition suppresses basal signaling and limits melanoma growth and invasion. In sum, melanoma exploits MRGPRX4 to acquire an invasive and immunosuppressive phenotype, nominating this somatosensory GPCR as a promising therapeutic target.</description>
-      <pubDate>2026-12-14T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Redefine ‘evidence-based’ interventions as ongoing partnerships</title>
