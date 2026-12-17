@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Wed, 16 Dec 2026 16:56:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:42:47 +0000</lastBuildDate>
     <item>
       <title>Learning of visual sequences by neurons in the human hippocampus</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
@@ -30,17 +30,17 @@
       <description>&lt;b&gt;Relevance: 32% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kelsey K. Sundby, Vishnu Sreekumar, Silvia Lopez-Guzman, Debra Ehrlich, Oceane Fruchet, Kareem A. Zaghloul&lt;/i&gt;&lt;br/&gt;Sundby et al. show increased subthalamic nucleus (STN) neural spiking during context-dependent decisions requiring memory, with greater spiking associated with slower evidence accumulation during the decision. These findings extend the STN’s established role in motor and perceptual decision-making to more complex, memory-dependent decisions.</description>
     </item>
     <item>
-      <title>A microcircuit model for initiation and reward-dependent termination of hippocampal replay</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aef4346?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aef4346?af=R</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Hugo Musset and Tomoki Fukai&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
-    </item>
-    <item>
       <title>A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks</title>
       <link>https://elifesciences.org/articles/111725</link>
       <guid>https://dx.doi.org/10.7554/eLife.111725</guid>
       <description>&lt;b&gt;Relevance: 31% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Gouki Okazawa, Han Zhang, Jiaqi Hu, Mengya Xu, Qiao Wang, Zhaojiayi Zhou, Zhihao Zheng, Zixuan Li&lt;/i&gt;&lt;br/&gt;Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such classification without language or human-specific knowledge. This raises a natural question: to what extent can non-human primates, without language, perform such categorization? Although basic object-recognition behavior in monkeys, such as similarity judgment, has been extensively studied, their ability to classify objects across diverse rules remains poorly characterized. Here, we developed a task paradigm that enabled us to train monkeys on a large battery of binary classification tasks using natural object images, spanning more than 10 rules, such as animate versus inanimate, natural versus man-made objects, and mammalian versus non-mammalian animals. We then evaluated their performance on novel, generalization stimuli. Monkeys acquired each rule in a few days, generalized it well, and exhibited error patterns consistent with human judgments. At the same time, their classification performance correlated more strongly with that of visual DNNs trained without language input, whereas human performance was better explained by language-informed DNNs. These results provide an important benchmark for the capacity of biological neural networks to perform image classification without language and human-specific knowledge.</description>
       <pubDate>2026-12-16T00:00:00+00:00</pubDate>
+    </item>
+    <item>
+      <title>Principles of connections in the mammalian brain</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh6352?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh6352?af=R</guid>
+      <description>&lt;b&gt;Relevance: 31% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Claus C. Hilgetag and Helen Barbas&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
     </item>
     <item>
       <title>Lateral orbitofrontal cortex enables new learning to overwrite previously acquired information</title>
@@ -62,10 +62,16 @@
       <pubDate>2026-12-15T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Context-dependent motor choice feedback underlying decision-related signals in sensory cortices</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeg0525?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeg0525?af=R</guid>
-      <description>&lt;b&gt;Relevance: 30% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Nan Zhang and Yong Gu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+      <title>Deterministic three-dimensional neural microcircuits for biological computation</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.ael0460?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.ael0460?af=R</guid>
+      <description>&lt;b&gt;Relevance: 30% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Hsien-Nung Wang, Bao Lam, Huaxun Fan, Yuan Zhou, Chun-Chia Tsai, Tina Meng, Olivia Han, Hao Yang, Austin R. Ellis-Mohr, Lav R. Varshney, Charles M. Schroeder, Kai Zhang, Qing Cao&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
+    </item>
+    <item>
+      <title>From topography to connectome: Toward an integrated understanding of the resting brain</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R</guid>
+      <description>&lt;b&gt;Relevance: 30% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Samuel Naranjo Rincón, Fyzeen Ahmad, Ty Easley, Shirin Shoushtari, Tristan Glatard, Gregory Kiar, Hailey Modi, Simon Dahan, Emma Robinson, Ulugbek S. Kamilov, Janine Bijsterbosch&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
     </item>
     <item>
       <title>Behavioral and neural mechanisms for stochastic choices in mixed-strategy games</title>
@@ -74,16 +80,28 @@
       <description>&lt;b&gt;Relevance: 30% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Joanna Aloor, Timothy P.H. Sit, Oliver M. Gauld, Joseph Warren, Matthew Mower, Daeyeol Lee, Chunyu A. Duan&lt;/i&gt;&lt;br/&gt;Aloor and Sit et al. show that mice playing a competitive game against computer opponents learn a near-optimal stochastic strategy, similar to monkeys. Compared to predictable choices, stochastic choices correlate with weaker reward-history representation in dorsal cortex, while current reward signals remain robust but no longer predict the upcoming choice.</description>
     </item>
     <item>
-      <title>Parallel basal ganglia and frontal cortical outputs dissociate scene-defined ordinal rank and categorical commitment during choice</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aek1102?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aek1102?af=R</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Atsushi Yoshida, Richard J. Krauzlis, Okihide Hikosaka&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+      <title>Cortical dynamics in macaque: Conserved organization, heterochronic maturation, and neurochemical constraints</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</guid>
+      <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kyoungseob Byeon, Thomas Funck, Julian S. B. Ramirez, Karl-Heinz Nenning, Brian E. Russ, Arnaud Falchier, Gary Linn, Jiaojian Wang, Charles E. Schroeder, Alessandro Gozzi, Nicola Palomero-Gallagher, Michael P. Milham, Ting Xu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
     </item>
     <item>
-      <title>Faces and bodies are increasingly integrated along the visual hierarchy in humans and deep neural networks</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aej4230?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aej4230?af=R</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Leonard E. van Dyck and Katharina Dobs&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+      <title>Uncovering the basis of human connectome complexity: The role of neuronal morphology</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aef9853?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aef9853?af=R</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Natalí Barros-Zulaica, Daniela Egas Santander, Lida Kanari, Ying Shi, Rodrigo Perin, Maurizio Pezzoli, Ruth Benavides-Piccione, Javier DeFelipe, Christiaan P. J. de Kock, Idan Segev, Henry Markram, Michael W. Reimann&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
+    </item>
+    <item>
+      <title>The neuronal circuit architecture of mouse brains</title>
+      <link>https://www.nature.com/articles/s41586-026-11381-y</link>
+      <guid>https://www.nature.com/articles/s41586-026-11381-y</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Partha P. Mitra, Carolina Tecuatl, Linus Manubens-Gil, Chris Mezias, Houri Hintiryan, Masood A. Akram, Ken Arima, Thomas L. Athey, Somesh Balani, Samik Banerjee, Xiaoyin Chen, Xin Chen, Ricardo Coronado-Leija, Patrick Edson, David Feng, Tiago A. Ferreira, Patrick J. Flannery, Stacey Greene, Shengdian Jiang, Mariah Kenney, Jaikishan Jayakumar, Yingxin Li, Josephine K. Liwang, Ketan Mehta, Keivan Moradi, Rodrigo Muñoz-Castañeda, Sumit Nanda, Arun Narasimhan, Chang Sin Park, Lei Qu, Konrad Rokicki, Mitchell Rudd, Mara C. P. Rue, Stephen Savoia, David Schauder, Staci A. Sorensen, Kaitlin M. Stouffer, Iaroslavna Vasylieva, Logan A. Walker, Lijun Wang, Quanxin Wang, Yimin Wang, Diek W. Wheeler, Feng Xiong, Ming Yan, Shenqin Yao, Zexin Yuan, Zhixi Yun, Jiangyang Zhang, Lingli Zhang, Lijuan Liu, Yufeng Liu, Michael I. Miller, Pavel Osten, Alan M. Watson, X. William Yang, Hongkui Zeng, Dawen Cai, James C. Gee, Michael Hawrylycz, Yongsoo Kim, Daniel J. Tward, Hong-Wei Dong, Hanchuan Peng, Giorgio A. Ascoli&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11381-y The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificity.</description>
+    </item>
+    <item>
+      <title>An atlas of connections in the mouse brain at a single-neuron resolution</title>
+      <link>https://www.nature.com/articles/d41586-026-03690-z</link>
+      <guid>https://www.nature.com/articles/d41586-026-03690-z</guid>
+      <description>&lt;b&gt;Relevance: 26% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Juan Antonio Moreno-Bravo, Víctor Borrell&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.</description>
     </item>
     <item>
       <title>Computational approaches to perceiving and interpreting social motion</title>
@@ -105,10 +123,10 @@
       <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yayun ZhangDota Tianai DongMelina L. KnabeCaroline F. RowlandChen Yuahttps://ror.org/00671me87Max Planck Institute for Psycholinguistics, Nijmegen 6525XD, The Netherlandsbhttps://ror.org/00hj54h04Department of Psychology and Center for Perceptual Systems, The University of Texas at Austin, Austin, TX 78712chttps://ror.org/016xsfp80Donders Institute for Brain Cognition and Behaviour, Radboud University, Nijmegen 6525XD, The Netherlands&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceHuman culture is transmitted with remarkable efficiency through everyday interaction, including the interactions through which children learn language. Yet how these interactions support learning moment-to-moment remains difficult to capture. ...</description>
     </item>
     <item>
-      <title>Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aei2799?af=R</guid>
-      <description>&lt;b&gt;Relevance: 25% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alexandros G. Kokkosis, Kun Xiong, Yu Bai, Dominic Vergata, Stephen Porter, Tea Shavlakadze, David J. Glass, Brian Zambrowicz, Elias Pavlopoulos&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 50, December 2026.</description>
+      <title>From neuron morphology and projection maps to whole-brain circuit neuroscience</title>
+      <link>https://www.nature.com/articles/s41586-026-11366-x</link>
+      <guid>https://www.nature.com/articles/s41586-026-11366-x</guid>
+      <description>&lt;b&gt;Relevance: 25% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Partha P. Mitra, Hong-Wei Dong, Hanchuan Peng, Giorgio A. Ascoli&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11366-x Integration of large-scale connectivity, transcriptomic and single-neuron reconstruction datasets have revealed cellular foundations of mouse brain circuitry and refined maps of circuit organization, and establish a framework for future whole-brain mapping.</description>
     </item>
     <item>
       <title>Federated attention for collective intelligence in large language models</title>
@@ -130,10 +148,16 @@
       <pubDate>2026-12-11T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Neural interface without a scalpel</title>
-      <link>https://www.nature.com/articles/s41562-026-02572-8</link>
-      <guid>https://www.nature.com/articles/s41562-026-02572-8</guid>
-      <description>&lt;b&gt;Relevance: 19% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Michael Dimitriou&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02572-8 For people who are paralysed by spinal cord injury, regaining hand use is a top priority. Yet the most capable neural interfaces have relied on surgically implanted electrodes. Yang, Rawji, Gibbs and colleagues show that individual motor units, read non-invasively using surface electrodes, can deliver multidimensional control even amid involuntary background muscle activity.</description>
+      <title>FOS binding sites shape evolution of human activity-dependent gene programs</title>
+      <link>https://www.nature.com/articles/s41586-026-11432-4</link>
+      <guid>https://www.nature.com/articles/s41586-026-11432-4</guid>
+      <description>&lt;b&gt;Relevance: 21% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ava C. Carter, Gabriel T. Koreman, Jillian E. Petrocelli, Josephine E. Robb, Evan M. Bushinsky, Sara K. Trowbridge, Qin He, Anne Bruun Rovsing, Abraham J. Waldman, Jennifer E. Phillips-Cremins, Neville E. Sanjana, Siwei Chen, Konrad J. Karczewski, David M. Kingsley, Christopher A. Walsh, Janet H. T. Song, Michael E. Greenberg&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11432-4 Species differences in activity-dependent gene expression are frequently driven by human-specific variants in FOS binding sites, leading to changes in neuronal firing and potentially contributing to distinctive human brain development and plasticity.</description>
+    </item>
+    <item>
+      <title>Retinas, robots and rainforests: experts explain a year of remarkable science</title>
+      <link>https://www.nature.com/articles/d41586-026-03860-z</link>
+      <guid>https://www.nature.com/articles/d41586-026-03860-z</guid>
+      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News &amp; Views published in 2026.</description>
     </item>
     <item>
       <title>The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function</title>
@@ -141,36 +165,6 @@
       <guid>https://dx.doi.org/10.7554/eLife.110988</guid>
       <description>&lt;b&gt;Relevance: 16% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Fulvia Bono, Jonas Muehle, Li Jin, Zebin Hong&lt;/i&gt;&lt;br/&gt;Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor protein that binds localization signals in specific RNAs in Drosophila and recruits them to the dynein-dynactin complex for microtubule-based transport. We determined the crystal structure of Egalitarian in complex with the localization signal of the K10 mRNA. Three structural units of Egalitarian, a 3'–5' exonuclease domain, a linker, and a C-terminal domain form shape-specific, base-directed, and backbone interactions with the RNA. Based on the structure, we identified conserved residues recognizing RNA in vitro. Genome-edited flies with mutations in these residues have deficits in Egalitarian function that are congruent with changes in in vitro RNA-binding affinities. Our work demonstrates how a minimal RNA localization signal is recognized by an RNA localization factor.</description>
       <pubDate>2026-12-16T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>Why we need a science of selection</title>
-      <link>https://www.nature.com/articles/d41586-026-04043-6</link>
-      <guid>https://www.nature.com/articles/d41586-026-04043-6</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Omar M. Yaghi&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-04043-6 In a world in which almost anything seems possible, people need to learn how to make the most effective choices.</description>
-    </item>
-    <item>
-      <title>Briefing Chat: Live from the world’s biggest AI conference</title>
-      <link>https://www.nature.com/articles/d41586-026-04071-2</link>
-      <guid>https://www.nature.com/articles/d41586-026-04071-2</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Benjamin Thompson, Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 11 December 2026; doi:10.1038/d41586-026-04071-2 We hear about the topics being discussed at NeurIPS 2026, and delegates’ hopes and fears for the future of AI research.</description>
-    </item>
-    <item>
-      <title>Daily briefing: What we learnt at the biggest AI conference in the world</title>
-      <link>https://www.nature.com/articles/d41586-026-04108-6</link>
-      <guid>https://www.nature.com/articles/d41586-026-04108-6</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04108-6 Nature reporter Lizzie Gibney takes readers behind the curtain at NeurIPS, the biggest conference in probably the most influential field of science right now — artificial intelligence.</description>
-    </item>
-    <item>
-      <title>Is mathematics solved? How AI took over a field in four years</title>
-      <link>https://www.nature.com/articles/d41586-026-04090-z</link>
-      <guid>https://www.nature.com/articles/d41586-026-04090-z</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Elizabeth Gibney&lt;/i&gt;&lt;br/&gt;Nature, Published online: 14 December 2026; doi:10.1038/d41586-026-04090-z And why it might be coming for your discipline next.</description>
-    </item>
-    <item>
-      <title>Is biology AI’s biggest challenge?</title>
-      <link>https://www.nature.com/articles/d41586-026-03979-z</link>
-      <guid>https://www.nature.com/articles/d41586-026-03979-z</guid>
-      <description>&lt;b&gt;Relevance: 15% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 15 December 2026; doi:10.1038/d41586-026-03979-z Biomedical scientists are embracing AI. They need to determine where the tools add most value — and how to preserve the reasoning and knowledge that forges good scientists.</description>
     </item>
     <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
@@ -195,6 +189,12 @@
       <link>https://www.nature.com/articles/s41562-026-02647-6</link>
       <guid>https://www.nature.com/articles/s41562-026-02647-6</guid>
       <description>&lt;b&gt;Relevance: 9% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Harm Veling&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 26 November 2026; doi:10.1038/s41562-026-02647-6 Redefine ‘evidence-based’ interventions as ongoing partnerships</description>
+    </item>
+    <item>
+      <title>What cancer taught me about research</title>
+      <link>https://www.nature.com/articles/s41562-026-02634-x</link>
+      <guid>https://www.nature.com/articles/s41562-026-02634-x</guid>
+      <description>&lt;b&gt;Relevance: 8% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Senjuti Saha&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 15 December 2026; doi:10.1038/s41562-026-02634-x Senjuti Saha was diagnosed with cancer during her PhD. Here she shares how it changed her relationship with uncertainty and ultimately science itself.</description>
     </item>
     <item>
       <title>Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes | Science</title>
