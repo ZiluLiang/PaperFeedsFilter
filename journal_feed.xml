@@ -4,18 +4,18 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Thu, 17 Dec 2026 12:42:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:18:48 +0000</lastBuildDate>
+    <item>
+      <title>Bottom-up and generative computations uniquely explain neural responses across distinct social brain regions</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 35% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Manasi MalikMinjae KimTianmin ShuShari LiuLeyla Isikahttps://ror.org/00za53h95Department of Cognitive Science, Johns Hopkins University, Baltimore, MD 21218bhttps://ror.org/00hx57361Department of Computer Science, Princeton University, Princeton, NJ 08540chttps://ror.org/00za53h95Department of Psychological and Brain Sciences, Johns Hopkins University, Baltimore, MD 21218dhttps://ror.org/00za53h95Department of Computer Science, Johns Hopkins University, Baltimore, MD 21218&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe ability to recognize social interactions is central to humans’ daily lives and engages brain regions supporting social perception and mental-state-inference. The neural computations underlying this ability, however, are poorly understood. ...</description>
+    </item>
     <item>
       <title>Learning of visual sequences by neurons in the human hippocampus</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</link>
       <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01539-3?rss=yes</guid>
       <description>&lt;b&gt;Relevance: 35% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Tibin John, Yajun Zhou, Ayman Aljishi, Bastian Rieck, Nicholas B. Turk-Browne, Eyiyemisi C. Damisah&lt;/i&gt;&lt;br/&gt;John et al. show that repeated exposure to a looping sequence of scenes reshapes human hippocampal activity, altering both the tuning of single-neuron responses based on temporal distance and the geometry of population representations to encode the ring structure. These effects are absent in random sequences and in control regions.</description>
-    </item>
-    <item>
-      <title>Bottom–up and generative computations uniquely explain neural responses across distinct social brain regions</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 34% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Manasi MalikMinjae KimTianmin ShuShari LiuLeyla Isikahttps://ror.org/00za53h95Department of Cognitive Science, Johns Hopkins University, Baltimore, MD 21218bhttps://ror.org/00hx57361Department of Computer Science, Princeton University, Princeton, NJ 08540chttps://ror.org/00za53h95Department of Psychological and Brain Sciences, Johns Hopkins University, Baltimore, MD 21218dhttps://ror.org/00za53h95Department of Computer Science, Johns Hopkins University, Baltimore, MD 21218&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe ability to recognize social interactions is central to humans’ daily lives and engages brain regions supporting social perception and mental-state-inference. The neural computations underlying this ability, however, are poorly understood. ...</description>
     </item>
     <item>
       <title>Closed-loop hypothesis generation and testing for characterizing representations in visually responsive brain regions</title>
@@ -80,6 +80,13 @@
       <description>&lt;b&gt;Relevance: 30% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Joanna Aloor, Timothy P.H. Sit, Oliver M. Gauld, Joseph Warren, Matthew Mower, Daeyeol Lee, Chunyu A. Duan&lt;/i&gt;&lt;br/&gt;Aloor and Sit et al. show that mice playing a competitive game against computer opponents learn a near-optimal stochastic strategy, similar to monkeys. Compared to predictable choices, stochastic choices correlate with weaker reward-history representation in dorsal cortex, while current reward signals remain robust but no longer predict the upcoming choice.</description>
     </item>
     <item>
+      <title>The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex</title>
+      <link>https://elifesciences.org/articles/110088</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110088</guid>
+      <description>&lt;b&gt;Relevance: 29% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Antonio Jesus Hinojosa, Benjamin D Evans, Leon Lagnado, Sina E Dominiak, Yehor Kosiachkin&lt;/i&gt;&lt;br/&gt;Sensory processing in the cortex reflects both adaptation to external stimuli and changes in internal state. To investigate how these processes interact in layer 2/3 of mouse V1, we combined calcium imaging, optogenetics, and circuit modeling. We find that locomotion preferentially increases the responses of pyramidal cells (PCs) that sensitize during visual stimulation compared to those that depress. A model explains this differential modulation through: (i) variations in the strength of parvalbumin (PV) interneuron and somatostatin (SST) interneuron connectivity to individual PCs, (ii) broad locomotion-dependent weakening of PC and PV synapses, and (iii) reduced SST inhibition targeting sensitizing PCs. Differences in PV:SST input ratios across sensitizing and depressing PCs can be reproduced by a random connectivity model based on measured interneuron densities, connection probabilities, and synaptic strengths. Thus, stochastic variation in local inhibitory connectivity can explain much of the functional heterogeneity across PCs, while state-dependent modulation of inhibitory synapses reorganizes this balance during locomotion to bias cortical population activity toward sensitizing dynamics. The apparently paradoxical combination of increased PC response but decreased synaptic strength is consistent with a state-dependent gating mechanism that boosts signals leaving V1 while simultaneously preventing disruption of the local excitatory-inhibitory balance required for stable computation.</description>
+      <pubDate>2026-12-18T00:00:00+00:00</pubDate>
+    </item>
+    <item>
       <title>Cortical dynamics in macaque: Conserved organization, heterochronic maturation, and neurochemical constraints</title>
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</guid>
@@ -141,30 +148,23 @@
       <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yujie WuSiyuan DingLihao WangZitong YanHanle ZhengLing LiangLei Dengahttps://ror.org/03cve4549Center for Brain Inspired Computing Research, Department of Precision Instrument, Tsinghua University, Beijing 100084, Chinabhttps://ror.org/0030zas98Department of Computing, The Hong Kong Polytechnic University, Hong Kong Special Administrative Region, Chinachttps://ror.org/02v51f717School of Integrated Circuits, Peking University, Beijing 100871, Chinadhttps://ror.org/02tcm9e24Beijing National Research Center for Information Science and Technology (BNRist), Beijing 100084, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceReal-time online learning from streaming data is central to developing autonomous AI systems and understanding how biological neural circuits adapt continuously. Yet current online learning methods are often restricted to shallow or ...</description>
     </item>
     <item>
-      <title>A quantitative framework dissects collective heat avoidance in Drosophila melanogaster</title>
-      <link>https://elifesciences.org/articles/108515</link>
-      <guid>https://dx.doi.org/10.7554/eLife.108515</guid>
-      <description>&lt;b&gt;Relevance: 23% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ali Sadighi, Ehsan Hosseinian, Sara Jahedazad, Tayebeh Minaei, Zeinab Moradi&lt;/i&gt;&lt;br/&gt;Understanding how animals rely on sensory cues to navigate their world is essential to both neuroscience and the design of bio-inspired robots. Here, we investigate heat avoidance in Drosophila by combining a two-choice, temperature-controlled arena with deep-learning-based multi-fly tracking and statistical, machine-learning, and computational modeling tools. By decomposing avoidance behavior into overall outcome, boundary decision-making, and region-specific kinematics, we build a framework for pinpointing where and how sensory information guides collective avoidance. We show that antennal input is dispensable for the ultimate decision to avoid heat, but is required for anticipating and steering away from a thermal boundary. Group context appears to further shape avoidance in a temperature-dependent manner, correlating with the extent of social contact between flies. The sensitivity of centrophobism to antennal status suggests antennal input also supports broader defensive responses to thermal stress. Machine-learning classifiers decoded temperature and antennal status from locomotor features with 76.7% and 83.0% accuracy, respectively. A minimal Braitenberg-style model reproduced the thermotaxis behavior using simple, region-tuned excitatory and inhibitory couplings. However, its failure to match the robustness of antenna-ablated flies points to a contribution from other thermosensory pathways. Together, these findings lay the groundwork for future studies of sensory-guided navigation and collective behavior.</description>
-      <pubDate>2026-12-11T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>FOS binding sites shape evolution of human activity-dependent gene programs</title>
       <link>https://www.nature.com/articles/s41586-026-11432-4</link>
       <guid>https://www.nature.com/articles/s41586-026-11432-4</guid>
       <description>&lt;b&gt;Relevance: 21% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Ava C. Carter, Gabriel T. Koreman, Jillian E. Petrocelli, Josephine E. Robb, Evan M. Bushinsky, Sara K. Trowbridge, Qin He, Anne Bruun Rovsing, Abraham J. Waldman, Jennifer E. Phillips-Cremins, Neville E. Sanjana, Siwei Chen, Konrad J. Karczewski, David M. Kingsley, Christopher A. Walsh, Janet H. T. Song, Michael E. Greenberg&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11432-4 Species differences in activity-dependent gene expression are frequently driven by human-specific variants in FOS binding sites, leading to changes in neuronal firing and potentially contributing to distinctive human brain development and plasticity.</description>
     </item>
     <item>
-      <title>Retinas, robots and rainforests: experts explain a year of remarkable science</title>
-      <link>https://www.nature.com/articles/d41586-026-03860-z</link>
-      <guid>https://www.nature.com/articles/d41586-026-03860-z</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News &amp; Views published in 2026.</description>
+      <title>Five AI discoveries from the world’s biggest machine-learning conference</title>
+      <link>https://www.nature.com/articles/d41586-026-04106-8</link>
+      <guid>https://www.nature.com/articles/d41586-026-04106-8</guid>
+      <description>&lt;b&gt;Relevance: 20% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu, Elizabeth Gibney, Rachel Fieldhouse&lt;/i&gt;&lt;br/&gt;Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.</description>
     </item>
     <item>
-      <title>The structure of Egalitarian in complex with the K10 TLS reveals a modular binding surface required for function</title>
-      <link>https://elifesciences.org/articles/110988</link>
-      <guid>https://dx.doi.org/10.7554/eLife.110988</guid>
-      <description>&lt;b&gt;Relevance: 16% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Fulvia Bono, Jonas Muehle, Li Jin, Zebin Hong&lt;/i&gt;&lt;br/&gt;Asymmetric localization of mRNAs is a prevalent mechanism for spatial control of protein function and typically involves active transport by cytoskeletal motors. The mechanisms of recognition of localizing mRNAs by motor complexes are poorly understood. Egalitarian is an adaptor protein that binds localization signals in specific RNAs in Drosophila and recruits them to the dynein-dynactin complex for microtubule-based transport. We determined the crystal structure of Egalitarian in complex with the localization signal of the K10 mRNA. Three structural units of Egalitarian, a 3'–5' exonuclease domain, a linker, and a C-terminal domain form shape-specific, base-directed, and backbone interactions with the RNA. Based on the structure, we identified conserved residues recognizing RNA in vitro. Genome-edited flies with mutations in these residues have deficits in Egalitarian function that are congruent with changes in in vitro RNA-binding affinities. Our work demonstrates how a minimal RNA localization signal is recognized by an RNA localization factor.</description>
-      <pubDate>2026-12-16T00:00:00+00:00</pubDate>
+      <title>Limitations of pupil diameter as a proxy for modes of locus coeruleus activity</title>
+      <link>https://elifesciences.org/articles/112525</link>
+      <guid>https://dx.doi.org/10.7554/eLife.112525</guid>
+      <description>&lt;b&gt;Relevance: 20% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Joshua I Gold, Lowell W Thompson, Siddhartha Joshi&lt;/i&gt;&lt;br/&gt;The locus coeruleus-norepinephrine (LC-NE) system plays multiple roles in higher brain function that are thought to depend on its mode of activation, which reflects relationships between baseline and evoked activation levels. These relationships are evident in both single-unit LC activity and proposed physiological proxies of LC-NE activity, such as pupil size. Here, we used measurements in awake monkeys to show that the baseline-evoked relationships evident within these two different measures are unreliably coupled between them: baseline-evoked relationships of the pupil are not predictive of those in the LC, and vice versa. These results imply that pupil modulations, which can reflect LC-NE activity, should be used with caution to make inferences about ‘phasic’ (moderate baseline, high evoked) and ‘tonic’ (high baseline, low evoked) LC-NE activity modes that are thought to support different forms of information processing in the brain.</description>
+      <pubDate>2026-12-18T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Deepfakes pollute digital space and need upstream safeguards</title>
@@ -177,6 +177,13 @@
       <link>https://www.nature.com/articles/s41562-026-02628-9</link>
       <guid>https://www.nature.com/articles/s41562-026-02628-9</guid>
       <description>&lt;b&gt;Relevance: 13% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 25 November 2026; doi:10.1038/s41562-026-02628-9 Across 55 independently designed experiments with 19,558 participants from the USA, behavioural interventions produced a small increase in support for carbon pricing. Participating researchers substantially overestimated these effects.</description>
+    </item>
+    <item>
+      <title>Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.aeb4238</link>
+      <guid>https://www.science.org/doi/10.1126/science.aeb4238</guid>
+      <description>&lt;b&gt;Relevance: 11% | Source: Science&lt;/b&gt;&lt;br/&gt;Isocitrate dehydrogenase (IDH) mutations arise early in gliomas and are associated with a defined neurodevelopmental cancer cell hierarchy. However, how mutant IDH contributes to this hierarchy and whether this interaction promotes gliomagenesis remain ...</description>
+      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
     </item>
     <item>
       <title>Behavioural economics must ask questions worthy of its name</title>
@@ -197,32 +204,32 @@
       <description>&lt;b&gt;Relevance: 8% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Senjuti Saha&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 15 December 2026; doi:10.1038/s41562-026-02634-x Senjuti Saha was diagnosed with cancer during her PhD. Here she shares how it changed her relationship with uncertainty and ultimately science itself.</description>
     </item>
     <item>
-      <title>Evolution and maintenance of a transspecies color polymorphism in Midas cichlid fishes | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aei5158</link>
-      <guid>https://www.science.org/doi/10.1126/science.aei5158</guid>
-      <description>&lt;b&gt;Relevance: 6% | Source: Science&lt;/b&gt;&lt;br/&gt;Color assortative mating theoretically facilitates speciation even in sympatry. Yet some color variants persist long without speciation. We investigated the origin, genetic basis, evolutionary trajectory, and maintenance of a transspecific grey-brown/...</description>
-      <pubDate>2026-12-10T09:01:00-05:00</pubDate>
+      <title>Climate controls bedrock river concavity | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.aej3898</link>
+      <guid>https://www.science.org/doi/10.1126/science.aej3898</guid>
+      <description>&lt;b&gt;Relevance: 4% | Source: Science&lt;/b&gt;&lt;br/&gt;Earth’s topography, biodiversity, basin resources, and marine chemistry are influenced by the evolution of bedrock rivers. Despite their importance, the controlling factors that determine bedrock river profile morphology (changes in a rivers’ elevation ...</description>
+      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
     </item>
     <item>
-      <title>Structural basis of CO2/HCO3− perception by plant protein kinase heterodimer | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aei5238</link>
-      <guid>https://www.science.org/doi/10.1126/science.aei5238</guid>
-      <description>&lt;b&gt;Relevance: 4% | Source: Science&lt;/b&gt;&lt;br/&gt;Stomatal movements balance photosynthesis and water loss in plants. CO2 elevation induces binding of Arabidopsis MAP kinases to the Raf-like kinase HT1, suggesting a role in stomatal CO2-sensing. Here we report a cryo-EM structure of the MPK4-HT1 complex ...</description>
-      <pubDate>2026-12-10T09:01:00-05:00</pubDate>
+      <title>Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.adx9157</link>
+      <guid>https://www.science.org/doi/10.1126/science.adx9157</guid>
+      <description>&lt;b&gt;Relevance: 4% | Source: Science&lt;/b&gt;&lt;br/&gt;In iron-based superconductors, the phase-sensitive experiments traditionally used to determine the pairing symmetry in high-temperature (high-Tc) superconductors have faced setbacks because of the complexity of pairing symmetry in multiband systems. ...</description>
+      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
     </item>
     <item>
-      <title>Trehalose 6-phosphate–sensing proteins couple sucrose availability to plant growth | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aei9115</link>
-      <guid>https://www.science.org/doi/10.1126/science.aei9115</guid>
-      <description>&lt;b&gt;Relevance: -1% | Source: Science&lt;/b&gt;&lt;br/&gt;In plants, trehalose 6-phosphate (T6P) signals sucrose availability and promotes growth by inhibiting SUCROSE NON-FERMENTING 1 (SNF1)-RELATED PROTEIN KINASE 1 (SnRK1) through poorly understood mechanisms. Here, we identify catalytically inactive class II ...</description>
-      <pubDate>2026-12-10T09:01:00-05:00</pubDate>
+      <title>Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.ads9600</link>
+      <guid>https://www.science.org/doi/10.1126/science.ads9600</guid>
+      <description>&lt;b&gt;Relevance: 1% | Source: Science&lt;/b&gt;&lt;br/&gt;The composition of the lunar mantle records information about the formation and evolution of the Moon. However, no lunar samples are known to be directly derived from the mantle. We use data from the Smart Lander for Investigating Moon to study a rock ...</description>
+      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
     </item>
     <item>
-      <title>Distinct tricarboxylic acid cycle dependencies in normal lung tissue and lung adenocarcinoma | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.ads2079</link>
-      <guid>https://www.science.org/doi/10.1126/science.ads2079</guid>
-      <description>&lt;b&gt;Relevance: -2% | Source: Science&lt;/b&gt;&lt;br/&gt;Tricarboxylic acid (TCA) cycle generates biosynthetic intermediates for proliferation and growth, yet its requirements during development and cancer within the same lineage remain unclear. Here, we tested the necessity of the mitochondrial malate ...</description>
-      <pubDate>2026-12-10T09:01:00-05:00</pubDate>
+      <title>Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators | Science</title>
+      <link>https://www.science.org/doi/10.1126/science.adw7532</link>
+      <guid>https://www.science.org/doi/10.1126/science.adw7532</guid>
+      <description>&lt;b&gt;Relevance: 0% | Source: Science&lt;/b&gt;&lt;br/&gt;Two-dimensional moiré Chern bands provide a highly tunable platform for exploring a variety of many-body quantum phases. Flat Chern bands can, in principle, host exotic superconducting phases together with fractional topological phases. Here, we report ...</description>
+      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
     </item>
   </channel>
 </rss>
