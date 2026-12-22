@@ -4,7 +4,14 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Mon, 21 Dec 2026 14:41:41 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:47:16 +0000</lastBuildDate>
+    <item>
+      <title>Neural representations supporting reuse of abstract structural knowledge in humans</title>
+      <link>https://elifesciences.org/articles/107162</link>
+      <guid>https://dx.doi.org/10.7554/eLife.107162</guid>
+      <description>&lt;b&gt;Relevance: 39% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lennart Luettgau, Nan Chen, Rani Moran, Raymond J Dolan, Sebastijan Veselic, Tore Erdmann, Zeb Kurth-Nelson&lt;/i&gt;&lt;br/&gt;A human ability to adapt to the dynamics of novel environments relies on abstracting and generalizing from past experiences. Previous research has focused on generalization from isolated sequential processes, but how humans adapt to the complex dynamics governing much of everyday experience remains unclear. Here, using a sequence-learning task based on graph factorization and simultaneous magnetoencephalography recordings, we ask whether reuse of experiential ‘building blocks’ is reflected in neural representations that could support inference and generalization. Behavioral results were consistent with participants decomposing task experience into subprocesses, both abstracting dynamical structure away from their sensory specifics, and reusing these in a new task environment. Neurally, this was accompanied by a learning-induced, condition-specific increase in similarity among stimuli with shared structural roles in abstract subprocesses across distinct task phases. Consistent with this, a complementary decoding analysis showed enhanced neural decodability across contexts for stimuli sharing structural transition types, specifically when prior experience included the relevant graph structure. Decoding strength for these role representations was positively related to behavioral success in reuse of subprocess knowledge, a relationship that will require independent replication. The findings provide neural evidence suggesting that abstract role representations contribute to the reuse of experience within new contexts.</description>
+      <pubDate>2026-12-21T00:00:00+00:00</pubDate>
+    </item>
     <item>
       <title>Bottom-up and generative computations uniquely explain neural responses across distinct social brain regions</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</link>
@@ -49,23 +56,11 @@
       <description>&lt;b&gt;Relevance: 31% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rares A. Dorcioman, Mengli Feng, Francisco Páscoa dos Santos, Abhirup Bandyopadhyay, Jorge F. Mejias&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
     </item>
     <item>
-      <title>Lateral orbitofrontal cortex enables new learning to overwrite previously acquired information</title>
-      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01427-2?rss=yes</link>
-      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01427-2?rss=yes</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Maedeh Mahmoudi, Joanne M. Gladding, Michael D. Kendig, Alessandro Castorina, Karly M. Turner, Octavia Soegyono, Laura A. Bradfield&lt;/i&gt;&lt;br/&gt;Mahmoudi et al. show here that contingency degradation is resistant to spontaneous recovery and reinstatement and that its learning, but not retrieval, depends on the lateral orbitofrontal cortex. Together, these findings suggest that unlike extinction, degradation overwrites initial learning and offers a potential approach to the development of relapse-resistant treatments.</description>
-    </item>
-    <item>
-      <title>A theory of generalized vector coding and subicular function</title>
-      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01450-8?rss=yes</link>
-      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01450-8?rss=yes</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Fei Wang, Andrej Bicanski&lt;/i&gt;&lt;br/&gt;Wang and Bicanski propose a theory of subicular coding. Discontinuities in the world drive geometric representations in the subiculum, including boundary vector cells and corner cells. The framework generalizes to other domains, natural environments, and population responses, explaining seemingly different neural correlates as manifestations of the same principle.</description>
-    </item>
-    <item>
-      <title>Monkeys see like we do but with important qualitative differences</title>
-      <link>https://elifesciences.org/articles/110743</link>
-      <guid>https://dx.doi.org/10.7554/eLife.110743</guid>
-      <description>&lt;b&gt;Relevance: 30% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Georgin Jacob, SP Arun, Thomas Cherian&lt;/i&gt;&lt;br/&gt;Monkeys are widely used as models for human vision. While their anatomy and physiology are similar to humans, it is unclear to what extent their perception matches with ours. Previous studies on monkeys have evaluated specific perceptual phenomena after extensive training that could have even altered perception. To resolve these issues, we trained monkeys to perform a highly general oddball visual search task on natural images, and then tested them on carefully controlled image sets to detect a variety of perceptual phenomena and compared their performance with humans. This revealed a number of qualitative similarities and differences. Like humans, monkeys showed similar object relations, Weber’s law and amodal completion. However, unlike humans, monkeys did not show mirror confusion or a global advantage. Our results represent a first comprehensive comparison of visual perception in monkeys and humans, revealing both strengths and limitations of monkeys as a model organism for human visual perception.</description>
-      <pubDate>2026-12-15T00:00:00+00:00</pubDate>
+      <title>Retraction: Error-driven representation learning in the mesolimbic system</title>
+      <link>https://elifesciences.org/articles/114101</link>
+      <guid>https://dx.doi.org/10.7554/eLife.114101</guid>
+      <description>&lt;b&gt;Relevance: 30% | Source: eLife&lt;/b&gt;&lt;br/&gt;(no abstract)</description>
+      <pubDate>2026-12-22T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Deterministic three-dimensional neural microcircuits for biological computation</title>
@@ -93,6 +88,12 @@
       <pubDate>2026-12-18T00:00:00+00:00</pubDate>
     </item>
     <item>
+      <title>Pre-stimulus alpha burst timing predicts stimulus detection across sensory systems and temporally couples to bodily rhythms</title>
+      <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01623-4?rss=yes</link>
+      <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01623-4?rss=yes</guid>
+      <description>&lt;b&gt;Relevance: 28% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Andreas Wutz, Rebecca Abt, Fabian Schmidt, Thomas Hartmann, Michelle Rogalla, Manfred Seifter, Nathan Weisz&lt;/i&gt;&lt;br/&gt;Wutz et al. show that the timing of ongoing brain activity shapes sensory detection across audition, touch, and vision and is temporally related to cardiac and respiratory rhythms. Their findings suggest that perception unfolds within an intrinsic temporal structure that links neural dynamics, bodily physiology, and sensory processing.</description>
+    </item>
+    <item>
       <title>Task-optimized models of sensory uncertainty reproduce human confidence judgements</title>
       <link>https://www.nature.com/articles/s41562-026-02624-z</link>
       <guid>https://www.nature.com/articles/s41562-026-02624-z</guid>
@@ -103,6 +104,13 @@
       <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</link>
       <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</guid>
       <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kyoungseob Byeon, Thomas Funck, Julian S. B. Ramirez, Karl-Heinz Nenning, Brian E. Russ, Arnaud Falchier, Gary Linn, Jiaojian Wang, Charles E. Schroeder, Alessandro Gozzi, Nicola Palomero-Gallagher, Michael P. Milham, Ting Xu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
+    </item>
+    <item>
+      <title>Environmental dynamics shape human learning</title>
+      <link>https://elifesciences.org/articles/110137</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110137</guid>
+      <description>&lt;b&gt;Relevance: 28% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Cédric Foucault, Laurence T Hunt, Lilian Aline Weber&lt;/i&gt;&lt;br/&gt;Adaptive learning requires interpreting prediction errors in light of environmental dynamics. However, environments may differ not only in when changes occur, but also in how they occur: some nonstationary processes drift gradually, whereas others change abruptly. This raises the question of whether humans can adapt their learning to the generative structure of their environment. Here, we compared learning in two canonical nonstationary environments: abrupt change points versus gradual random walks. Across two behavioral experiments using a predictive inference task and a unified Bayesian framework, we show that participants adjust their learning to the dynamics of their environment. Cross-validated model comparison showed that the environment-matched model best explained behavior in nearly all participants. Human apparent learning rates also showed the predicted dynamics-specific signature, increasing more sharply with prediction-error magnitude under change points compared to random walks. Participants tracked the changing latent variance (environmental stochasticity) online in both environments, jointly with the latent mean, through coordinated adjustments of paddle width and location. In the change-point environment, their width adjustments further distinguished changes in variance from changes in mean. Together, these results show that humans adapt their learning to both how latent states change and which properties are changing. They establish a unified computational account of adaptive learning across different environmental dynamics.</description>
+      <pubDate>2026-12-21T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>The neuronal circuit architecture of mouse brains</title>
@@ -123,13 +131,6 @@
       <description>&lt;b&gt;Relevance: 26% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emily S. FinnLeyla IsikNancy Kanwisherahttps://ror.org/049s0rh22Department of Psychological and Brain Sciences, Dartmouth College, Hanover, NH 03755bhttps://ror.org/00za53h95Department of Cognitive Science, Johns Hopkins University, Baltimore, MD 21218chttps://ror.org/042nb2s44Department of Brain and Cognitive Sciences, Massachusetts Institute of Technologydhttps://ror.org/042nb2s44McGovern Institute for Brain Research, Massachusetts Institute of Technology, Cambridge, MA 02139&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.</description>
     </item>
     <item>
-      <title>Increased layer 5 Martinotti cell excitation reduces pyramidal cell population plasticity and improves learned motor execution</title>
-      <link>https://elifesciences.org/articles/109286</link>
-      <guid>https://dx.doi.org/10.7554/eLife.109286</guid>
-      <description>&lt;b&gt;Relevance: 25% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Anna Velica, Barbara Ciralli, George Nascimento, Jéssica Winne, Katharina Henriksson, Klas Kullander, Richardson N Leao, Thawann Malfatti&lt;/i&gt;&lt;br/&gt;During motor activity and motor learning, pyramidal cells (PCs) in the motor cortex receive inputs from local interneurons, as well as deeper structures. Layer 5 PCs in the primary motor cortex then feed commands to spinal circuits for motor execution. The genetic ablation of layer 5 Chrna2 (cholinergic receptor nicotinic alpha 2) Martinotti cells (MCs), which selectively target pyramidal tract PCs, resulted in disturbed fine motor functions. Using calcium imaging combined with chemogenetics in mice, we show that activation of layer 5 Chrna2 MCs during training increases PC tuning, changes temporal response patterns, and decreases assembly reconfiguration, without affecting motor learning success rates. However, in mice that had already learned a reach-and-grasp (prehension) task, Chrna2 MC activation resulted in improved prehension and increased power in the low theta and high gamma bands of local field potentials in the motor cortex. This work indicates that activation of Chrna2 MCs reduces PC assembly plasticity during learning, possibly facilitating already acquired motor skills.</description>
-      <pubDate>2026-12-15T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>Real-time embodied inference in social interaction supports early word learning</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R</guid>
@@ -148,6 +149,12 @@
       <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yujie WuSiyuan DingLihao WangZitong YanHanle ZhengLing LiangLei Dengahttps://ror.org/03cve4549Center for Brain Inspired Computing Research, Department of Precision Instrument, Tsinghua University, Beijing 100084, Chinabhttps://ror.org/0030zas98Department of Computing, The Hong Kong Polytechnic University, Hong Kong Special Administrative Region, Chinachttps://ror.org/02v51f717School of Integrated Circuits, Peking University, Beijing 100871, Chinadhttps://ror.org/02tcm9e24Beijing National Research Center for Information Science and Technology (BNRist), Beijing 100084, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceReal-time online learning from streaming data is central to developing autonomous AI systems and understanding how biological neural circuits adapt continuously. Yet current online learning methods are often restricted to shallow or ...</description>
     </item>
     <item>
+      <title>What is the function of consciousness? The answer could shape AI</title>
+      <link>https://www.nature.com/articles/d41586-026-04185-7</link>
+      <guid>https://www.nature.com/articles/d41586-026-04185-7</guid>
+      <description>&lt;b&gt;Relevance: 22% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mikael Lundqvist, Pawel Herman&lt;/i&gt;&lt;br/&gt;Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI</description>
+    </item>
+    <item>
       <title>Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania</title>
       <link>https://www.nature.com/articles/s41562-026-02581-7</link>
       <guid>https://www.nature.com/articles/s41562-026-02581-7</guid>
@@ -160,23 +167,10 @@
       <description>&lt;b&gt;Relevance: 20% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu, Elizabeth Gibney, Rachel Fieldhouse&lt;/i&gt;&lt;br/&gt;Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.</description>
     </item>
     <item>
-      <title>Limitations of pupil diameter as a proxy for modes of locus coeruleus activity</title>
-      <link>https://elifesciences.org/articles/112525</link>
-      <guid>https://dx.doi.org/10.7554/eLife.112525</guid>
-      <description>&lt;b&gt;Relevance: 20% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Joshua I Gold, Lowell W Thompson, Siddhartha Joshi&lt;/i&gt;&lt;br/&gt;The locus coeruleus-norepinephrine (LC-NE) system plays multiple roles in higher brain function that are thought to depend on its mode of activation, which reflects relationships between baseline and evoked activation levels. These relationships are evident in both single-unit LC activity and proposed physiological proxies of LC-NE activity, such as pupil size. Here, we used measurements in awake monkeys to show that the baseline-evoked relationships evident within these two different measures are unreliably coupled between them: baseline-evoked relationships of the pupil are not predictive of those in the LC, and vice versa. These results imply that pupil modulations, which can reflect LC-NE activity, should be used with caution to make inferences about ‘phasic’ (moderate baseline, high evoked) and ‘tonic’ (high baseline, low evoked) LC-NE activity modes that are thought to support different forms of information processing in the brain.</description>
-      <pubDate>2026-12-18T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>Retinas, robots and rainforests: experts explain a year of remarkable science</title>
       <link>https://www.nature.com/articles/d41586-026-03860-z</link>
       <guid>https://www.nature.com/articles/d41586-026-03860-z</guid>
       <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News &amp; Views published in 2026.</description>
-    </item>
-    <item>
-      <title>Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them</title>
-      <link>https://www.nature.com/articles/d41586-026-04156-y</link>
-      <guid>https://www.nature.com/articles/d41586-026-04156-y</guid>
-      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Elie Dolgin&lt;/i&gt;&lt;br/&gt;Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence that have not yet been confirmed experimentally.</description>
     </item>
     <item>
       <title>Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis | Science</title>
