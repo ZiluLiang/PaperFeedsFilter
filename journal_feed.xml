@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Tue, 22 Dec 2026 13:47:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:26:15 +0000</lastBuildDate>
     <item>
       <title>Neural representations supporting reuse of abstract structural knowledge in humans</title>
       <link>https://elifesciences.org/articles/107162</link>
@@ -13,10 +13,10 @@
       <pubDate>2026-12-21T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Bottom-up and generative computations uniquely explain neural responses across distinct social brain regions</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2538046123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 35% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Manasi MalikMinjae KimTianmin ShuShari LiuLeyla Isikahttps://ror.org/00za53h95Department of Cognitive Science, Johns Hopkins University, Baltimore, MD 21218bhttps://ror.org/00hx57361Department of Computer Science, Princeton University, Princeton, NJ 08540chttps://ror.org/00za53h95Department of Psychological and Brain Sciences, Johns Hopkins University, Baltimore, MD 21218dhttps://ror.org/00za53h95Department of Computer Science, Johns Hopkins University, Baltimore, MD 21218&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceThe ability to recognize social interactions is central to humans’ daily lives and engages brain regions supporting social perception and mental-state-inference. The neural computations underlying this ability, however, are poorly understood. ...</description>
+      <title>Task goals configure the neural encoding of action selection in the caudal prefrontal cortex</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2622878123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2622878123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 35% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Matthew C. RosenSamuel I. Rantaniemi-DavidDavid J. Freedmanahttps://ror.org/024mw5h28Department of Neurobiology, The University of Chicago, Chicago, IL 60637bhttps://ror.org/024mw5h28Neuroscience Institute, Biological Sciences Division, The University of Chicago, Chicago, IL 60637&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. SignificanceMany decisions are goal-directed: we choose what to do according to internally maintained objectives. How are such goals represented in the brain, and how do they shape the neural dynamics of decision-making? To address these questions, we ...</description>
     </item>
     <item>
       <title>Learning of visual sequences by neurons in the human hippocampus</title>
@@ -35,13 +35,6 @@
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01606-4?rss=yes</link>
       <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01606-4?rss=yes</guid>
       <description>&lt;b&gt;Relevance: 32% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kelsey K. Sundby, Vishnu Sreekumar, Silvia Lopez-Guzman, Debra Ehrlich, Oceane Fruchet, Kareem A. Zaghloul&lt;/i&gt;&lt;br/&gt;Sundby et al. show increased subthalamic nucleus (STN) neural spiking during context-dependent decisions requiring memory, with greater spiking associated with slower evidence accumulation during the decision. These findings extend the STN’s established role in motor and perceptual decision-making to more complex, memory-dependent decisions.</description>
-    </item>
-    <item>
-      <title>A battery of image classification challenges reveals shared and distinct object categorization behavior across monkeys, humans, and deep networks</title>
-      <link>https://elifesciences.org/articles/111725</link>
-      <guid>https://dx.doi.org/10.7554/eLife.111725</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Gouki Okazawa, Han Zhang, Jiaqi Hu, Mengya Xu, Qiao Wang, Zhaojiayi Zhou, Zhihao Zheng, Zixuan Li&lt;/i&gt;&lt;br/&gt;Humans categorize objects at multiple levels of abstraction—animate versus inanimate, big versus small, and many other attributes. Despite its apparent challenge, the advent of deep neural networks (DNNs) has demonstrated that complex visual processing alone can support such classification without language or human-specific knowledge. This raises a natural question: to what extent can non-human primates, without language, perform such categorization? Although basic object-recognition behavior in monkeys, such as similarity judgment, has been extensively studied, their ability to classify objects across diverse rules remains poorly characterized. Here, we developed a task paradigm that enabled us to train monkeys on a large battery of binary classification tasks using natural object images, spanning more than 10 rules, such as animate versus inanimate, natural versus man-made objects, and mammalian versus non-mammalian animals. We then evaluated their performance on novel, generalization stimuli. Monkeys acquired each rule in a few days, generalized it well, and exhibited error patterns consistent with human judgments. At the same time, their classification performance correlated more strongly with that of visual DNNs trained without language input, whereas human performance was better explained by language-informed DNNs. These results provide an important benchmark for the capacity of biological neural networks to perform image classification without language and human-specific knowledge.</description>
-      <pubDate>2026-12-16T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Principles of connections in the mammalian brain</title>
@@ -94,6 +87,20 @@
       <description>&lt;b&gt;Relevance: 28% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Andreas Wutz, Rebecca Abt, Fabian Schmidt, Thomas Hartmann, Michelle Rogalla, Manfred Seifter, Nathan Weisz&lt;/i&gt;&lt;br/&gt;Wutz et al. show that the timing of ongoing brain activity shapes sensory detection across audition, touch, and vision and is temporally related to cardiac and respiratory rhythms. Their findings suggest that perception unfolds within an intrinsic temporal structure that links neural dynamics, bodily physiology, and sensory processing.</description>
     </item>
     <item>
+      <title>How Occam’s razor guides human decision-making</title>
+      <link>https://elifesciences.org/articles/109113</link>
+      <guid>https://dx.doi.org/10.7554/eLife.109113</guid>
+      <description>&lt;b&gt;Relevance: 28% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Eugenio Piasini, Joshua I Gold, Pratik Chaudhari, Shuze Liu, Vijay Balasubramanian&lt;/i&gt;&lt;br/&gt;Occam’s razor is the principle that, all else being equal, simpler explanations should be preferred over more complex ones. This principle is thought to guide human decision-making, but the nature of this guidance is not known. Here, we used preregistered behavioral experiments to show that people tend to prefer the simpler of two alternative explanations for uncertain data. These preferences align quantitatively with predictions of formal theories of model selection that penalize excessive flexibility. These penalties emerge when considering not just the best explanation, but the integral over all possible, relevant explanations. We further show that these simplicity preferences persist in humans, but not in certain artificial neural networks, even when they are maladaptive. Our results imply that principled notions of statistical model selection, including integrating over possible, latent causes to avoid overfitting to noisy data, may play a central role in human decision-making.</description>
+      <pubDate>2026-12-23T00:00:00+00:00</pubDate>
+    </item>
+    <item>
+      <title>Fast-ripples are emergent properties of neuronal networks</title>
+      <link>https://elifesciences.org/articles/110803</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110803</guid>
+      <description>&lt;b&gt;Relevance: 28% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Andrew McEvoy, Anna Miserocchi, Beate Diehl, Daniel Bush, Gabriele Lignani, James A Bisby, Laurent Sheybani, Matthew C Walker, Neil Burgess, Prince Kumar Singh, Tawfeeq Shekh-Ahmad, Umesh Vivekananda, Yichen Qiu&lt;/i&gt;&lt;br/&gt;Fast-ripples (FRs; 250–500 Hz) have been proposed as a promising biomarker in epilepsy, but their specificity remains unclear. In particular, it is uncertain whether they reflect chance coincident neural activity or distinctly generated pathological entities. We combined in silico simulations, neuronal cultures, the intraperitoneal kainate rat model of mesial temporal lobe epilepsy, and human microwire recordings to investigate whether FRs occur more frequently than expected by the chance aggregation of action potentials. Our simulations showed that chance aggregation can generate FRs and that their incidence changes depending on brain state, an observation that we confirmed in our rodent data. The likelihood of exceeding chance depended on biological system complexity and vigilance state: FRs in neuronal cultures did not surpass chance levels, whereas those in awake – but not sleeping – rodents did. Similarly, the incidence of FRs in awake human recordings was ~30% greater than expected by chance. As such, our findings suggest that most FRs reflect stochastic network activity rather than distinctly generated pathological entities. This work does not rule out FRs as potential indicators of epileptogenic tissue, but it does challenge prevailing assumptions about their generation and specificity. Their higher prevalence in epileptogenic tissue may primarily be due to increased excitation and/or neuronal synchronization, rather than specific abnormalities in network behavior.</description>
+      <pubDate>2026-12-23T00:00:00+00:00</pubDate>
+    </item>
+    <item>
       <title>Task-optimized models of sensory uncertainty reproduce human confidence judgements</title>
       <link>https://www.nature.com/articles/s41562-026-02624-z</link>
       <guid>https://www.nature.com/articles/s41562-026-02624-z</guid>
@@ -106,47 +113,16 @@
       <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kyoungseob Byeon, Thomas Funck, Julian S. B. Ramirez, Karl-Heinz Nenning, Brian E. Russ, Arnaud Falchier, Gary Linn, Jiaojian Wang, Charles E. Schroeder, Alessandro Gozzi, Nicola Palomero-Gallagher, Michael P. Milham, Ting Xu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
     </item>
     <item>
-      <title>Environmental dynamics shape human learning</title>
-      <link>https://elifesciences.org/articles/110137</link>
-      <guid>https://dx.doi.org/10.7554/eLife.110137</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Cédric Foucault, Laurence T Hunt, Lilian Aline Weber&lt;/i&gt;&lt;br/&gt;Adaptive learning requires interpreting prediction errors in light of environmental dynamics. However, environments may differ not only in when changes occur, but also in how they occur: some nonstationary processes drift gradually, whereas others change abruptly. This raises the question of whether humans can adapt their learning to the generative structure of their environment. Here, we compared learning in two canonical nonstationary environments: abrupt change points versus gradual random walks. Across two behavioral experiments using a predictive inference task and a unified Bayesian framework, we show that participants adjust their learning to the dynamics of their environment. Cross-validated model comparison showed that the environment-matched model best explained behavior in nearly all participants. Human apparent learning rates also showed the predicted dynamics-specific signature, increasing more sharply with prediction-error magnitude under change points compared to random walks. Participants tracked the changing latent variance (environmental stochasticity) online in both environments, jointly with the latent mean, through coordinated adjustments of paddle width and location. In the change-point environment, their width adjustments further distinguished changes in variance from changes in mean. Together, these results show that humans adapt their learning to both how latent states change and which properties are changing. They establish a unified computational account of adaptive learning across different environmental dynamics.</description>
-      <pubDate>2026-12-21T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>The neuronal circuit architecture of mouse brains</title>
-      <link>https://www.nature.com/articles/s41586-026-11381-y</link>
-      <guid>https://www.nature.com/articles/s41586-026-11381-y</guid>
-      <description>&lt;b&gt;Relevance: 27% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Partha P. Mitra, Carolina Tecuatl, Linus Manubens-Gil, Chris Mezias, Houri Hintiryan, Masood A. Akram, Ken Arima, Thomas L. Athey, Somesh Balani, Samik Banerjee, Xiaoyin Chen, Xin Chen, Ricardo Coronado-Leija, Patrick Edson, David Feng, Tiago A. Ferreira, Patrick J. Flannery, Stacey Greene, Shengdian Jiang, Mariah Kenney, Jaikishan Jayakumar, Yingxin Li, Josephine K. Liwang, Ketan Mehta, Keivan Moradi, Rodrigo Muñoz-Castañeda, Sumit Nanda, Arun Narasimhan, Chang Sin Park, Lei Qu, Konrad Rokicki, Mitchell Rudd, Mara C. P. Rue, Stephen Savoia, David Schauder, Staci A. Sorensen, Kaitlin M. Stouffer, Iaroslavna Vasylieva, Logan A. Walker, Lijun Wang, Quanxin Wang, Yimin Wang, Diek W. Wheeler, Feng Xiong, Ming Yan, Shenqin Yao, Zexin Yuan, Zhixi Yun, Jiangyang Zhang, Lingli Zhang, Lijuan Liu, Yufeng Liu, Michael I. Miller, Pavel Osten, Alan M. Watson, X. William Yang, Hongkui Zeng, Dawen Cai, James C. Gee, Michael Hawrylycz, Yongsoo Kim, Daniel J. Tward, Hong-Wei Dong, Hanchuan Peng, Giorgio A. Ascoli&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/s41586-026-11381-y The Brain Initiative Cell Census Network maps the entire mouse brain, including projection mapping, reconstructions of single axons and dendrites, and distributions of somata, all with cell type specificity.</description>
-    </item>
-    <item>
       <title>An atlas of connections in the mouse brain at a single-neuron resolution</title>
       <link>https://www.nature.com/articles/d41586-026-03690-z</link>
       <guid>https://www.nature.com/articles/d41586-026-03690-z</guid>
       <description>&lt;b&gt;Relevance: 26% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Juan Antonio Moreno-Bravo, Víctor Borrell&lt;/i&gt;&lt;br/&gt;Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03690-z A set of papers report brain-wide maps of neuronal connectivity in unprecedented detail, uncovering previously unknown pathways and functions.</description>
     </item>
     <item>
-      <title>Computational approaches to perceiving and interpreting social motion</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2637741123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2637741123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 26% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emily S. FinnLeyla IsikNancy Kanwisherahttps://ror.org/049s0rh22Department of Psychological and Brain Sciences, Dartmouth College, Hanover, NH 03755bhttps://ror.org/00za53h95Department of Cognitive Science, Johns Hopkins University, Baltimore, MD 21218chttps://ror.org/042nb2s44Department of Brain and Cognitive Sciences, Massachusetts Institute of Technologydhttps://ror.org/042nb2s44McGovern Institute for Brain Research, Massachusetts Institute of Technology, Cambridge, MA 02139&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026.</description>
-    </item>
-    <item>
-      <title>Real-time embodied inference in social interaction supports early word learning</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2625301123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 25% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yayun ZhangDota Tianai DongMelina L. KnabeCaroline F. RowlandChen Yuahttps://ror.org/00671me87Max Planck Institute for Psycholinguistics, Nijmegen 6525XD, The Netherlandsbhttps://ror.org/00hj54h04Department of Psychology and Center for Perceptual Systems, The University of Texas at Austin, Austin, TX 78712chttps://ror.org/016xsfp80Donders Institute for Brain Cognition and Behaviour, Radboud University, Nijmegen 6525XD, The Netherlands&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceHuman culture is transmitted with remarkable efficiency through everyday interaction, including the interactions through which children learn language. Yet how these interactions support learning moment-to-moment remains difficult to capture. ...</description>
-    </item>
-    <item>
-      <title>Federated attention for collective intelligence in large language models</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2623763123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2623763123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 24% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Xiumei DengZehui XiongH. Vincent PoorBinbin ChenDong In KimMerouane Debbahahttps://ror.org/05j6fvn87Pillar of Information Systems Technology and Design, Singapore University of Technology and Design, Singapore 487372, Singaporebhttps://ror.org/00hswnk62School of Electronics, Electrical Engineering and Computer Science, Queen’s University Belfast, Belfast BT7 1NN, United Kingdomchttps://ror.org/00hx57361Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ 08544dhttps://ror.org/04q78tk20Department of Electrical and Computer Engineering, Sungkyunkwan University, Suwon 16419, South Koreaehttps://ror.org/05hffr360Digital Future Institute, Khalifa University, Abu Dhabi 127788, United Arab Emirates&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceCollective intelligence is moving into machines. When self-driving cars merge or hospitals weigh a diagnosis, today’s systems force a choice between pooling private inputs into a central model and reasoning from incomplete local views. We show ...</description>
-    </item>
-    <item>
-      <title>Exact online learning of deep spatiotemporal neural networks via decoupled and scalable dependency traces</title>
-      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2617464123?af=R</link>
-      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2617464123?af=R</guid>
-      <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yujie WuSiyuan DingLihao WangZitong YanHanle ZhengLing LiangLei Dengahttps://ror.org/03cve4549Center for Brain Inspired Computing Research, Department of Precision Instrument, Tsinghua University, Beijing 100084, Chinabhttps://ror.org/0030zas98Department of Computing, The Hong Kong Polytechnic University, Hong Kong Special Administrative Region, Chinachttps://ror.org/02v51f717School of Integrated Circuits, Peking University, Beijing 100871, Chinadhttps://ror.org/02tcm9e24Beijing National Research Center for Information Science and Technology (BNRist), Beijing 100084, China&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 50, December 2026. SignificanceReal-time online learning from streaming data is central to developing autonomous AI systems and understanding how biological neural circuits adapt continuously. Yet current online learning methods are often restricted to shallow or ...</description>
+      <title>If modeled fear is not felt, why is modeled attention conscious?</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2638267123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2638267123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Garriy ShteynbergJon GarthoffJacob B. Hirshahttps://ror.org/020f3ap87Department of Marketing, University of Tennessee, Knoxville, TN 37996bhttps://ror.org/020f3ap87Department of Philosophy, University of Tennessee, Knoxville, TN 37996chttps://ror.org/03dbr7087Rotman School of Management, University of Toronto, Toronto, ON M5S 3E6, Canada&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026.</description>
     </item>
     <item>
       <title>What is the function of consciousness? The answer could shape AI</title>
@@ -167,10 +143,40 @@
       <description>&lt;b&gt;Relevance: 20% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mohana Basu, Elizabeth Gibney, Rachel Fieldhouse&lt;/i&gt;&lt;br/&gt;Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04106-8 The inclusion of watermarking or random characters can change the accuracy of model outputs.</description>
     </item>
     <item>
+      <title>Limits of learning node classes with message passing in graph neural networks</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2535282123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2535282123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 19% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jonathan RubinSahil LoombaNick S. Jonesahttps://ror.org/041kmwe10Department of Mathematics, Faculty of Natural Sciences, Imperial College London, London SW7 2AZ, United Kingdombhttps://ror.org/041kmwe10Department of Computing, Faculty of Engineering, Imperial College London, London SW7 2AZ, United Kingdomchttps://ror.org/041kmwe10UKRI Centre for Doctoral Training in AI for Healthcare, Imperial College London, Huxley Building Exhibition Road, London SW7 2AZ, United Kingdomdhttps://ror.org/042nb2s44Institute for Data, Systems, and Society, Schwarzman College of Computing, Massachusetts Institute of Technology Cambridge, MA 02139ehttps://ror.org/041kmwe10I-X Centre for AI in Science, Imperial College London, London W12 0BZ, United Kingdomfhttps://ror.org/041kmwe10Engineering and Physical Sciences Research Council, Centre for the Mathematics of Precision Healthcare, Imperial College London SW7 2AZ, United Kingdom&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. SignificanceMessage passing neural networks (MPNNs) are the dominant models for learning from graph-structured data, yet their performance suffers under heterophily and bottlenecks. Despite extensive empirical study, the field lacks a coherent explanation ...</description>
+    </item>
+    <item>
+      <title>SpaceExpress enables differential spatial transcriptomics with natural coordinate systems</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2632265123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2632265123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 19% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Yeojin KimAbhishek OjhaAlex SchraderJuyeon LeeZijun WuIan M. TranielloSaumya JainGene E. RobinsonHee Sun HanSihai D. ZhaoSaurabh Sinhaahttps://ror.org/01zkghx44The Wallace H. Coulter Department of Biomedical Engineering, Georgia Institute of Technology, Atlanta, GA 30332bhttps://ror.org/047426m28Department of Chemistry, University of Illinois Urbana-Champaign, Urbana, IL 61801chttps://ror.org/047426m28Carle Illinois College of Medicine, University of Illinois Urbana-Champaign, Urbana, IL 61801dhttps://ror.org/00hx57361Lewis-Sigler Institute for Integrative Genomics, Princeton University, Princeton, NJ 08544ehttps://ror.org/01zkghx44School of Biological Sciences, Georgia Institute of Technology, Atlanta, GA 30332fhttps://ror.org/047426m28Carl R. Woese Institute for Genomic Biology, University of Illinois Urbana-Champaign, Urbana, IL 61801ghttps://ror.org/047426m28Department of Statistics, University of Illinois Urbana-Champaign, Urbana, IL 61820hhttps://ror.org/01zkghx44School of Industrial &amp; Systems Engineering, Georgia Institute of Technology, Atlanta, GA 30318&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026. SignificanceSpatial transcriptomics (ST) technologies have allowed scientists to uncover the spatial organization of transcripts and cells in complex tissues in intricate detail. A natural next question is to compare how this organization differs between ...</description>
+    </item>
+    <item>
       <title>Retinas, robots and rainforests: experts explain a year of remarkable science</title>
       <link>https://www.nature.com/articles/d41586-026-03860-z</link>
       <guid>https://www.nature.com/articles/d41586-026-03860-z</guid>
       <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-03860-z Highlights from News &amp; Views published in 2026.</description>
+    </item>
+    <item>
+      <title>AI makes persuasion easier. Researchers must acknowledge and confront the risks</title>
+      <link>https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R</link>
+      <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R</guid>
+      <description>&lt;b&gt;Relevance: 18% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Erik HermannStefano PuntoniAngela L. DuckworthRobert Cialdiniahttps://ror.org/02msan859European University Viadrina, Frankfurt (Oder) 15230, Germanybhttps://ror.org/00b30xv10Department of Marketing, The Wharton School, University of Pennsylvania, Philadelphia, PA 19104chttps://ror.org/00b30xv10Department of Psychology, University of Pennsylvania, Philadelphia, PA 19104dhttps://ror.org/00b30xv10Department of Operations, Information and Decisions, The Wharton School, University of Pennsylvania, Philadelphia, PA 19104ehttps://ror.org/03efmqc40Department of Psychology, Arizona State University, Tempe, AZ 85281&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026.</description>
+    </item>
+    <item>
+      <title>Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them</title>
+      <link>https://www.nature.com/articles/d41586-026-04156-y</link>
+      <guid>https://www.nature.com/articles/d41586-026-04156-y</guid>
+      <description>&lt;b&gt;Relevance: 18% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Elie Dolgin&lt;/i&gt;&lt;br/&gt;Nature, Published online: 17 December 2026; doi:10.1038/d41586-026-04156-y Conjectures are AI-generated insights supported by computational evidence that have not yet been confirmed experimentally.</description>
+    </item>
+    <item>
+      <title>Clarify the limits of your research</title>
+      <link>https://www.nature.com/articles/s41562-026-02653-8</link>
+      <guid>https://www.nature.com/articles/s41562-026-02653-8</guid>
+      <description>&lt;b&gt;Relevance: 13% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jamal Amani Rad, Stephane Hess, Thomas O. Hancock&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 23 December 2026; doi:10.1038/s41562-026-02653-8 Clarify the limits of your research</description>
     </item>
     <item>
       <title>Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis | Science</title>
@@ -190,12 +196,6 @@
       <link>https://www.nature.com/articles/s41562-026-02651-w</link>
       <guid>https://www.nature.com/articles/s41562-026-02651-w</guid>
       <description>&lt;b&gt;Relevance: 8% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Zixin Jiang, Bin-Bin Chen&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 21 December 2026; doi:10.1038/s41562-026-02651-w A systematic review and meta-analysis shows that sibling relationship quality is associated with mental health from childhood to emerging adulthood, with the strength of this association varying by age.</description>
-    </item>
-    <item>
-      <title>What cancer taught me about research</title>
-      <link>https://www.nature.com/articles/s41562-026-02634-x</link>
-      <guid>https://www.nature.com/articles/s41562-026-02634-x</guid>
-      <description>&lt;b&gt;Relevance: 8% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Senjuti Saha&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 15 December 2026; doi:10.1038/s41562-026-02634-x Senjuti Saha was diagnosed with cancer during her PhD. Here she shares how it changed her relationship with uncertainty and ultimately science itself.</description>
     </item>
     <item>
       <title>Climate controls bedrock river concavity | Science</title>
