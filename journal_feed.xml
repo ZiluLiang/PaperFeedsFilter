@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Thu, 24 Dec 2026 13:33:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:24:10 +0000</lastBuildDate>
     <item>
       <title>Neural representations supporting reuse of abstract structural knowledge in humans</title>
       <link>https://elifesciences.org/articles/107162</link>
@@ -35,12 +35,6 @@
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01606-4?rss=yes</link>
       <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01606-4?rss=yes</guid>
       <description>&lt;b&gt;Relevance: 32% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kelsey K. Sundby, Vishnu Sreekumar, Silvia Lopez-Guzman, Debra Ehrlich, Oceane Fruchet, Kareem A. Zaghloul&lt;/i&gt;&lt;br/&gt;Sundby et al. show increased subthalamic nucleus (STN) neural spiking during context-dependent decisions requiring memory, with greater spiking associated with slower evidence accumulation during the decision. These findings extend the STN’s established role in motor and perceptual decision-making to more complex, memory-dependent decisions.</description>
-    </item>
-    <item>
-      <title>Dendritic plateau potentials drive rapid plasticity and learning in the neocortex</title>
-      <link>https://www.nature.com/articles/s41586-026-11327-4</link>
-      <guid>https://www.nature.com/articles/s41586-026-11327-4</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Courtney E. Yaeger, Raúl Mojica Soto-Albors, Weizhuo Liu, Anna Beltramini, Mark T. Harnett&lt;/i&gt;&lt;br/&gt;Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11327-4 Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synaptic plasticity as a mechanism for rapid learning in the neocortex.</description>
     </item>
     <item>
       <title>Principles of connections in the mammalian brain</title>
@@ -87,19 +81,6 @@
       <description>&lt;b&gt;Relevance: 30% | Source: Current Biology&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Joanna Aloor, Timothy P.H. Sit, Oliver M. Gauld, Joseph Warren, Matthew Mower, Daeyeol Lee, Chunyu A. Duan&lt;/i&gt;&lt;br/&gt;Aloor and Sit et al. show that mice playing a competitive game against computer opponents learn a near-optimal stochastic strategy, similar to monkeys. Compared to predictable choices, stochastic choices correlate with weaker reward-history representation in dorsal cortex, while current reward signals remain robust but no longer predict the upcoming choice.</description>
     </item>
     <item>
-      <title>Rapid neocortical network changes via dendritic plateau-induced plasticity</title>
-      <link>https://www.nature.com/articles/s41586-026-11435-1</link>
-      <guid>https://www.nature.com/articles/s41586-026-11435-1</guid>
-      <description>&lt;b&gt;Relevance: 29% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kuo Xiao, Yiding Li, Brennan J. Sullivan, Guanchun Li, Jeffrey C. Magee&lt;/i&gt;&lt;br/&gt;Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.</description>
-    </item>
-    <item>
-      <title>The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex</title>
-      <link>https://elifesciences.org/articles/110088</link>
-      <guid>https://dx.doi.org/10.7554/eLife.110088</guid>
-      <description>&lt;b&gt;Relevance: 29% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Antonio Jesus Hinojosa, Benjamin D Evans, Leon Lagnado, Sina E Dominiak, Yehor Kosiachkin&lt;/i&gt;&lt;br/&gt;Sensory processing in the cortex reflects both adaptation to external stimuli and changes in internal state. To investigate how these processes interact in layer 2/3 of mouse V1, we combined calcium imaging, optogenetics, and circuit modeling. We find that locomotion preferentially increases the responses of pyramidal cells (PCs) that sensitize during visual stimulation compared to those that depress. A model explains this differential modulation through: (i) variations in the strength of parvalbumin (PV) interneuron and somatostatin (SST) interneuron connectivity to individual PCs, (ii) broad locomotion-dependent weakening of PC and PV synapses, and (iii) reduced SST inhibition targeting sensitizing PCs. Differences in PV:SST input ratios across sensitizing and depressing PCs can be reproduced by a random connectivity model based on measured interneuron densities, connection probabilities, and synaptic strengths. Thus, stochastic variation in local inhibitory connectivity can explain much of the functional heterogeneity across PCs, while state-dependent modulation of inhibitory synapses reorganizes this balance during locomotion to bias cortical population activity toward sensitizing dynamics. The apparently paradoxical combination of increased PC response but decreased synaptic strength is consistent with a state-dependent gating mechanism that boosts signals leaving V1 while simultaneously preventing disruption of the local excitatory-inhibitory balance required for stable computation.</description>
-      <pubDate>2026-12-18T00:00:00+00:00</pubDate>
-    </item>
-    <item>
       <title>Pre-stimulus alpha burst timing predicts stimulus detection across sensory systems and temporally couples to bodily rhythms</title>
       <link>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01623-4?rss=yes</link>
       <guid>https://www.cell.com/current-biology/fulltext/S0960-9822(26)01623-4?rss=yes</guid>
@@ -113,10 +94,11 @@
       <pubDate>2026-12-23T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Task-optimized models of sensory uncertainty reproduce human confidence judgements</title>
-      <link>https://www.nature.com/articles/s41562-026-02624-z</link>
-      <guid>https://www.nature.com/articles/s41562-026-02624-z</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lakshmi Narasimhan Govindarajan, Sagarika Alavilli, Josh H. McDermott&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 21 December 2026; doi:10.1038/s41562-026-02624-z Govindarajan, Alavilli and McDermott introduce a framework for stimulus-computable normative modelling of perceptual confidence.</description>
+      <title>Fast-ripples are emergent properties of neuronal networks</title>
+      <link>https://elifesciences.org/articles/110803</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110803</guid>
+      <description>&lt;b&gt;Relevance: 28% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Andrew McEvoy, Anna Miserocchi, Beate Diehl, Daniel Bush, Gabriele Lignani, James A Bisby, Laurent Sheybani, Matthew C Walker, Neil Burgess, Prince Kumar Singh, Tawfeeq Shekh-Ahmad, Umesh Vivekananda, Yichen Qiu&lt;/i&gt;&lt;br/&gt;Fast-ripples (FRs; 250–500 Hz) have been proposed as a promising biomarker in epilepsy, but their specificity remains unclear. In particular, it is uncertain whether they reflect chance coincident neural activity or distinctly generated pathological entities. We combined in silico simulations, neuronal cultures, the intraperitoneal kainate rat model of mesial temporal lobe epilepsy, and human microwire recordings to investigate whether FRs occur more frequently than expected by the chance aggregation of action potentials. Our simulations showed that chance aggregation can generate FRs and that their incidence changes depending on brain state, an observation that we confirmed in our rodent data. The likelihood of exceeding chance depended on biological system complexity and vigilance state: FRs in neuronal cultures did not surpass chance levels, whereas those in awake – but not sleeping – rodents did. Similarly, the incidence of FRs in awake human recordings was ~30% greater than expected by chance. As such, our findings suggest that most FRs reflect stochastic network activity rather than distinctly generated pathological entities. This work does not rule out FRs as potential indicators of epileptogenic tissue, but it does challenge prevailing assumptions about their generation and specificity. Their higher prevalence in epileptogenic tissue may primarily be due to increased excitation and/or neuronal synchronization, rather than specific abnormalities in network behavior.</description>
+      <pubDate>2026-12-23T00:00:00+00:00</pubDate>
     </item>
     <item>
       <title>Cortical dynamics in macaque: Conserved organization, heterochronic maturation, and neurochemical constraints</title>
@@ -125,40 +107,10 @@
       <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kyoungseob Byeon, Thomas Funck, Julian S. B. Ramirez, Karl-Heinz Nenning, Brian E. Russ, Arnaud Falchier, Gary Linn, Jiaojian Wang, Charles E. Schroeder, Alessandro Gozzi, Nicola Palomero-Gallagher, Michael P. Milham, Ting Xu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
     </item>
     <item>
-      <title>A neural clock underlying an auditory memory</title>
-      <link>https://www.nature.com/articles/s41586-026-11469-5</link>
-      <guid>https://www.nature.com/articles/s41586-026-11469-5</guid>
-      <description>&lt;b&gt;Relevance: 25% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Andrew H. Bahle, Ila R. Fiete, Michale S. Fee&lt;/i&gt;&lt;br/&gt;Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.</description>
-    </item>
-    <item>
-      <title>On-chip training and planning with cognitive maps on a memristive chip</title>
-      <link>https://www.nature.com/articles/s41586-026-11456-w</link>
-      <guid>https://www.nature.com/articles/s41586-026-11456-w</guid>
-      <description>&lt;b&gt;Relevance: 25% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Tong Wang, Wenhao Song, Yukun Yang, Yichun Xu, Zihan Wang, Zixu Wang, Newton Niu, Qing Wu, Joseph Chen, Chun-Yang Tsai, Kuo-Ching Huang, Wen-Ting Chu, Harry Hak-Lay Chuang, Ning Ge, Qiangfei Xia, Miao Hu, Wolfgang Maass, J. Joshua Yang&lt;/i&gt;&lt;br/&gt;Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.</description>
-    </item>
-    <item>
       <title>If modeled fear is not felt, why is modeled attention conscious?</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2638267123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2638267123?af=R</guid>
       <description>&lt;b&gt;Relevance: 23% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Garriy ShteynbergJon GarthoffJacob B. Hirshahttps://ror.org/020f3ap87Department of Marketing, University of Tennessee, Knoxville, TN 37996bhttps://ror.org/020f3ap87Department of Philosophy, University of Tennessee, Knoxville, TN 37996chttps://ror.org/03dbr7087Rotman School of Management, University of Toronto, Toronto, ON M5S 3E6, Canada&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026.</description>
-    </item>
-    <item>
-      <title>What is the function of consciousness? The answer could shape AI</title>
-      <link>https://www.nature.com/articles/d41586-026-04185-7</link>
-      <guid>https://www.nature.com/articles/d41586-026-04185-7</guid>
-      <description>&lt;b&gt;Relevance: 22% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Mikael Lundqvist, Pawel Herman&lt;/i&gt;&lt;br/&gt;Nature, Published online: 22 December 2026; doi:10.1038/d41586-026-04185-7 What is the function of consciousness? The answer could shape AI</description>
-    </item>
-    <item>
-      <title>Population-specific brain charts reveal differences between Chinese and predominantly white participants from Europe, North America and Oceania</title>
-      <link>https://www.nature.com/articles/s41562-026-02581-7</link>
-      <guid>https://www.nature.com/articles/s41562-026-02581-7</guid>
-      <description>&lt;b&gt;Relevance: 22% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lianglong Sun, Wen Qin, Xinyuan Liang, Caihong Wang, Weiwei Men, Yunyun Duan, Xue-Ru Fan, Qing Cai, Shijun Qiu, Meiyun Wang, Qiyong Gong, Yanghua Tian, Peipeng Liang, Zeyu Liu, Xiaochu Zhang, Hongwen Song, Zhaoxiang Ye, Peng Zhang, Qi Dong, Sha Tao, Wenzhen Zhu, Jintao Zhang, Fang Xie, Jianfeng Feng, Jing Zhang, Chao Liu, Qiujin Qian, Bing Zhang, Ming Meng, Li Hu, Jia-Hong Gao, Tianzi Jiang, Xiongzhao Zhu, Yuhan Zhang, Liping Liu, Hanjun Liu, Weihua Liao, Dawei Wang, Huali Wang, Tengfei Guo, Zhengjia Dai, Su Lui, Kai Xu, Lingjiang Li, Peng Xie, Chunliang Feng, Guangbin Cui, Jinsong Wu, Xuntao Yin, Guosheng Ding, Junfang Xian, Lianping Zhao, Jie Lu, Zhifen Liu, Ying Han, Zhen Yuan, Xilin Zhang, Tianmei Si, Fuqing Zhou, Yanchao Bi, Dan Wu, Fei Gao, Fei Wang, Shaozheng Qin, Gang Wang, Feng Chen, Zhiqiang Zhang, Jing Sui, Huafu Chen, Jinhua Cai, Shuwei Liu, Zuojun Geng, Chen Zhang, Ning Mao, Hong Yin, Bo Liu, Heng Ma, Bo Gao, Yanwei Miao, Xiang-Zhen Kong, Yuan Zhou, Li Liu, Jianping Hu, Liang Wang, Quan Zhang, Hua Shu, Peijun Wang, Tatia M. C. Lee, Qingjiu Cao, Li Yang, Xi Zhang, Wenbo Luo, Meng Liang, Hongxiang Yao, Meng Li, Hao Huang, Yun Peng, Zaizhu Han, Chao Zhou, Haibo Xu, Ming Feng, Wen Shen, Yuzheng Hu, Huajun Chen, Ying Wang, Gaolang Gong, Zhihan Yan, Xiaojun Xu, Jun Liu, Guangxiang Chen, Pan Wang, Yunjun Yang, Dezhong Yao, Tong Han, Huiguang He, Ce Chen, Qihong Zou, Hesheng Liu, Hui Zhang, Chao Chai, Chunming Lu, Yiheng Tu, Yong Liu, Danhua Lin, Weihua Zhao, Xiufeng Xu, Xiaoli Liu, Zaixu Cui, Zheng Wang, Ruiwang Huang, Zhanjiang Li, Yunzhe Liu, Xiaojun Li, Xiujie Yang, Nan Zhang, Antao Chen, Bin Zhang, Pengmin Qin, Chen Liu, Zhenwei Yao, Yanjun Wei, Huishu Yuan, Feng Wang, Yu Zhang, Quan Zhang, Fang Hu, Huan Xie, Xuehai Wu, Jiaojian Wang, Guoguang Fan, Zhiqun Wang, Dongling Zhang, Hui Zhong, Yonggang Wang, Lijun Bai, Yongmei Li, Xinhua Wei, Jinhui Wang, Yi Zhang, Hongjian He, Shuyu Li, Tijiang Zhang, Fan Jiang, Jian Yang, Feiyan Chen, Feng Liu, Huaigui Liu, Nan Chen, Jinzhu Yang, Bo Hou, Chu-Chung Huang, Jiajia Zhu, Huanhuan Cai, Dongtao Wei, Qunlin Chen, Ying Wei, Peifang Miao, Yunxia Li, Yaou Liu, Ning Yang, Xiaoxue Gao, Yujie Liu, Yu Shen, Xiaoqi Huang, Gong-Jun Ji, Michael Weiner, Paul Aisen, Ronald Petersen, Clifford R. Jack Jr., William Jagust, John Q. Trojanowki, Arthur W. Toga, Laurel Beckett, Robert C. Green, Andrew J. Saykin, John Morris, Leslie M. Shaw, Enchi Liu, Tom Montine, Ronald G. Thomas, Michael Donohue, Sarah Walter, Devon Gessert, Tamie Sather, Gus Jiminez, Danielle Harvey, Matthew Bernstein, Nick Fox, Paul Thompson, Norbert Schuff, Charles DeCArli, Bret Borowski, Jeff Gunter, Matt Senjem, Prashanthi Vemuri, David Jones, Kejal Kantarci, Chad Ward, Robert A. Koeppe, Norm Foster, Eric M. Reiman, Kewei Chen, Chet Mathis, Susan Landau, Nigel J. Cairns, Erin Householder, Lisa Taylor Reinwald, Virginia Lee, Magdalena Korecka, Michal Figurski, Karen Crawford, Scott Neu, Tatiana M. Foroud, Steven Potkin, Li Shen, Faber Kelley, Sungeun Kim, Kwangsik Nho, Zaven Kachaturian, Richard Frank, Peter J. Snyder, Susan Molchan, Jeffrey Kaye, Joseph Quinn, Betty Lind, Raina Carter, Sara Dolen, Lon S. Schneider, Sonia Pawluczyk, Mauricio Beccera, Liberty Teodoro, Bryan M. Spann, James Brewer, Helen Vanderswag, Adam Fleisher, Judith L. Heidebrink, Joanne L. Lord, Sara S. Mason, Colleen S. Albers, David Knopman, Kris Johnson, Rachelle S. Doody, Javier Villanueva Meyer, Munir Chowdhury, Susan Rountree, Mimi Dang, Yaakov Stern, Lawrence S. Honig, Karen L. Bell, Beau Ances, John C. Morris, Maria Carroll, Sue Leon, Mark A. Mintun, Stacy Schneider, Angela Oliver, Daniel Marson, Randall Griffith, David Clark, David Geldmacher, John B, rockington, Erik Roberson, Hillel Grossman, Effie Mitsis, Leyla deToledo-Morrell, Raj C. Shah, Ranjan Duara, Daniel Varon, Maria T. Greig, Peggy Roberts, Marilyn Albert, Chiadi Onyike, Daniel D’Agostino II, Stephanie Kielb, James E. Galvin, Dana M. Pogorelec, Brittany Cerbone, Christina A. Michel, Henry Rusinek, Mony J. de Leon, Lidia Glodzik, Susan De Santi, P. Murali Doraiswamy, Jeffrey R. Petrella, Terence Z. Wong, Steven E. Arnold, Jason H. Karlawish, David Wolk, Charles D. Smith, Greg Jicha, Peter Hardy, Partha Sinha, Elizabeth Oates, Gary Conrad, Oscar L. Lopez, MaryAnn Oakley, Donna M. Simpson, Anton P. Porsteinsson, Bonnie S. Goldstein, Kim Martin, Kelly M. Makino, M. Saleem Ismail, Connie Brand, Ruth A. Mulnard, Gaby Thai, Catherine McAdams Ortiz, Kyle Womack, Dana Mathews, Mary Quiceno, Ramon Diaz Arrastia, Richard King, Myron Weiner, Kristen Martin Cook, Michael DeVous, Allan I. Levey, James J. Lah, Janet S. Cellar, Jeffrey M. Burns, Heather S. Anderson, Russell H. Swerdlow, Liana Apostolova, Kathleen Tingus, Ellen Woo, Daniel H. S. Silverman, Po H. Lu, George Bartzokis, Neill R. Graff Radford, Francine Parfitt, Tracy Kendall, Heather Johnson, Martin R. Farlow, Ann Marie Hake, Brandy R. Matthews, Scott Herring, Cynthia Hunt, Christopher H. van Dyck, Richard E. Carson, Martha G. MacAvoy, Howard Chertkow, Howard Bergman, Chris Hosein, Sandra Black, Bojana Stefanovic, Curtis Caldwell, Ging Yuek Robin Hsiung, Howard Feldman, Benita Mudge, Michele Assaly, Andrew Kertesz, John Rogers, Dick Trost, Charles Bernick, Donna Munic, Diana Kerwin, Marek Marsel Mesulam, Kristine Lipowski, Chuang Kuo Wu, Nancy Johnson, Carl Sadowsky, Walter Martinez, Teresa Villena, Raymond Scott Turner, Kathleen Johnson, Brigid Reynolds, Reisa A. Sperling, Keith A. Johnson, Gad Marshall, Meghan Frey, Jerome Yesavage, Joy L. Taylor, Barton Lane, Allyson Rosen, Jared Tinklenberg, Marwan N. Sabbagh, Christine M. Belden, Sandra A. Jacobson, Sherye A. Sirrel, Neil Kowall, Ronald Killiany, Andrew E. Budson, Alexander Norbash, Patricia Lynn Johnson, Thomas O. Obisesan, Saba Wolday, Joanne Allard, Alan Lerner, Paula Ogrocki, Leon Hudson, Evan Fletcher, Owen Carmichael, John Olichney, Charles DeCarli, Smita Kittur, Michael Borrie, T. Y. Lee, Rob Bartha, Sterling Johnson, Sanjay Asthana, Cynthia M. Carlsson, Steven G. Potkin, Adrian Preda, Dana Nguyen, Pierre Tariot, Stephanie Reeder, Vernice Bates, Horacio Capote, Michelle Rainka, Douglas W. Scharre, Maria Kataki, Anahita Adeli, Earl A. Zimmerman, Dzintra Celmins, Alice D. Brown, Godfrey D. Pearlson, Karen Blank, Karen Anderson, Robert B. Santulli, Tamar J. Kitzmiller, Eben S. Schwartz, Kaycee M. Sink, Jeff D. Williamson, Pradeep Garg, Franklin Watkins, Brian R. Ott, Henry Querfurth, Geoffrey Tremont, Stephen Salloway, Paul Malloy, Stephen Correia, Howard J. Rosen, Bruce L. Miller, Jacobo Mintzer, Kenneth Spicer, David Bachman, Elizabether Finger, Stephen Pasternak, Irina Rachinsky, Dick Drost, Nunzio Pomara, Raymundo Hernando, Antero Sarrael, Susan K. Schultz, Laura L. Boles Ponto, Hyungsub Shim, Karen Elizabeth Smith, Norman Relkin, Gloria Chaing, Lisa Raudin, Amanda Smith, Kristin Fargher, Balebail Ashok Raj, Quan Zhang, Junping Wang, Qiang Xu, Jiayuan Xu, Xue Zhang, Xinjun Suo, Jilian Fu, Congcong Yuan, Yuan Ji, Hui Xue, Tianying Gao, Junpeng Liu, Yanjun Li, Xi Guo, Lixue Xu, Jiajia Zhu, Fangshi Zhao, Jie Sun, Yongjie Xu, Huanhuan Cai, Jie Tang, Yaodan Zhang, Yongqin Xiong, Xianting Sun, Nannan Pan, Xue Zhang Jr, Jiayang Yang, Nana Liu, Ya Wen, Dan Zhu, Bingjie Wu, Wenshuang Zhu, Qingqing Diao, Yujuan Cao, Bingbing Yang, Lining Guo, Yingying Xie, Jiahui Lin, Zhimin Li, Yan Zhang, Kaizhong Xue, Zirui Wang, Junlin Shen, Meng Liang, Xuejun Zhang, Hao Ding, Qian Su, Mulin Jun Li, Shijie Zhang, Wei Li, Dapeng Shi, Lun Ma, Yan Bai, Min Guan, Wei Wei, Fuhong Duan, Yafei Guo, Weijian Wang, Lijuan Zheng, Lilin, Yunfei Wang, Han Zhang, Xinyuan Zhang, Zhao Qing, Sichu Wu, Junxia Wang, Yi Sun, Yang He, Xi-Nian Zuo, Zhe Zhang, Yin-Shan Wang, Quan Zhou, Tian Tian, Yi Liang, Hui Zeng, Jingxian Chen, Haitao Ge, Peng Xu, Cailuan Lu, Chen Wu, Xiaoying Yang, Yuzhao Wang, Yankai Wu, Xuran Feng, Ling Li, Duo Gao, Rujing Zha, Ying Li, Lizhuang Yang, Ying Chen, Ling Zuo, Jianqiao Ge, Guoyuan Yang, Wen Wang, Linfeng Yan, Yang Yang, Jin Zhang, Qian Wang, Xiaoxia Qu, Ying Wang, Fei Yuan, Li Hu, Jizhen Li, Weiwei Wang, Yujing Zhou, Miaomiao Long, Lihua Liu, Xiaohu Li, Xiaoshu Li, Jiance Li, Nengzhi Xia, Shuai Yang, Youming Zhang, Guangyao Liu, Laiyang Ma, Xiaochun Wang, Ying Lei, Bo Gao, Gang Zhang, Kang Yuan, Jingjing Xu, Xiaojun Guan, Yuankai Lin, Hui Juan Chen, Yuchuan Fu, Yi Lu, Jun Guo, Hao Lu, Yue Wu, Yuan Chen, Yanqing Tang, Fei Wang, Mingrui Xia, Yuying Zhou, Xi-Nian Zuo, Li Hu, Xinlin Zhou, Dan Wu, Dairong Cao, Xiangrong Zhang, Cheng Luo, Keith Kendrick, Tao Wu, Longjiang Zhang, Jiang Qiu, Yongqiang Yu, Ching-Po Lin, Feng Feng, Kuncheng Li, Chunshui Yu, Yong He&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 21 December 2026; doi:10.1038/s41562-026-02581-7 Sun et al. present a lifespan chart of neurodevelopmental trajectories based on structural neuroimaging data from 43,037 Chinese participants.</description>
-    </item>
-    <item>
-      <title>An integrative framework for the human sense of control</title>
-      <link>https://www.nature.com/articles/s41562-026-02650-x</link>
-      <guid>https://www.nature.com/articles/s41562-026-02650-x</guid>
-      <description>&lt;b&gt;Relevance: 21% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alireza Modirshanechi, Peter Dayan, Eric Schulz&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 24 December 2026; doi:10.1038/s41562-026-02650-x Modirshanechi et al. propose that feeling in control reflects preparedness to achieve future goals. Three experiments support their measure and reveal how people differ in valuing certain versus possible achievement when making control judgements.</description>
     </item>
     <item>
       <title>Limits of learning node classes with message passing in graph neural networks</title>
@@ -177,53 +129,6 @@
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R</guid>
       <description>&lt;b&gt;Relevance: 18% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Erik HermannStefano PuntoniAngela L. DuckworthRobert Cialdiniahttps://ror.org/02msan859European University Viadrina, Frankfurt (Oder) 15230, Germanybhttps://ror.org/00b30xv10Department of Marketing, The Wharton School, University of Pennsylvania, Philadelphia, PA 19104chttps://ror.org/00b30xv10Department of Psychology, University of Pennsylvania, Philadelphia, PA 19104dhttps://ror.org/00b30xv10Department of Operations, Information and Decisions, The Wharton School, University of Pennsylvania, Philadelphia, PA 19104ehttps://ror.org/03efmqc40Department of Psychology, Arizona State University, Tempe, AZ 85281&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026.</description>
-    </item>
-    <item>
-      <title>Clarify the limits of your research</title>
-      <link>https://www.nature.com/articles/s41562-026-02653-8</link>
-      <guid>https://www.nature.com/articles/s41562-026-02653-8</guid>
-      <description>&lt;b&gt;Relevance: 13% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Jamal Amani Rad, Stephane Hess, Thomas O. Hancock&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 23 December 2026; doi:10.1038/s41562-026-02653-8 Clarify the limits of your research</description>
-    </item>
-    <item>
-      <title>Mutant IDH silences GSX2 to reprogram neural progenitor cell fate and promote gliomagenesis | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aeb4238</link>
-      <guid>https://www.science.org/doi/10.1126/science.aeb4238</guid>
-      <description>&lt;b&gt;Relevance: 11% | Source: Science&lt;/b&gt;&lt;br/&gt;Isocitrate dehydrogenase (IDH) mutations arise early in gliomas and are associated with a defined neurodevelopmental cancer cell hierarchy. However, how mutant IDH contributes to this hierarchy and whether this interaction promotes gliomagenesis remain ...</description>
-      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
-    </item>
-    <item>
-      <title>Sibling relationship and psychopathology from childhood to emerging adulthood: a systematic review and meta-analysis</title>
-      <link>https://www.nature.com/articles/s41562-026-02651-w</link>
-      <guid>https://www.nature.com/articles/s41562-026-02651-w</guid>
-      <description>&lt;b&gt;Relevance: 8% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Zixin Jiang, Bin-Bin Chen&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 21 December 2026; doi:10.1038/s41562-026-02651-w A systematic review and meta-analysis shows that sibling relationship quality is associated with mental health from childhood to emerging adulthood, with the strength of this association varying by age.</description>
-    </item>
-    <item>
-      <title>Climate controls bedrock river concavity | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.aej3898</link>
-      <guid>https://www.science.org/doi/10.1126/science.aej3898</guid>
-      <description>&lt;b&gt;Relevance: 4% | Source: Science&lt;/b&gt;&lt;br/&gt;Earth’s topography, biodiversity, basin resources, and marine chemistry are influenced by the evolution of bedrock rivers. Despite their importance, the controlling factors that determine bedrock river profile morphology (changes in a rivers’ elevation ...</description>
-      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
-    </item>
-    <item>
-      <title>Direct real-space imaging of sign-reversal superconducting state by scanning Josephson tunneling | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.adx9157</link>
-      <guid>https://www.science.org/doi/10.1126/science.adx9157</guid>
-      <description>&lt;b&gt;Relevance: 4% | Source: Science&lt;/b&gt;&lt;br/&gt;In iron-based superconductors, the phase-sensitive experiments traditionally used to determine the pairing symmetry in high-temperature (high-Tc) superconductors have faced setbacks because of the complexity of pairing symmetry in multiband systems. ...</description>
-      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
-    </item>
-    <item>
-      <title>Lander observations of a rock with centimeter-sized olivine clasts sourced from the lunar mantle | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.ads9600</link>
-      <guid>https://www.science.org/doi/10.1126/science.ads9600</guid>
-      <description>&lt;b&gt;Relevance: 1% | Source: Science&lt;/b&gt;&lt;br/&gt;The composition of the lunar mantle records information about the formation and evolution of the Moon. However, no lunar samples are known to be directly derived from the mantle. We use data from the Smart Lander for Investigating Moon to study a rock ...</description>
-      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
-    </item>
-    <item>
-      <title>Signatures of superconductivity near reentrant and fractional quantum anomalous Hall insulators | Science</title>
-      <link>https://www.science.org/doi/10.1126/science.adw7532</link>
-      <guid>https://www.science.org/doi/10.1126/science.adw7532</guid>
-      <description>&lt;b&gt;Relevance: 0% | Source: Science&lt;/b&gt;&lt;br/&gt;Two-dimensional moiré Chern bands provide a highly tunable platform for exploring a variety of many-body quantum phases. Flat Chern bands can, in principle, host exotic superconducting phases together with fractional topological phases. Here, we report ...</description>
-      <pubDate>2026-12-17T09:01:00-05:00</pubDate>
     </item>
   </channel>
 </rss>
