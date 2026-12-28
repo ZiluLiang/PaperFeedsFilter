@@ -4,14 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Sun, 27 Dec 2026 13:05:19 +0000</lastBuildDate>
-    <item>
-      <title>Neural representations supporting reuse of abstract structural knowledge in humans</title>
-      <link>https://elifesciences.org/articles/107162</link>
-      <guid>https://dx.doi.org/10.7554/eLife.107162</guid>
-      <description>&lt;b&gt;Relevance: 39% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lennart Luettgau, Nan Chen, Rani Moran, Raymond J Dolan, Sebastijan Veselic, Tore Erdmann, Zeb Kurth-Nelson&lt;/i&gt;&lt;br/&gt;A human ability to adapt to the dynamics of novel environments relies on abstracting and generalizing from past experiences. Previous research has focused on generalization from isolated sequential processes, but how humans adapt to the complex dynamics governing much of everyday experience remains unclear. Here, using a sequence-learning task based on graph factorization and simultaneous magnetoencephalography recordings, we ask whether reuse of experiential ‘building blocks’ is reflected in neural representations that could support inference and generalization. Behavioral results were consistent with participants decomposing task experience into subprocesses, both abstracting dynamical structure away from their sensory specifics, and reusing these in a new task environment. Neurally, this was accompanied by a learning-induced, condition-specific increase in similarity among stimuli with shared structural roles in abstract subprocesses across distinct task phases. Consistent with this, a complementary decoding analysis showed enhanced neural decodability across contexts for stimuli sharing structural transition types, specifically when prior experience included the relevant graph structure. Decoding strength for these role representations was positively related to behavioral success in reuse of subprocess knowledge, a relationship that will require independent replication. The findings provide neural evidence suggesting that abstract role representations contribute to the reuse of experience within new contexts.</description>
-      <pubDate>2026-12-21T00:00:00+00:00</pubDate>
-    </item>
+    <lastBuildDate>Mon, 28 Dec 2026 15:57:31 +0000</lastBuildDate>
     <item>
       <title>Task goals configure the neural encoding of action selection in the caudal prefrontal cortex</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2622878123?af=R</link>
@@ -129,6 +122,13 @@
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2633062123?af=R</guid>
       <description>&lt;b&gt;Relevance: 18% | Source: PNAS&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Erik HermannStefano PuntoniAngela L. DuckworthRobert Cialdiniahttps://ror.org/02msan859European University Viadrina, Frankfurt (Oder) 15230, Germanybhttps://ror.org/00b30xv10Department of Marketing, The Wharton School, University of Pennsylvania, Philadelphia, PA 19104chttps://ror.org/00b30xv10Department of Psychology, University of Pennsylvania, Philadelphia, PA 19104dhttps://ror.org/00b30xv10Department of Operations, Information and Decisions, The Wharton School, University of Pennsylvania, Philadelphia, PA 19104ehttps://ror.org/03efmqc40Department of Psychology, Arizona State University, Tempe, AZ 85281&lt;/i&gt;&lt;br/&gt;Proceedings of the National Academy of Sciences, Volume 123, Issue 51, December 2026.</description>
+    </item>
+    <item>
+      <title>An engineered multi-step differentiation program in Escherichia coli for self-organized spatial patterning</title>
+      <link>https://elifesciences.org/articles/110624</link>
+      <guid>https://dx.doi.org/10.7554/eLife.110624</guid>
+      <description>&lt;b&gt;Relevance: 12% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Emanuele Boni, Gábor Holló, Giacomo Ceracchini, Hadiastri Kusumawardhani, Hélène Siboulet, Içvara Aor, Yolanda Schaerli&lt;/i&gt;&lt;br/&gt;In nature, complex multicellular structures originate from individual cells containing all essential information for differentiation, patterning, and morphogenesis. Synthetic biology enables a bottom-up approach to study these processes by engineering and combining individual modules to progressively increase the system’s complexity. Here, we engineered a multi-step program mimicking cell differentiation in the model prokaryote Escherichia coli . Starting from genetically identical cells and without providing any external positional information, we generated autonomous spatial patterns of colonies on a solid surface. We first employed a toggle switch to break population homogeneity (symmetry breaking), stochastically differentiating cells into two subpopulations: senders and receivers. Next, we activated expression of a third reporter in receiver colonies located in close proximity to sender colonies via quorum sensing (QS) based communication (paracrine signalling). Finally, we mimic maturation of the newly emerged population by expressing a fourth reporter via an orthogonal, self-activating, QS signal (autocrine signalling). The diversity of spatial patterns generated by this multi-step program was accurately captured by simulations of a corresponding mathematical model. Together, these results demonstrate that multi-step differentiation programs can be engineered in unicellular bacteria to drive fully self-organized spatial pattern formation.</description>
+      <pubDate>2026-12-22T00:00:00+00:00</pubDate>
     </item>
   </channel>
 </rss>
