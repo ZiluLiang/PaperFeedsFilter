@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Wed, 30 Dec 2026 13:55:07 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 14:08:43 +0000</lastBuildDate>
     <item>
       <title>Spatiotemporal program learning in human adults, children, and monkeys</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2509533123?af=R</link>
@@ -177,18 +177,11 @@
       <pubDate>2026-12-29T00:00:00+00:00</pubDate>
     </item>
     <item>
-      <title>Correction: Meisosomes, folded membrane microdomains between the apical extracellular matrix and epidermis</title>
-      <link>https://elifesciences.org/articles/114123</link>
-      <guid>https://dx.doi.org/10.7554/eLife.114123</guid>
-      <description>&lt;b&gt;Relevance: 4% | Source: eLife&lt;/b&gt;&lt;br/&gt;(no abstract)</description>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
-    </item>
-    <item>
-      <title>The Digital Botanical Gardens Initiative</title>
-      <link>https://elifesciences.org/articles/113476</link>
-      <guid>https://dx.doi.org/10.7554/eLife.113476</guid>
-      <description>&lt;b&gt;Relevance: 4% | Source: eLife&lt;/b&gt;&lt;br/&gt;The Digital Botanical Gardens Initiative introduces a global, open-science framework for digitizing plant chemodiversity and related metadata in living botanical collections using high-throughput mass spectrometry-based metabolomics. Datasets generated from nearly 7,500 samples collected across five botanical gardens establish a foundation for scaling this effort across botanical collections worldwide.</description>
-      <pubDate>2026-12-24T00:00:00+00:00</pubDate>
+      <title>Assessing the replicability of scientific claims in Drosophila immunity through an analysis of 400 publications</title>
+      <link>https://elifesciences.org/articles/108404</link>
+      <guid>https://dx.doi.org/10.7554/eLife.108404</guid>
+      <description>&lt;b&gt;Relevance: 3% | Source: eLife&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Akshata Kotwal, Alexia Carboni, Asya Dolgikh, Bruno Lemaitre, Claudia Melcarne, Estee Kurant, Fabrice David, Fanny Schüpfer, Florent Masson, Francesca Di Cara, Girish S Ratnaparkhi, Guiqing Liu, Hannah Westlake, Haobo Jiang, Jean-Philippe Boquete, Kenan Krakovic, Li Xiaoxue, Liza Juravlev, Mark A Hanson, Mickael Poidevin, Nadia Pirko, Nathan Klotz, Prince Kumar Sah, Samuel Rommelaere, Shu Kondo, Sveta Chakrabarti, Thomas Esmangart de Bournonville, Tisheng Shan, Yang Wang, Yao Tian, Yizhu Mu, Zhonggeng Liu&lt;/i&gt;&lt;br/&gt;Drosophila immunity has been the focus of intense study and has impacted other research fields, including innate immunity and agriculturally or epidemiologically relevant investigations of insect pests and vectors. We have performed a reproducibility project that analyzes the conceptual replicability of claims from articles published on Drosophila immunity before 2011. To assess replicability, we extracted claims from 400 articles on the Drosophila immune response to bacteria and fungi, and performed preliminary verification by comparing these claims to other published literature in the field. Using alternative approaches, we also experimentally tested some ‘unchallenged’ claims, with no published follow-up. The intent of this analysis was to centralize evidence on insights and findings to improve clarity for scientists that may base research programs on these data. All our data are published on a publicly available website associated with this article ( https://ReproSci.epfl.ch/ ) that encourages community participation. This article provides a short summary of claims that were found to have contradictory evidence, which may help the community to assess past findings on Drosophila immunity and improve clarity going forward. Statistical analysis of this reproducibility study and metascience insights obtained from this approach are discussed in a companion article.</description>
+      <pubDate>2026-12-29T00:00:00+00:00</pubDate>
     </item>
   </channel>
 </rss>
