@@ -4,7 +4,7 @@
     <title>Zilu's Filtered Journal Feed</title>
     <description>Semantically filtered journal articles matched to your Zotero profile</description>
     <link>https://github.com</link>
-    <lastBuildDate>Fri, 01 Jan 2027 14:46:58 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:19:25 +0000</lastBuildDate>
     <item>
       <title>Spatiotemporal program learning in human adults, children, and monkeys</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2509533123?af=R</link>
@@ -59,30 +59,6 @@
       <description>&lt;b&gt;Relevance: 31% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Courtney E. Yaeger, Raúl Mojica Soto-Albors, Weizhuo Liu, Anna Beltramini, Mark T. Harnett&lt;/i&gt;&lt;br/&gt;Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11327-4 Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synaptic plasticity as a mechanism for rapid learning in the neocortex.</description>
     </item>
     <item>
-      <title>Principles of connections in the mammalian brain</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh6352?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh6352?af=R</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Claus C. Hilgetag and Helen Barbas&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
-    </item>
-    <item>
-      <title>Hierarchical connectivity, not local NMDA receptor density, dominates the emergence of distributed working memory in the human cortex</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aej3442?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aej3442?af=R</guid>
-      <description>&lt;b&gt;Relevance: 31% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Rares A. Dorcioman, Mengli Feng, Francisco Páscoa dos Santos, Abhirup Bandyopadhyay, Jorge F. Mejias&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
-    </item>
-    <item>
-      <title>Deterministic three-dimensional neural microcircuits for biological computation</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.ael0460?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.ael0460?af=R</guid>
-      <description>&lt;b&gt;Relevance: 30% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Hsien-Nung Wang, Bao Lam, Huaxun Fan, Yuan Zhou, Chun-Chia Tsai, Tina Meng, Olivia Han, Hao Yang, Austin R. Ellis-Mohr, Lav R. Varshney, Charles M. Schroeder, Kai Zhang, Qing Cao&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
-    </item>
-    <item>
-      <title>From topography to connectome: Toward an integrated understanding of the resting brain</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aed7449?af=R</guid>
-      <description>&lt;b&gt;Relevance: 30% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Samuel Naranjo Rincón, Fyzeen Ahmad, Ty Easley, Shirin Shoushtari, Tristan Glatard, Gregory Kiar, Hailey Modi, Simon Dahan, Emma Robinson, Ulugbek S. Kamilov, Janine Bijsterbosch&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
-    </item>
-    <item>
       <title>The self-assembling brain: Emergent routing and its open challenges</title>
       <link>https://www.pnas.org/doi/abs/10.1073/pnas.2631477123?af=R</link>
       <guid>https://www.pnas.org/doi/abs/10.1073/pnas.2631477123?af=R</guid>
@@ -119,10 +95,10 @@
       <description>&lt;b&gt;Relevance: 28% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Lakshmi Narasimhan Govindarajan, Sagarika Alavilli, Josh H. McDermott&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 21 December 2026; doi:10.1038/s41562-026-02624-z Govindarajan, Alavilli and McDermott introduce a framework for stimulus-computable normative modelling of perceptual confidence.</description>
     </item>
     <item>
-      <title>Cortical dynamics in macaque: Conserved organization, heterochronic maturation, and neurochemical constraints</title>
-      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</link>
-      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeh2174?af=R</guid>
-      <description>&lt;b&gt;Relevance: 28% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Kyoungseob Byeon, Thomas Funck, Julian S. B. Ramirez, Karl-Heinz Nenning, Brian E. Russ, Arnaud Falchier, Gary Linn, Jiaojian Wang, Charles E. Schroeder, Alessandro Gozzi, Nicola Palomero-Gallagher, Michael P. Milham, Ting Xu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 12, Issue 51, December 2026.</description>
+      <title>Erratum for the Research Article “Reversed functional gradient in primate prefrontal cortex: Posterior dominance and frontopolar task-related deactivation”</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aeo7940?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aeo7940?af=R</guid>
+      <description>&lt;b&gt;Relevance: 27% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;Science Advances, Volume 13, Issue 1, January 2027.</description>
     </item>
     <item>
       <title>A neural clock underlying an auditory memory</title>
@@ -135,6 +111,12 @@
       <link>https://www.nature.com/articles/s41586-026-11456-w</link>
       <guid>https://www.nature.com/articles/s41586-026-11456-w</guid>
       <description>&lt;b&gt;Relevance: 25% | Source: Nature&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Tong Wang, Wenhao Song, Yukun Yang, Yichun Xu, Zihan Wang, Zixu Wang, Newton Niu, Qing Wu, Joseph Chen, Chun-Yang Tsai, Kuo-Ching Huang, Wen-Ting Chu, Harry Hak-Lay Chuang, Ning Ge, Qiangfei Xia, Miao Hu, Wolfgang Maass, J. Joshua Yang&lt;/i&gt;&lt;br/&gt;Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.</description>
+    </item>
+    <item>
+      <title>A mechanical theory for the formation of short association fibers in the brain</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aef8487?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aef8487?af=R</guid>
+      <description>&lt;b&gt;Relevance: 23% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Akbar Solhtalab, Jixin Hou, Lana Pierotich, Kara E. Garcia, Xianqiao Wang, Mir Jalil Razavi&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 13, Issue 1, January 2027.</description>
     </item>
     <item>
       <title>What is the function of consciousness? The answer could shape AI</title>
@@ -153,6 +135,24 @@
       <link>https://www.nature.com/articles/s41562-026-02650-x</link>
       <guid>https://www.nature.com/articles/s41562-026-02650-x</guid>
       <description>&lt;b&gt;Relevance: 21% | Source: Nature Human Behaviour&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Alireza Modirshanechi, Peter Dayan, Eric Schulz&lt;/i&gt;&lt;br/&gt;Nature Human Behaviour, Published online: 24 December 2026; doi:10.1038/s41562-026-02650-x Modirshanechi et al. propose that feeling in control reflects preparedness to achieve future goals. Three experiments support their measure and reveal how people differ in valuing certain versus possible achievement when making control judgements.</description>
+    </item>
+    <item>
+      <title>GluN2D-containing NMDA receptors support dentate granule cell excitability, synaptic plasticity, and memory</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aej8632?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aej8632?af=R</guid>
+      <description>&lt;b&gt;Relevance: 18% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Coralie Berthoux, Kaoutsar Nasrallah, Alma Rodenas-Ruano, Laxman Bist, Maryann Castillo, Gajanan P. Shelkar, Shashank M. Dravid, Sharon A. Swanger, Pablo E. Castillo&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 13, Issue 1, January 2027.</description>
+    </item>
+    <item>
+      <title>Physics-prior fusion learning empowers super-resolution tactile sensing with a spider-inspired array-free architecture</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aek7884?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aek7884?af=R</guid>
+      <description>&lt;b&gt;Relevance: 16% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Hui Wu, Zicheng Shen, Geng Yang, Yibo Li, Qincheng Sheng, Yangtian Ye, Chengqian Xie, Junchi Ma, Yuyao Lu, Jian Tang, Shichao Niu, Wei You, Yongqiang Xiao, Jun Zou, Huayong Yang, Kaichen Xu&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 13, Issue 1, January 2027.</description>
+    </item>
+    <item>
+      <title>Separable roles of enkephalinergic neurons and opioid-receptor signaling in respiratory control</title>
+      <link>https://www.science.org/doi/abs/10.1126/sciadv.aef0968?af=R</link>
+      <guid>https://www.science.org/doi/abs/10.1126/sciadv.aef0968?af=R</guid>
+      <description>&lt;b&gt;Relevance: 15% | Source: Science Advances&lt;/b&gt;&lt;br/&gt;&lt;i&gt;Grigory Loginov, Jonathan R. Sedano, Joseph W. Arthurs, Elora K. Reilly, Allison N. Brezinski, William Atkinson, Nathan A. Baertsch&lt;/i&gt;&lt;br/&gt;Science Advances, Volume 13, Issue 1, January 2027.</description>
     </item>
     <item>
       <title>Clarify the limits of your research</title>
